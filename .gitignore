@@ -257,3 +257,18 @@ faiss*/
 *token*
 credentials.*
 secrets.*
+
+# Project-specific big/private files
+Data/
+Results/
+Backup/
+Model_Evaluation/
+hf_spaces/
+
+*.parquet
+*.pkl
+*.json
+*.yml
+*.yaml
+
+Untitled-*
