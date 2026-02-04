@@ -205,3 +205,55 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# --- Python / caches ---
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# --- Environments ---
+.venv/
+venv/
+.env
+.env.*
+*.env
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- VS Code / OS ---
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Data + reports (keep private / large) ---
+data/
+datasets/
+pdfs/
+reports/
+*.pdf
+
+# --- Outputs / runs / logs ---
+outputs/
+out/
+runs/
+logs/
+*.log
+*.tmp
+
+# --- Embeddings / vector stores / models ---
+faiss*/
+*.index
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# --- Secrets / credentials ---
+*key*
+*token*
+credentials.*
+secrets.*
