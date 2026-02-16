@@ -1015,10 +1015,11 @@ class MineMassParams(dspy.Signature):
 
 # pass 3a
 class OreThroughput(dspy.Signature):
-    """Detect and extract ore throughput if explicitly stated in the chunk."""
+    """Detect and extract ore throughput, mill throughput, processing rte, ore to mill, or mine production plan if explicitly stated in the chunk."""
     text: str = dspy.InputField(desc="Chunk text from ONE PDF. Do NOT combine chunks.")
 
-    value: str = dspy.OutputField(desc="Ore throughput value exactly as written (include number + units). Return empty string if not explicitly stated.")
+    value: str = dspy.OutputField(desc="Ore throughput, mill throughput, processing rte, ore to mill, or mine production plan value exactly as written (include number + units). Return empty string if not explicitly stated.")
+    value_type: str = dspy.OutputField(desc="define type of value (e.g., mill throughput, processing rate, ore to mill ratio, ore production plan)")
     evidence: str = dspy.OutputField(desc="ONE full sentence or table entry copied verbatim that contains the throughput value. Empty string if none.")
     confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
     reasoning: str = dspy.OutputField(desc="One short sentence explaining the decision.")
@@ -1029,6 +1030,7 @@ class StripRatio(dspy.Signature):
     text: str = dspy.InputField(desc="Chunk text from ONE PDF. Do NOT combine chunks.")
     
     value: str = dspy.OutputField(desc="Detect and extract stripping ratio or waste rock production value exactly as written (include number + units). Return empty string if not explicitly stated.")
+    value_type: str = dspy.OutputField(desc="define type of value (e.g., mill stripping ratio, waste rock production)")
     evidence: str = dspy.OutputField(desc="ONE full sentence or table entry copied verbatim that contains the throughput value. Empty string if none.")
     confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
     reasoning: str = dspy.OutputField(desc="One short sentence explaining the decision.")
@@ -1053,25 +1055,102 @@ class StripRatio(dspy.Signature):
 
 
 # pass 3c - also tried on 2/3/2026 . OK for now but we might want to specify that we are looking for solid Mo
-class WasteRockMolybdenum(dspy.Signature):
-    """Extract molybdenum values specifically tied to waste rock (and capture context for later ratios)."""
+# class WasteRockMolybdenum(dspy.Signature):
+#     """Extract molybdenum values specifically tied to waste rock (and capture context for later ratios)."""
+#     text: str = dspy.InputField(desc="Chunk text from ONE PDF. Do NOT combine chunks.")
+
+#     presence: bool = dspy.OutputField(desc=(
+#         "True ONLY if the chunk explicitly states a molybdenum value (number + units) "
+#         "that is associated with waste rock (or a waste-rock type/class)."
+#     ))
+
+#     value: str = dspy.OutputField(desc=(
+#         "Molybdenum value EXACTLY as written (include the number). "
+#         "If none, return empty string."
+#     ))
+#     units: str = dspy.OutputField(desc=(
+#         "Units EXACTLY as written (e.g., mg/kg, ppm, %, ug/g, mg/L, ug/L). "
+#         "If none, return empty string."
+#     ))
+
+#     # critical for later comparability
+#     phase: str = dspy.OutputField(desc=(
+#         "One of: 'solid', 'leachate', 'water', 'unknown'. "
+#         "Use 'solid' for mg/kg/ppm/% in rock; 'leachate'/'water' for mg/L/ug/L; else 'unknown'."
+#     ))
+
+#     rock_type: str = dspy.OutputField(desc=(
+#         "Waste-rock type/classification if stated (e.g., 'waste rock', 'PAG', 'NAG', "
+#         "'low sulfur', lithology name). Else empty string."
+#     ))
+
+#     statistic: str = dspy.OutputField(desc=(
+#         "One of: 'single', 'mean', 'median', 'max', 'min', 'range', 'unknown' based on wording. "
+#         "Else 'unknown'."
+#     ))
+
+#     time_basis: str = dspy.OutputField(desc=(
+#         "Year/period as written (e.g., '2017', 'Q3 2021'). If not stated, empty string."
+#     ))
+
+#     evidence: str = dspy.OutputField(desc=(
+#         "Copy ONE full sentence OR one table row/entry verbatim that contains BOTH Mo and the value+units. "
+#         "If none, empty string."
+#     ))
+
+#     confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
+#     reasoning: str = dspy.OutputField(desc="One short sentence explaining why this is waste-rock Mo.")
+
+
+# # pass 3d
+# class OreGradeMolybdenum(dspy.Signature):
+#     """Extract molybdenum ore grade."""
+#     text: str = dspy.InputField(desc="Chunk text from ONE PDF. Do NOT combine chunks.")
+
+#     presence: bool = dspy.OutputField(desc=(
+#         "True ONLY if the chunk explicitly states a molybdenum ore grade value (number + units) "
+#         "for ore, head grade, or mill feed."
+#     ))
+
+#     value: str = dspy.OutputField(desc=(
+#         "Molybdenum ore grade EXACTLY as written (include number + units, e.g., '0.01% Mo', '120 ppm Mo', '80 mg/kg Mo'). "
+#         "If none, return empty string."
+#     ))
+
+#     statistic: str = dspy.OutputField(desc=(
+#         "One of: 'single', 'mean', 'median', 'max', 'min', 'range', 'unknown'."
+#     ))
+
+#     time_basis: str = dspy.OutputField(desc=(
+#         "Year/period as written (e.g., '2017', 'Q3 2021'). If not stated, empty string."
+#     ))
+
+#     evidence: str = dspy.OutputField(desc=(
+#         "Copy ONE full sentence OR one table row/entry verbatim that contains BOTH Mo and the value+units. "
+#         "If none, empty string."
+#     ))
+
+#     confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
+#     reasoning: str = dspy.OutputField(desc="One short sentence explaining why this is Mo ore grade (not waste rock or water).")
+
+# pass 3c (updated to include contaminants as an input)
+class WasteRockMetal(dspy.Signature):
+    """Extract metal values tied to waste rock (for later ratios)."""
+    contaminant: str = dspy.InputField(desc="Target contaminant/metal name, e.g., 'molybdenum', 'copper'.")
     text: str = dspy.InputField(desc="Chunk text from ONE PDF. Do NOT combine chunks.")
 
     presence: bool = dspy.OutputField(desc=(
-        "True ONLY if the chunk explicitly states a molybdenum value (number + units) "
+        "True ONLY if the chunk explicitly states a value (number + units) for the TARGET contaminant "
         "that is associated with waste rock (or a waste-rock type/class)."
     ))
 
     value: str = dspy.OutputField(desc=(
-        "Molybdenum value EXACTLY as written (include the number). "
-        "If none, return empty string."
+        "Contaminant value EXACTLY as written (include the number). If none, return empty string."
     ))
     units: str = dspy.OutputField(desc=(
-        "Units EXACTLY as written (e.g., mg/kg, ppm, %, ug/g, mg/L, ug/L). "
-        "If none, return empty string."
+        "Units EXACTLY as written (e.g., mg/kg, ppm, %, ug/g, mg/L, ug/L). If none, empty string."
     ))
 
-    # critical for later comparability
     phase: str = dspy.OutputField(desc=(
         "One of: 'solid', 'leachate', 'water', 'unknown'. "
         "Use 'solid' for mg/kg/ppm/% in rock; 'leachate'/'water' for mg/L/ug/L; else 'unknown'."
@@ -1083,50 +1162,117 @@ class WasteRockMolybdenum(dspy.Signature):
     ))
 
     statistic: str = dspy.OutputField(desc=(
-        "One of: 'single', 'mean', 'median', 'max', 'min', 'range', 'unknown' based on wording. "
-        "Else 'unknown'."
+        "One of: 'single', 'mean', 'median', 'max', 'min', 'range', 'unknown' based on wording."
     ))
 
-    time_basis: str = dspy.OutputField(desc=(
-        "Year/period as written (e.g., '2017', 'Q3 2021'). If not stated, empty string."
-    ))
+    time_basis: str = dspy.OutputField(desc="Year/period as written (e.g., '2017', 'Q3 2021'). Else empty string.")
 
     evidence: str = dspy.OutputField(desc=(
-        "Copy ONE full sentence OR one table row/entry verbatim that contains BOTH Mo and the value+units. "
+        "Copy ONE full sentence OR one table row/entry verbatim that contains the TARGET contaminant and the value+units. "
         "If none, empty string."
     ))
 
     confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
-    reasoning: str = dspy.OutputField(desc="One short sentence explaining why this is waste-rock Mo.")
-
+    reasoning: str = dspy.OutputField(desc="One short sentence explaining why this is waste-rock value for the target contaminant.")
 
 # pass 3d
-class OreGradeMolybdenum(dspy.Signature):
-    """Extract molybdenum ore grade."""
+
+class OreGradeMetal(dspy.Signature):
+    """Extract ore/head/mill-feed grade for a target metal."""
+    contaminant: str = dspy.InputField(desc="Target contaminant/metal name, e.g., 'molybdenum', 'copper'.")
     text: str = dspy.InputField(desc="Chunk text from ONE PDF. Do NOT combine chunks.")
 
     presence: bool = dspy.OutputField(desc=(
-        "True ONLY if the chunk explicitly states a molybdenum ore grade value (number + units) "
-        "for ore, head grade, or mill feed."
+        "True ONLY if the chunk explicitly states a grade value (number + units) for the TARGET contaminant "
+        "for ore, head grade, or mill feed (i.e., solid feed material), NOT water."
     ))
 
     value: str = dspy.OutputField(desc=(
-        "Molybdenum ore grade EXACTLY as written (include number + units, e.g., '0.01% Mo', '120 ppm Mo', '80 mg/kg Mo'). "
-        "If none, return empty string."
+        "Grade value EXACTLY as written (include number + units, e.g., '0.21% Cu', '120 ppm Mo', '0.01% Mo'). "
+        "If none, empty string."
     ))
 
-    statistic: str = dspy.OutputField(desc=(
-        "One of: 'single', 'mean', 'median', 'max', 'min', 'range', 'unknown'."
+    statistic: str = dspy.OutputField(desc="One of: 'single', 'mean', 'median', 'max', 'min', 'range', 'unknown'.")
+    time_basis: str = dspy.OutputField(desc="Year/period as written. Else empty string.")
+    evidence: str = dspy.OutputField(desc=(
+        "Copy ONE full sentence OR one table row/entry verbatim that contains the TARGET contaminant and the grade value+units. "
+        "If none, empty string."
+    ))
+    confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
+    reasoning: str = dspy.OutputField(desc="One short sentence explaining why this is ore/head/mill-feed grade for the target contaminant.")
+
+# pass 3e
+# class TailingsMetal(dspy.Signature):
+#     """Extract concentration of a target contaminant in tailings or tailings production. It can take different forms (e.g., for Sulphure: sulphate or sulphide should be reported)"""
+#     contaminant: str = dspy.InputField(desc="Target contaminant/metal name, e.g., 'molybdenum', 'copper', 'sulphur'.")
+#     text: str = dspy.InputField(desc="Chunk text from ONE PDF. Do NOT combine chunks.")
+
+#     presence: bool = dspy.OutputField(desc=(
+#         "True ONLY if the chunk explicitly the contaminant concetnration (number + units) for the TARGET contaminant "
+#         "NOT in seepage or treated  water."
+#     ))
+
+#     value: str = dspy.OutputField(desc=(
+#         "Concentration EXACTLY as written (include number + units, e.g., '0.21% Cu', '120 ppm Mo', '0.01% Mo'). "
+#         "If none, empty string."
+#     ))
+
+#     form: str=dspy.OutputField(desc=(
+#         "Chemical form(s) that the contaminant is found as and measured with the concentration"
+#     ))
+
+#     statistic: str = dspy.OutputField(desc="One of: 'single', 'mean', 'median', 'max', 'min', 'range', 'unknown'.")
+#     time_basis: str = dspy.OutputField(desc="Year/period as written. Else empty string.")
+#     evidence: str = dspy.OutputField(desc=(
+#         "Copy ONE full sentence OR one table row/entry verbatim that contains the TARGET contaminant and the grade value+units. "
+#         "If none, empty string."
+#     ))
+#     confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
+#     reasoning: str = dspy.OutputField(desc="One short sentence explaining why this is ore/head/mill-feed grade for the target contaminant.")
+
+# pass 3e - optimized for "tailings material (not water)"
+class TailingsMetal(dspy.Signature):
+    """Extract contaminant concentration in tailings MATERIAL (solids or slurry), excluding any water-phase samples."""
+
+    contaminant: str = dspy.InputField(desc="Target contaminant, e.g., 'molybdenum', 'copper', 'sulphur'.")
+    text: str = dspy.InputField(desc="Chunk text from ONE PDF only. Do NOT combine chunks.")
+
+    presence: bool = dspy.OutputField(desc=(
+        "True ONLY if the chunk reports a concentration (number + units) of the TARGET contaminant "
+        "in tailings MATERIAL (e.g., 'production tailings', 'tailings', 'tailings solids', 'tailings slurry', 'tailings samples'). "
+        "Return False if the sample is water-phase: decant, supernatant, pond water, tailings water, seepage, effluent, discharge, "
+        "groundwater, surface water, porewater, or treated water."
     ))
 
-    time_basis: str = dspy.OutputField(desc=(
-        "Year/period as written (e.g., '2017', 'Q3 2021'). If not stated, empty string."
+    matrix: str = dspy.OutputField(desc=(
+        "One of: 'tailings_material', 'tailings_solids', 'tailings_slurry', 'unknown'. "
+        "Use 'tailings_material' if the text just says 'tailings' or 'production tailings' without specifying phase."
     ))
+
+    concentrations: str = dspy.OutputField(desc=(
+        "All reported concentrations for the TARGET contaminant in tailings material, EXACTLY as written. "
+        "If multiple values (e.g., total S and sulphate-S), separate with ' | '. "
+        "Examples: 'Total S: 0.25–0.91%' | 'Sulphate-S: 0.20–0.54%' | 'Cu: 0.21%'. "
+        "If none, empty string."
+    ))
+
+    species_basis: str = dspy.OutputField(desc=(
+        "For each value, state the basis/speciation as written. "
+        "Examples: 'total', 'sulphate-S', 'sulphide-S', 'SO4', 'unknown'. "
+        "If multiple, match the order of `values` and separate with ' | '."
+    ))
+
+    statistic: str = dspy.OutputField(desc="One of: 'single', 'mean', 'median', 'max', 'min', 'range', 'unknown'.")
+    time_basis: str = dspy.OutputField(desc="Year/period as written, else empty string.")
 
     evidence: str = dspy.OutputField(desc=(
-        "Copy ONE full sentence OR one table row/entry verbatim that contains BOTH Mo and the value+units. "
+        "Copy ONE full sentence OR one table row verbatim that contains the TARGET contaminant and a value+units. "
         "If none, empty string."
     ))
 
     confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
-    reasoning: str = dspy.OutputField(desc="One short sentence explaining why this is Mo ore grade (not waste rock or water).")
+
+    reasoning: str = dspy.OutputField(desc=(
+        "One short sentence justifying: (1) why this is tailings material (not water-phase) and (2) what was extracted."
+    ))
+
