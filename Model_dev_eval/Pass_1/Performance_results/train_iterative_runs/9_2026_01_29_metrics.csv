@@ -1,0 +1,41 @@
+pdf_name,gold_contaminants,pred_contaminants,matched_contaminants,n_gold_contaminants,n_pred_contaminants,n_matched_contaminants,n_matched_concern_type
+2018 Annual Reclamation Report Volume 2 Report 2 2019 03 28.pdf,"['ammonia', 'beryllium', 'cadmium', 'chromium', 'copper', 'iron', 'mercury', 'nitrate', 'silver', 'sulfate', 'zinc']","['ammonia', 'beryllium', 'cadmium', 'chromium', 'copper', 'iron', 'mercury', 'nitrate', 'silver', 'sulfate', 'zinc']","['ammonia', 'beryllium', 'cadmium', 'chromium', 'copper', 'iron', 'mercury', 'nitrate', 'silver', 'sulfate', 'zinc']",11,11,11,11
+2023 Annual WQ Report - appendices removed.pdf,[],[],[],0,0,0,0
+"2022 Annual Reclamation Report (PDF, 259 MB)-5 (2).pdf",[],[],[],0,0,0,0
+Annual Reclamation Report for 2015 Volume II Report 1.pdf,[],[],[],0,0,0,0
+Annual Reclamation Report for 2015 Volume II Report 4.pdf,"['arsenic', 'copper', 'molybdenum', 'selenium', 'sulfate']","['arsenic', 'copper', 'molybdenum', 'selenium', 'sulfate']","['arsenic', 'copper', 'molybdenum', 'selenium', 'sulfate']",5,5,5,2
+2021 Vol II Report 2 Water Quality Monitoring Report.pdf,[],[],[],0,0,0,0
+Vol II Report 2 - Highland Valley Copper 2020 Water Quality Monitoring Report (5).pdf,['arsenic'],['arsenic'],['arsenic'],1,1,1,1
+Annual Reclamation Report for 2015 Volume II Report 3.pdf,[],[],[],0,0,0,0
+Vol II Report 3 - Highland Valley Copper 2021 Groundwater Quality Report.pdf,"['ammonia', 'arsenic', 'cobalt', 'manganese', 'molybdenum', 'nitrate', 'selenium', 'sulfate', 'uranium', 'vanadium']",[],[],10,0,0,0
+2023 Annual WQ Report - appendices removed.pdf,[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 3 2019 03 28.pdf,[],[],[],0,0,0,0
+1557 2021 AnnRpt.pdf,[],[],[],0,0,0,0
+"2022 Annual Reclamation Report (PDF, 259 MB)-5 (2).pdf","['arsenic', 'copper', 'manganese', 'molybdenum', 'selenium', 'uranium']","['arsenic', 'copper', 'manganese', 'molybdenum', 'selenium', 'uranium']","['arsenic', 'copper', 'manganese', 'molybdenum', 'selenium', 'uranium']",6,6,6,6
+"2022 Annual Reclamation Report (PDF, 259 MB)-5 (2).pdf",[],[],[],0,0,0,0
+Annual Reclamation Report for 2017 - Volume I.pdf,"['ammonia', 'chromium', 'copper', 'iron', 'molybdenum', 'sulfate', 'uranium']","['ammonia', 'chromium', 'copper', 'iron', 'manganese', 'molybdenum', 'sulfate', 'uranium']","['ammonia', 'chromium', 'copper', 'iron', 'molybdenum', 'sulfate', 'uranium']",7,8,7,7
+Annual Reclamation Report for 2015 Volume II Report 1.pdf,[],[],[],0,0,0,0
+2020-03-31 2019 AnnRpt-ASF.pdf,[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 9 2019 03 28.pdf,[],[],[],0,0,0,0
+2022 AnnRpt-ASF_SW (1).pdf,[],[],[],0,0,0,0
+Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,[],[],[],0,0,0,0
+Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,['manganese'],['manganese'],['manganese'],1,1,1,1
+2021 Vol II Report 2 Water Quality Monitoring Report.pdf,[],[],[],0,0,0,0
+1557 2021 AnnRpt.pdf,[],[],[],0,0,0,0
+1557 2020 AnnRpt-ASF.pdf,[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 12 2019 03 28.pdf,[],[],[],0,0,0,0
+Annual Reclamation Report for 2015 Volume II Report 3.pdf,[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 12 2019 03 28.pdf,[],[],[],0,0,0,0
+2019 Annual Reclamation Report Volume 1 2020 04 30.pdf,['molybdenum'],['molybdenum'],['molybdenum'],1,1,1,1
+Vol II Report 2 - Highland Valley Copper 2021 Water Quality Monitoring Report - Copy.pdf,"['chloride', 'copper', 'iron', 'manganese', 'molybdenum', 'nitrate', 'selenium', 'sodium', 'strontium', 'sulfate', 'uranium', 'zinc']",[],[],12,0,0,0
+Annual Reclamation Report for 2015 Volume II Report 12.pdf,"['aluminum', 'copper', 'iron', 'lead']","['aluminum', 'copper', 'iron', 'lead']","['aluminum', 'copper', 'iron', 'lead']",4,4,4,4
+2019 AnnRpt-ASF.pdf,[],[],[],0,0,0,0
+Annual Reclamation Report for 2015 Volume II Report 12.pdf,[],[],[],0,0,0,0
+1557 2020 AnnRpt-ASF.pdf,[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 3 2019 03 28.pdf,[],[],[],0,0,0,0
+"2024 Annual Reclamation Report (PDF, 115 MB) (2).pdf","['aluminum', 'iron', 'manganese', 'molybdenum']","['aluminum', 'iron', 'manganese', 'molybdenum']","['aluminum', 'iron', 'manganese', 'molybdenum']",4,4,4,4
+Annual Reclamation Report for 2015 Volume II Report 11.pdf,[],[],[],0,0,0,0
+Annual Reclamation Report for 2017 Volume II Report 4 - 2017 Metal Leaching and Acid Rock Drainage Characterization Study.pdf,[],['arsenic'],[],0,1,0,0
+2022 AnnRpt-ASF_SW (1).pdf,[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 2 2019 03 28.pdf,[],[],[],0,0,0,0
+"2023 Annual Reclamation Report - Part 1 (PDF, 126 MB) (1).pdf",[],[],[],0,0,0,0

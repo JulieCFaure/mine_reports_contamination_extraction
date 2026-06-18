@@ -107,7 +107,15 @@ ipython_config.py
 #   https://python-poetry.org/docs/basic-usage/#commit-your-poetrylock-file-to-version-control
 #poetry.lock
 #poetry.toml
-
+.pid*.pid
+*.log
+outputs/
+faiss_indexes/
+pass2_results.csv
+superseded_results/
+__pycache__/
+.ipynb_checkpoints/
+git add .gitignore
 # pdm
 #   Similar to Pipfile.lock, it is generally recommended to include pdm.lock in version control.
 #   pdm recommends including project-wide configuration in pdm.toml, but excluding .pdm-python.
@@ -240,6 +248,9 @@ reports/
 outputs/
 out/
 runs/
+*.pid
+pass2_results.csv
+superseded_results/
 logs/
 *.log
 *.tmp
@@ -272,3 +283,4 @@ hf_spaces/
 *.yaml
 
 Untitled-*
+

@@ -1,0 +1,2764 @@
+row_id,contaminant,concern_type,pdf_name,year_chunk,text,measurement_name,location_of_concern,source_context,seasonality,seepage_concentration,other_concentration,site_name,year_of_measurement,month_of_measurement,date_details,notes,pred_mentions_json,pred_n_mentions,pred_measurement_name,pred_location_of_concern,pred_source_context,pred_seasonality,pred_seepage_concentration,pred_other_concentration,pred_site_name,pred_year_of_measurement,pred_month_of_measurement,pred_date_details,pred_notes
+0,molybdenum,increasing trend,2019 Annual Reclamation Report Volume 1 2020 04 30.pdf,2019,"at the permit sites within the area. Dissolved copper was identified as a parameter of interest at all of the 
+permit sites. Cumulative water quality analysis identified total nitrogen, nitrate, nitrite, total phosphorus, 
+pH, total iron, and total copper as parameters with significant increasing trends in some HVC monitoring 
+sites within the Trojan-Bethlehem area. Sulphate and molybdenum exhibited both significant increasing 
+and decreasing trends depending on the monitoring site.
+Highmont Pits and Shula Flats Area
+There are three permit sites in the Highmont Pits and Shula Flats Brook area. No permit limits have been 
+established in Permit PE-376 for this area. All sites were in compliance with required sampling and 
+frequency. Parameters of interest identified in at least one sample at the permit sites within the area 
+included nitrate, sulphate, dissolved aluminum, dissolved copper, dissolved iron, molybdenum, selenium,",unknown,unknown,unknown,,,,,,,,"could possible be ""permitted discharge site"" given the first sentence but I am not too sure that sentence also applies to Mo in this chunk","[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highmont Pits and Shula Flats Brook area"",
+  ""year_of_concern"": 2019,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Sulphate and molybdenum exhibited both significant increasing and decreasing trends depending on the monitoring site.""
+}]",1,,,unknown,,,,,,,,
+1,molybdenum,increasing trend,Annual Reclamation Report for 2015 Volume II Report 3.pdf,2015,"appear to have elevated metal concentrations, and an increase in molybdenum concentrations 
+in surface sediments is apparent over the last 15 years. There is no sediment guideline proposed 
+for Mo because there is no evidence that it causes harm to benthic invertebrates or other benthic 
+organisms (CCME, 2010).  Further, only the upper few centimeters of sediment interact with the 
+water column or benthic invertebrates.  As time goes on, progressive sediment deposition will 
+seal off the deeper sediments. In conclusion, Bethlehem seepage has measurable impacts on 
+Bose Lake water and sediments.",in sediment,creek or river or lake,downstream of tailings,,,,,several years (specify below),,2000-2015,increase in lake sediments linked to seepage from Bethlehem,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""sediment"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Bose Lake"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""over the last 15 years up to 2015"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text notes an increase in molybdenum concentrations in surface sediments over the last 15 years and links Bethlehem seepage to impacts on Bose Lake water and sediments.""
+}]",1,,,downstream of tailings,unknown,,,,,,over the last 15 years up to 2015,
+2,nitrogen,decreasing trend,2019 AnnRpt-ASF.pdf,2019,"total iron, dissolved iron, manganese, molybdenum and uranium. Cumulative water quality analysis 
+identified pH, total iron, and molybdenum as parameters with increasing trends in some HVC monitoring 
+sites within Highmont TSF area. Total nitrogen, nitrate, and sulphate exhibited decreasing trends at 
+HVC Site 208; total copper also exhibited a decreasing trend at HVC Site 209.
+Guichon Creek Area
+Four permit sites are present in the Guichon Creek area. No permit limits are established in Permit PE-376 
+for this area. All sites were in compliance with required sampling frequency and parameters. All 2019 
+monitoring results were instead screened to WQGs, which identified nitrate, dissolved aluminum, 
+total chromium, dissolved copper, and uranium as parameters of interest in at least one sample within 
+the area. Cumulative water quality analysis identified total iron as the only parameter exhibiting an",total,unknown,near mine influence,,,,,,,,"we know it's in the TSF area, but not much more details","[{""measurement_type"":""total"",""sample_medium"":""water"",""environment_or_facilty_location"":""monitoring well"",""source_context"":""unknown"",""seasonality"":""unknown"",""other_seasonality"":"""",""seepage_concentration"":"""",""other_concentration"":"""",""concern_location_name"":""HVC Site 208"",""year_of_concern"":2019,""month_of_concern"":""unknown"",""date_details"":""2019"",""confidence"":0.9,""evidence"":""The text states 'Total nitrogen, nitrate, and sulphate exhibited decreasing trends at HVC Site 208', indicating a decreasing trend for total nitrogen in 2019.""}]",1,,,unknown,unknown,,,,,,2019,
+3,selenium,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"WQGs in 2017. All permit requirements were met at this site in 2017.
+Highmont Area
+Fourteen permit sites are present in the Highmont area; two of these sites have permit limits established by 
+Permit PE-376. Parameters of interest with concentrations that were greater than 80% or exceeded permit 
+limits or WQGs at Highmont area permit sites include pH, sulphate, nitrogen species (ammonia, nitrate, and 
+nitrite), total arsenic, chromium, copper, iron, manganese, molybdenum, selenium, and uranium, and 
+dissolved aluminum and iron concentrations.
+Site 24 (HVC Site 104) – Highmont Tailings Pond
+All permit requirements were met at this site in 2017. No permit limits apply to the Highmont Tailings Pond; 
+however, metal concentrations were high and concentrations of various parameters exceeded BC aquatic 
+life WQGs, including ammonia, and total copper and molybdenum. Total molybdenum concentrations also",unknown,unknown,unknown,,,,,2017,,,too vague to know really where the measurement was performed. were not even sure that it was performed at permitted site.,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""tailings pond"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highmont Tailings Pond"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that selenium concentrations exceeded BC aquatic life WQGs at the Highmont Tailings Pond in 2017.""
+}]",1,,,downstream of tailings,unknown,,,,,,,
+4,selenium,parameter of interest,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"total uranium; though sulphate, dissolved cadmium, and total uranium did not approach or exceed WQG 
+and thus were not considered parameters of interest. Total and dissolved iron were also elevated at 
+Site 212 compared to reference sites and were considered parameters of interest, consistently exceeded 
+WQG (Figures 3.2-24 to 3.2-36).
+The receiving environment sites, in particular Sites 305 and 307, tended to have elevated total 
+molybdenum, total selenium, and total uranium compared to reference sites, and these parameters were 
+identified as parameters of interest (Figures 3.2-34 and 3.2-36). Total molybdenum was identified as 
+a parameter of interest for all four sites (Sites 304, 906, 305, and 307), total selenium was identified as 
+a parameter of interest at Site 307 only, and total uranium was identified as a parameter of interest at 
+Sites 305 and 307. Dissolved copper was identified as parameter of interest at all four receiving",total,creek or river or lake,downstream of tailings,,,,,2021,,,"ds of unspecified mine influence could also make sense. used query ""Sites 305 and 307"".","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 307"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence "": ""Total selenium was identified as a parameter of interest at Site 307 only.""
+}]",1,,,unknown,unknown,,,,,,,
+5,selenium,increasing trend,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"reference site, which is not influenced by the mine. Sulphate, nitrate, total molybdenum, total selenium, 
+total uranium, and in some months dissolved copper, were notably elevated at HVC Site 320 (Highmont 
+Creek below Waste Dumps) compared to the reference site and most consistently exceeded applicable 
+WQG. The trend analysis also identified increases in concentrations of four of these parameters 
+(sulphate, nitrate, total molybdenum, and total selenium) over the 2000 to 2021 monitoring period. This 
+water was sent to process and not discharged to the environment in 2021.
+Although concentrations greater than drinking WQG were observed at Site 600, Site 605 (Shula Well - 
+13) is the primary drinking well and was consistently used as the drinking water source in 2021. No 
+parameters of interest were identified at Site 605, but the trend analysis identified increases in total 
+arsenic and strontium concentrations over the 2000 to 2021 period.
+Highmont East Area",total,creek or river or lake,downstream of waste rock,,,,,several years (specify below),,2000 to 2021,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""HVC Site 320 (Highmont Creek below Waste Dumps)"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2000 to 2021"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Trend analysis identified increases in total selenium concentrations over the 2000 to 2021 monitoring period at HVC Site 320 (Highmont Creek below Waste Dumps).""
+}]",1,,,downstream of waste rock,unknown,,,,,,2000 to 2021,
+6,cadmium,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 - Volume I.pdf,2017,"chromium, copper, iron, and zinc are elevated naturally in the area.
+Site 1 (HVC Site 101) – Highland Valley Tailings Pond Supernatant
+Highland Valley TSF is the Mine’s active tailings facility and also acts as a reservoir for the process water 
+inventory, which is recycled in the ore processing operation. pH levels and concentrations of ammonia, 
+nitrate, nitrite, sulphate, total arsenic, chromium, mercury, molybdenum, and selenium, and dissolved 
+cadmium were above the BC aquatic life WQGs. In addition to exceeding the BC aquatic life long-term 
+average WQG, total molybdenum concentrations also exceeded the BC wildlife WQGs at this site in 
+2017. There are no surface water discharges to the environment from the TSF and therefore, 
+exceedances of WQGs are not relevant as there are no potential risks to aquatic life.
+Site 11 (HVC Site 201) – LL Dam Monitoring Well
+Total chromium and uranium concentrations were above their respective aquatic life WQGs in 2017 in the",dissolved,tailings,not applicable,,,,Site 1 (HVC Site 101) – Highland Valley Tailings Pond Supernatant Highland Valley TSF,2017,,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""tailings pond"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highland Valley Tailings Pond Supernatant"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The text states that dissolved cadmium concentrations were above the BC aquatic life WQGs in 2017 at the Highland Valley Tailings Pond Supernatant.""
+}]",1,,,near mine influence,unknown,,,,,,2017,
+7,oxygen,parameter of interest,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"January, March and May (1, 5 and 9 m depth), June (1, 5, 8 m depth) and September (0, 1, 5, 8 m depth).
+Parameters of interest with concentrations that approached but were not greater than WQGs in at least 
+one sample included ammonia, which approached the BC long-term chronic aquatic life WQG in March 
+(9 m depth) and September (8 m depth; Figure 3.2-48; Appendix C).
+3.2.5.5 
+Summary
+In the Highmont East area, water quality was monitored and assessed for parameters of interest in the 
+tailings ponds and tailings pond seepage and one receiving environment site (Site 908) on Billy Lake. 
+A total of 13 parameters of interest were identified, seven of which were identified for Billy Lake (dissolved 
+oxygen, ammonia, dissolved copper, total iron, dissolved iron, total manganese, and total molybdenum; 
+Table 3.2-4). Concentrations of most parameters of interest in Billy Lake (ammonia, total iron, dissolved",dissolved,creek or river or lake,downstream of tailings,,,,,2021,,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 908 on Billy Lake"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""January; March; May; June; September"",
+  ""date_details"": ""January, March, May, June, September"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text lists dissolved oxygen as a parameter of interest in Billy Lake (Site 908) and notes sampling at various depths during the months of January, March, May, June and September, indicating monitoring of dissolved oxygen in lake water downstream of tailings ponds.""
+}]",1,,,downstream of tailings,unknown,,,,,,"January, March, May, June, September",
+8,molybdenum,parameter of interest,2018 Annual Reclamation Report Volume 2 Report 2 2019 03 28.pdf,2018,"PE-376 for this area. All sites were in compliance with required sampling frequency and parameters, with 
+two exceptions. Orthophosphate and TOC were recorded in May and July instead of June at two of the 
+sites. All 2018 monitoring results were instead screened to applicable WQG, which identified ammonia, 
+nitrate, sulphate, dissolved aluminum, total and dissolved iron, dissolved cadmium, total arsenic, chromium, 
+copper, manganese, molybdenum, selenium, uranium, and zinc as parameters of interest in at least one 
+sample at the permit sites within the area. Copper and molybdenum were identified as parameters of 
+interest at the majority of these permit sites. Cumulative water quality analysis identified, nitrite, and iron as 
+parameters with significant increasing trends in some HVC monitoring sites within the Bethlehem area. 
+Total nitrogen, nitrate, phosphorus, sulphate, and total copper, and molybdenum exhibited both significant",unknown,unknown,near mine influence,,,,,2018,,,,"[{""measurement_type"":""unknown, not applicable"",""sample_medium"":""water"",""environment_or_facilty_location"":""unknown, not applicable"",""source_context"":""unknown"",""seasonality"":""unknown"",""other_seasonality"":"""",""seepage_concentration"":"""",""other_concentration"":"""",""concern_location_name"":""Bethlehem area"",""year_of_concern"":2018,""month_of_concern"":""unknown"",""date_details"":"""",""confidence"":0.9,""evidence "": ""Molybdenum was listed as a parameter of interest at the majority of permit sites in the 2018 monitoring results for the Bethlehem area.""}]",1,,,unknown,unknown,,,,,,,
+9,manganese,parameter of interest,Vol II Report 3 - Highland Valley Copper 2021 Groundwater Quality Report.pdf,2021,"concentrations (Figure F14). The presence of sulphate in groundwater in these areas is indicative of seepage 
+from the Highland TSF. Seepage in the Lower Sand and Gravel is being managed through the SAMP. Seepage in 
+the Upper Sand and Gravel likely flows to drains located below the L-L Dam or migrates within the Upper Till 
+aquitard unit (KCB, 2021). Sulphate concentrations in other areas of the Mine are less than the CSR DW standard 
+and were below 100 mg/L in 2021 (Figure F3).
+6.1.3 
+Dissolved Metals
+Metals identified as POIs at HVC include: copper, molybdenum and arsenic associated with the deposit; and 
+selenium, chromium, cobalt, lithium, manganese, uranium that are elevated in area wells and may or may not be 
+present in the local geology. Their presence may be due to rock mineralization and not necessarily be indicative 
+of mine effects on groundwater.
+Dissolved Copper
+Copper is enriched in the rock of the HVC copper mine and is an indicator of potential mine influence and/or",dissolved,monitoring well,unknown,,,,,2021,,,POI is parameter of interest,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""monitoring well"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""area wells"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Manganese is listed among dissolved metals elevated in area wells, identified as a parameter of interest.""
+}]",1,,,unknown,unknown,,,,,,,
+10,sulphate,exceedance of guideline or regulatory limit,Vol II Report 2 - Highland Valley Copper 2021 Water Quality Monitoring Report - Copy.pdf,2021,"605). A total of 13 parameters of interest were identified. A number of parameters of interest were 
+identified for all sites, including the reference site, which is not influenced by the mine (Table 3.2-4).
+Sulphate, nitrate, total molybdenum, total selenium, total uranium, and in some months dissolved copper, 
+were notably elevated at HVC Site 320 (Highmont Creek below Waste Dumps) compared to the 
+reference site and most consistently exceeded applicable WQG.
+Although concentrations greater than drinking WQG were observed at Site 600 (Shula Well –12), it was 
+not used for provision of drinking water, and is currently being deepened.  Site 605 (Shula Well – 13) is 
+the primary drinking well and was consistently used as the drinking water source in 2021.",,creek or river,downstream of waste rock,,,,,2021,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""HVC Site 320 (Highmont Creek below Waste Dumps)"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Sulphate was notably elevated at HVC Site 320 (Highmont Creek below Waste Dumps) and most consistently exceeded applicable WQG.""
+}]",1,,,downstream of waste rock,unknown,,,,,,,
+11,copper,decreasing trend,Annual Reclamation Report for 2017 Volume II Report 3 - 2017 Aquatic Research and Reclamation of Mine Ponds and Assessment of Adjacent Lakes.pdf,2017,"sediments had more Cu and Mo than Billy Lake sediments. All three natural lakes had lower 
+copper concentrations in 2013 surface sediment samples than in preceding years.
+Figure 4.1-3: Surface sediment total copper, total molybdenum and phosphorus (mg/kg) 
+for 1999 - 2013 samples (n= number of samples) 
+ 
+Reclaimed tailings pond surface sediments (0 - 5 cm) showed organic accumulations and they 
+contained copper concentrations near 1000 mg/kg T-Cu, in the concentration order Bethlehem 
+> Trojan > Highmont. They also contained more than 300 mg/kg T-Mo in the concentration order 
+Highmont >> Trojan > Bethlehem (Figure 4.1-3).",in sediment,creek or river or lake,downstream of tailings,,,1000 mg/kg,,several years (specify below),,1999 - 2013,"from ""Billy lake"" query: "" Unlike Bose Lake, Billy Lake only receives a portion of the seepage from  the HVC tailings adjacent to it""","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""sediment"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""natural lakes"",
+  ""year_of_concern"": 2013,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2013"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that all three natural lakes had lower copper concentrations in 2013 surface sediment samples than in preceding years, indicating a decreasing trend.""
+}]",1,,,unknown,unknown,,,,,,2013,
+12,molybdenum,increasing trend,2019 Annual Reclamation Report Volume 1 2020 04 30.pdf,2019,"demonstrated the largest difference between recent and oldest sediments. For example, there was an 
+apparent increasing trend in surface sediment molybdenum at Huestis pit lake over the past 10 years. Of 
+the adjacent natural lakes, sediments demonstrate the greatest mine influence at Bose Lake, a lower 
+influence at Billy Lake and a minimal influence at Mamit Lake.
+Foliage sampling is conducted every two years, and will resume in 2020. 2018 monitoring indicated an 
+ongoing trend towards lower metals concentrations in riparian plants grown on reclaimed tailings at HVC 
+as available soil metals are exhausted. Similar trends were also observed in metals concentrations in 
+aquatic plants collected at HVC, where metals were removed from sediment pore water by SRB.
+Reclamation at HVC is ongoing and there were several major success stories from 2019 work including:
+ 
+Excellent winter anaerobic bioreactor function (many metals, sulphate) detected at Highmont 
+tailings pond
+",in sediment,pit lake,not applicable,,,,Huestis pit lake,several years (specify below),,2010-2020,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""sediment"",
+  ""environment_or_facilty_location"": ""pit lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Huestis pit lake"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""over the past 10 years up to 2019"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text notes an apparent increasing trend in surface sediment molybdenum at Huestis pit lake over the past 10 years.""
+}]",1,,,unknown,unknown,,,,,,over the past 10 years up to 2019,
+13,aluminium,increasing trend,Vol II Report 2 - Highland Valley Copper 2021 Water Quality Monitoring Report - Copy.pdf,2021,"Four parameters of interest were identified for receiving environment Site 352 (Guichon Creek at 
+Highway 97C; dissolved aluminum, total chromium, total iron, and dissolved oxygen). Concentrations of 
+these parameters at Site 352 were similar to or lower than concentrations observed at the reference site. 
+The trend analysis identified increases in dissolved aluminum at both Site 352 and the reference site over 
+the monitoring period and an increase in total iron at Site 352. A number of other trends were identified in 
+the temporal analysis for Site 352 but these trends were not for parameter of interest identified in 2021.
+Two parameters of interest were identified for receiving environment Site 308 (Dupuis Creek near Mouth 
+at Mamit Lake; dissolved oxygen and dissolved copper). Dissolved oxygen concentrations were similar to 
+concentrations observed at the reference site. Dissolved copper concentrations were slightly higher at",dissolved,creek or river or lake,upstream of mine influence / reference site,,,,,2021,,,probably 2021 but could be the years before too because it's a trend,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 352 (Guichon Creek at Highway 97C)"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""over the monitoring period up to 2021"",
+  ""confidence"": 0.95,
+  ""evidence "": ""Trend analysis identified increases in dissolved aluminum at Site 352 over the monitoring period.""
+}]",1,,,unknown,unknown,,,,,,over the monitoring period up to 2021,
+14,selenium,increasing trend,Annual Reclamation Report for 2017 Volume II Report 4 - 2017 Metal Leaching and Acid Rock Drainage Characterization Study.pdf,2017,"to or less than 0.06% and negligible difference in ARD potential between size fractions.
+• 
+Arsenic, copper, manganese, molybdenum, selenium, and uranium concentrations in the 
+production overburden were typically within historical ranges.
+• 
+Analysis of trends in tailings seep chemistry from 2009 to 2017 showed concentration peaks 
+in sulphate and dissolved molybdenum following freshet have increased at the Bethlehem 
+and Trojan tailings seep monitoring sites with concentrations likely influenced by an 
+unusually intense period of snowmelt in May.
+• 
+Analysis of trends in waste rock seep chemistry from 2009 to 2017 showed concentration 
+peaks in sulphate, nitrate, and dissolved molybdenum and selenium following freshet have 
+increased at the Lornex north-west waste rock dump seepage pond (site 202) with 
+concentrations likely influenced by an unusually intense period of snowmelt in May.
+• 
+Petrographic examination of the field barrel samples could not verify the presence of iron",total,seepage,downstream of waste rock,concern linked to freshet,,,,several years (specify below),,2009 to 2017,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""linked to freshet"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Lornex north-west waste rock dump seepage pond (site 202)"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""May"",
+  ""date_details"": ""2009 to 2017, with peaks following freshet in May"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Analysis of trends in waste rock seep chemistry from 2009 to 2017 showed concentration peaks in dissolved selenium following freshet, increasing at the Lornex north‑west waste rock dump seepage pond (site 202) with concentrations likely influenced by an unusually intense period of snowmelt in May.""
+}]",1,,,downstream of waste rock,linked to freshet,,,,,,"2009 to 2017, with peaks following freshet in May",
+15,molybdenum,increasing trend,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"permitted water quality parameters were generally stable over time. Statistically significant temporal trends 
+in observed water quality are discussed in the following sections.
+4.4.1 
+Highmont Creek above Influence of Mining, Site 375
+Molybdenum was identified as significantly increasing over 2012 to 2017 at site 375 (Table 4.4-1) and was 
+identified as being greater than applicable criteria in Section 3.2.4. The 2012 to 2014 median molybdenum 
+concentration at site 375 was 0.4 mg/L, which increased to 0.7 mg/L from 2015 to 2017. This catchment is 
+likely influenced by the extensive logging undertaken in 2012 in the upper portion of the watershed.",unknown,creek or river or lake,upstream of mine influence / reference site,,,"The 2012 to 2014 median molybdenum concentration at site 375 was 0.4 mg/L, which increased to 0.7 mg/L from 2015 to 2017",,several years (specify below),,2012 to 2017,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""upstream of mine influence / reference site"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": ""0.4 mg/L (median 2012‑2014) and 0.7 mg/L (median 2015‑2017) in Highmont Creek site 375"",
+  ""concern_location_name"": ""Highmont Creek site 375"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2012 to 2017"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Molybdenum median concentrations increased from 0.4 mg/L (2012‑2014) to 0.7 mg/L (2015‑2017) at Highmont Creek site 375, indicating an increasing trend.""
+}]",1,,,upstream of mine influence / reference site,,,0.4 mg/L (median 2012‑2014) and 0.7 mg/L (median 2015‑2017) in Highmont Creek site 375,,,,2012 to 2017,
+16,copper,elevated levels,2018 Annual Reclamation Report Volume 2 Report 14 2019 03 28.pdf,2018,"salvage areas, require confirmation in the field during salvage operations.
+6. RECOMMENDATIONS
+We recommend that elemental analysis of plant tissue be incorporated into future surficial
+materials assessments conducted prior to mining disturbance. These data in combination
+with laboratory soil analyses will provide a baseline for plant tissue elemental concentrations
+in the pre-disturbance environment. Vegetation growing in mining areas where naturally
+mineralized materials occur in proximity to ore bodies may have naturally higher tissue
+elemental concentrations when compared to vegetation in other reference ecosystems.
+Elevated copper and molybdenum concentrations existing in plant tissue in the pre-
+disturbance environment should be noted in the interpretation of any metal-uptake studies
+that might be conducted following revegetation of placed materials.
+7. REFERENCES
+BC Ministry of Energy, Mines and Petroleum Resources, 2008. Health, safety and reclamation",in tissue/leaves etc.,vegetation,not applicable,,,,,2018,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""vegetation"",
+  ""environment_or_facilty_location"": ""generally plant site / pit site"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""plant tissue"",
+  ""year_of_concern"": 2018,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text notes elevated copper concentrations in plant tissue in the pre‑disturbance environment, recommending baseline tissue analysis.""
+}]",1,,,near mine influence,unknown,,,,,,,
+17,aluminium,parameter of interest,2022 AnnRpt-ASF_SW (1).pdf,2022,"other months in October. Total molybdenum concentrations at both receiving environment sites were 
+greater than concentrations at the reference site. The parameters of interest identified in the receiving 
+environment that were not also identified at the reference site were total beryllium, total molybdenum, 
+total aluminum, and dissolved copper. The trend analysis identified increases in dissolved aluminum at 
+both Site 352 and the reference site over the monitoring period and an increase in total iron at Site 352. 
+A number of other trends were identified in the temporal analysis for Site 308 but these trends were not 
+for parameters of interest identified in 2022.
+Results of the water quality monitoring are being used to inform the water balance and water quality models 
+that are used for operational, closure planning, and permitting purposes. For closure planning, models are 
+being used to inform both the overall approach to reclamation and closure of the HVC mine site, including",total and dissolved,creek or river or lake,upstream of mine influence / reference site,existing but unknown seasonality,,,site 352,2022,Several months (specify),"not many details on the months, but seems several","I did a quick query ""site 352"" but coulnt find enough info in the first 20 chunks. I know ""(HVC Site 352) – Guichon Creek below Highway 97C Junction""","[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""downstream of unspecified mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 352"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""October"",
+  ""date_details"": ""October (year not specified beyond 2022)"",
+  ""confidence"": 0.9,
+  ""evidence "": ""The text notes an increase in dissolved aluminum at Site 352 (and the reference site) identified as a parameter of interest, with measurements described as dissolved aluminum in water.""
+}]",1,,,downstream of unspecified mine influence,unknown,,,,,,October (year not specified beyond 2022),
+18,iron,increasing trend,2022 AnnRpt-ASF_SW (1).pdf,2022,"and in some cases lower than, concentrations observed at the reference site in 2022 with the exception of 
+total molybdenum. Site 352 had elevated values of most parameters of interest in September (total 
+beryllium, total aluminum, total iron, total chromium and dissolved oxygen) that decreased to typical 
+values in October. Total molybdenum concentrations at both receiving environment sites were greater 
+than concentrations at the reference site. The only parameters that were identified as a parameters of 
+interest in the receiving environment that were not also identified at the reference site were total 
+beryllium, total molybdenum, total aluminum, and dissolved copper. The trend analysis identified 
+increases in dissolved aluminum at both Site 352 and the reference site over the monitoring period and 
+an increase in total iron at Site 352. A number of other trends were identified in the temporal analysis for",total,creek or river or lake,downstream of unspecified mine influence,,,,,2022,September,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 352"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""September"",
+  ""date_details"": ""September 2022"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Total iron concentrations increased at Site 352 during September 2022.""
+}]",1,,,unknown,unknown,,,,,,September 2022,
+19,copper,exceedance of guideline or regulatory limit,2019 AnnRpt-ASF.pdf,2019,"aquatic life guidelines. Monitoring data showed that dissolved copper concentrations were elevated across 
+the HP-SF area, consistent with regional geology and mineralization. Dissolved copper concentrations were 
+observed to be greater than the BC BLM long-term chronic aquatic life WQG at all three of the permitted 
+surface water quality monitoring sites (HVC Sites 375, 320, and 305; Table 3.2-4; Figure 3.2-44 and 
+Figure 3.2-47). At Highmont Creek below the waste dump (HVC Site 320), dissolved copper concentrations 
+also came within 80% of the short-term acute BC BLM aquatic life guideline in April, May, July and August, 
+and one observation in April that exceeded the short-term acute WQG. Although dissolved copper 
+exceedances have been observed at the reference site upstream of mine influence (HVC Site 375), copper 
+concentrations downstream of the waste rock dump (HVC Site 320) have generally been higher relative to 
+HVC Site 375.",dissolved,creek or river or lake,downstream of waste rock,concern associated with spring,,,,2019,April,,"picked spring and summer given the dates, but the exceedance itself only in April","[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highmont Creek below the waste dump (HVC Site 320)"",
+  ""year_of_concern"": 2019,
+  ""month_of_concern"": ""April; May; July; August"",
+  ""date_details"": ""observations in April, May, July and August 2019"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Dissolved copper concentrations at HVC Site 320 exceeded BC BLM chronic aquatic life WQG and approached the short‑term acute WQG in April, May, July and August 2019.""
+}]",1,,,downstream of waste rock,unknown,,,,,,"observations in April, May, July and August 2019",
+20,manganese,increasing trend,"2024 Annual Reclamation Report (PDF, 115 MB) (2).pdf",2024,"issue instead of actual conditions. Statistically significant increasing trends were identified for sulphate
+(Site 201), total aluminum (Site 342), total iron (Site 342), total manganese (Site 201), and total copper
+(Site 201) at permitted sites. Statistically significant decreasing trends were identified for sulphate (Sites 
+301 and 342), total aluminum (Sites 315 and 379), total barium (Sites 301 and 342), total iron (Site 379), 
+and dissolved iron (Site 379) at permitted sites. Within Pukaist Creek (Sites 301 and 342) there were 
+decreasing trends visible for sulphate, total chromium, total molybdenum, and uranium at both sites. 
+Relative to the reference concentrations collected from Woods Creek (Site 315) the concentrations of 
+sulphate and dissolved molybdenum and uranium were higher in Pukaist Creek (Sites 301 and 342). The 
+concentrations of dissolved copper and manganese between the reference and receiving locations were",total,monitoring well,downstream of tailings,,,,,2024,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""permitted discharge site"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 201"",
+  ""year_of_concern"": 2024,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.95,
+  ""evidence"": ""Statistically significant increasing trend for total manganese at Site 201 (permitted site).""
+}]",1,,,unknown,unknown,,,,,,,
+21,mercury,parameter of interest,2022 AnnRpt-ASF_SW (1).pdf,2022,"Table 4.4 
+Physical properties of sediment collected for the 2022 THVCP AABMP.
+Sediment characteristics
+Reference Site 
+Exposure Sites
+Calling Lake 
+Bose Lake 
+Gnawed 
+Reservoir
+Trojan Tailings
+Pond
+CAL1 
+CAL2 
+BOS2 
+BOS3
+GNA 
+TTP2 
+TTP3 
+(outlet) 
+(inlet) 
+(inlet) 
+(outlet)
+% Gravel (>2 mm) 
+<1.0 
+<1.0 
+<1.0 
+<1.0 
+<1.0 
+<1.0 
+<1.0
+% Sand (0.063 - 2.0 mm) 
+1.6 
+<1.0 
+8.1 
+14.4 
+3 
+7.4 
+7.6
+% Silt (0.063 - 4 µm) 
+88.4 
+89.3 
+83.5 
+73.1 
+85.2 
+71.4 
+83.2
+% Clay (<4 µm) 
+10 
+9.8 
+8.4 
+12.4 
+11.8 
+21.2 
+9.2
+%TOC 
+25.8 
+21.3 
+9.05 
+7.36 
+15.4 
+0.879 
+1.05
+4.2.2.2 
+Parameters of Interest
+Seven metals; arsenic, copper, mercury, molybdenum, lead, selenium, and zinc were identified as
+parameters of interest for the 2022 AABMP sediment analyses.
+Concentrations of copper exceeded the CCME sediment quality guidelines, including the probable effect
+level (PEL) at all lentic sites except Bose Lake (BOS3) (Table 4.5). The greatest concentrations occurred",in sediment,unknown,unknown,,,,,2022,,,seems to be both at the ref site and near mine influence,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""sediemnt"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": """",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.95,
+  ""evidence"": ""Seven metals; arsenic, copper, mercury, molybdenum, lead, selenium, and zinc were identified as parameters of interest for the 2022 AABMP sediment analyses.""
+}]",1,,,unknown,unknown,,,,,,,
+22,molybdenum,exceedance of guideline or regulatory limit,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"reference site, which is not influenced by the mine. Sulphate, nitrate, total molybdenum, total selenium, 
+total uranium, and in some months dissolved copper, were notably elevated at HVC Site 320 (Highmont 
+Creek below Waste Dumps) compared to the reference site and most consistently exceeded applicable 
+WQG. The trend analysis also identified increases in concentrations of four of these parameters 
+(sulphate, nitrate, total molybdenum, and total selenium) over the 2000 to 2021 monitoring period. This 
+water was sent to process and not discharged to the environment in 2021.
+Although concentrations greater than drinking WQG were observed at Site 600, Site 605 (Shula Well - 
+13) is the primary drinking well and was consistently used as the drinking water source in 2021. No 
+parameters of interest were identified at Site 605, but the trend analysis identified increases in total 
+arsenic and strontium concentrations over the 2000 to 2021 period.
+Highmont East Area",total,creek or river or lake,downstream of waste rock,,,,,2021,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""HVC Site 320 (Highmont Creek below Waste Dumps)"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2000 to 2021 monitoring period"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Total molybdenum concentrations at HVC Site 320 (Highmont Creek below Waste Dumps) were notably elevated and most consistently exceeded applicable water quality guidelines.""
+}]",1,,,downstream of waste rock,unknown,,,,,,2000 to 2021 monitoring period,
+23,lead,elevated levels,Annual Reclamation Report for 2015 Volume II Report 12.pdf,2015,"concentrations in juice and soil.
+4.4.5. Summary of patterns in soapberry materials
+Overall, results show that there were eight metals with higher concentrations near to the
+mine than farther away for at least one or more of the four soapberry materials. The elevated
+metals include aluminum, arsenic, barium, copper, iron, lead, manganese, and strontium
+(Table 4‐2). For some metals, the dusting effect on a given plant part (i.e., leaves and berries)
+or derivative (i.e., tea and juice) is detectable as a concentration decrease with increasing
+distance from the active mine boundary, whereas other metals are detectable as having a
+higher concentrations near the mine than within the Lac Le Jeune reference area (Table 4‐2).
+Some metals display both patterns.
+The metals showing statistically significant dust effects differ across the four soapberry
+materials for two reasons:
+1. Soapberry leaves, tea, berries and juice are different materials, and are analyzed",in tissue/leaves etc.,vegetation,not applicable,,,,,2015,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""vegetation"",
+  ""environment_or_facilty_location"": ""generally plant site / pit site"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""soapberry materials"",
+  ""year_of_concern"": 2015,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence "": ""The text notes that lead concentrations were higher near the mine than farther away in the four soapberry materials (leaves, tea, berries, juice).""
+}]",1,,,near mine influence,unknown,,,,,,,
+24,molybdenum,increasing trend,Annual Reclamation Report 2020 20210331 - Volume 1_Redacted (1).pdf,2020,"dissolved copper, total and dissolved iron, total manganese, and total molybdenum as parameters with 
+significant increasing trends in some monitoring sites within the Trojan-Bethlehem area. pH, DO, TSS, 
+chloride, sulphate, total nitrogen, nitrate, nitrite, total phosphorus, total arsenic, total boron, total and 
+dissolved copper, total iron, total manganese, total molybdenum were identified as parameters with 
+significant decreasing trends.
+Highmont Pits and Shula Flats Area
+There are three permit sites and two voluntary sites in the Highmont Pits and Shula Flats area. No permit 
+limits have been established in Permit PE-376 for this area. The three permit sites were in compliance 
+with required sampling and frequency. The 2020 monitoring results were screened against applicable 
+WQGs, which identified DO, total dissolved solids (TDS), sulphate, nitrate, nitrite, dissolved aluminum,",total,unknown,unknown,,,,,2020,,,"not much info, except that its in the Trojan-Bethlehem area","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown, not applicable"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Trojan-Bethlehem area"",
+  ""year_of_concern"": 2020,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2020 monitoring results"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that total molybdenum was identified as a parameter with significant increasing trends in some monitoring sites within the Trojan‑Bethlehem area.""
+}]",1,,,unknown,unknown,,,,,,2020 monitoring results,
+25,selenium,exceedance of guideline or regulatory limit,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"and the BC short-term acute aquatic life WQG from January to April and July to December. At Site 220, 
+total selenium (Figure 3.2-35) was greater than the BC alert concentration in April and May and approached 
+the alert concentration in January to March, June, August, and December.
+3.2.3.6 
+Receiving Environment
+Four receiving environment sites associated with the permit were monitored in the Trojan-Bethlehem 
+area, including Site 304 (Trojan Creek at End of Diversion), Site 906 (Bose Lake), Site 305 (Witches 
+Brook Downstream of Highmont Creek), and HVC 307 (Witches Brook Upstream of Guichon Creek). 
+These sites are all natural lakes or streams, which receive mine-influenced water.
+The four receiving environment sites had dissolved oxygen concentrations lower than WQG and dissolved 
+copper and total molybdenum concentrations greater than WQG. Two sites had total uranium concentrations",total,unknown,unknown,,,,,2021,April,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of unspecified mine influence"",
+  ""seasonality"": ""other seasonality"",
+  ""other_seasonality"": ""higher total selenium concentrations observed in April and May, with approaches to alert levels in other months"",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 220"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""April; May"",
+  ""date_details"": ""exceedance observed in April and May 2021"",
+  ""confidence"": 0.95,
+  ""evidence"": ""total selenium was greater than the BC alert concentration in April and May""
+}]",1,,,downstream of unspecified mine influence,other seasonality,,,,,,exceedance observed in April and May 2021,
+26,sulphate,decreasing trend,2019 AnnRpt-ASF.pdf,2019,"Site Name
+Significant Increasing 
+Temporal Trends
+Significant Decreasing 
+Temporal Trends
+805 
+Iona Pit 
+Sulphate 
+Total Nitrogen, Nitrate
+Notes: 
+Unless otherwise indicated, parameters are totals. 
+ - indicates no temporal trends were identified for permitted water quality parameters.
+4.3.1 
+Trojan Tailings Pond, Site 102
+Total iron was found to be significantly increasing at HVC Site 102, and was identified as a parameter of 
+interest in Section 3.2.3. Although sulphate and molybdenum concentrations significantly decreased at 
+HVC Site 102, they were identified as parameters of interest.
+Total iron concentrations significantly increased from a median concentration of 0.023 mg/L (2000 to 
+2006) to 0.090 mg/L (2013 to 2019).
+Sulphate concentrations at HVC Site 102 showed a significant and steady decrease across the entire 
+cumulative dataset (2000 through 2019); sulphate concentrations decreased from an early period median 
+concentration of 9.4 mg/L to less than 3.3 mg/L since 2013.",unknown,tailings,not applicable,,,9.4 mg/L to less than 3.3 mg/L,2000 through 2019,,,significant and steady decrease across 2000 through 2019; decreased from early period median (2000 to 2006) to less than 3.3 mg/L since 2013,Sulphate significantly decreased at Trojan Tailings Pond Site 102 and was also identified as a parameter of interest,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""tailings pond"",
+  ""source_context"": ""not applicable"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": ""9.4 mg/L (2000‑2006) to <3.3 mg/L (since 2013) at Trojan Tailings Pond, Site 102"",
+  ""concern_location_name"": ""Trojan Tailings Pond, Site 102"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2000 through 2019"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The text states that sulphate concentrations at HVC Site 102 (Trojan Tailings Pond) showed a significant and steady decrease across the dataset (2000‑2019), dropping from a median of 9.4 mg/L to less than 3.3 mg/L since 2013.""
+}]",1,,,not applicable,unknown,,"9.4 mg/L (2000‑2006) to <3.3 mg/L (since 2013) at Trojan Tailings Pond, Site 102",,,,2000 through 2019,
+27,molybdenum,parameter of interest,2022 AnnRpt-ASF_SW (1).pdf,2022,"other months in October. Total molybdenum concentrations at both receiving environment sites were 
+greater than concentrations at the reference site. The parameters of interest identified in the receiving 
+environment that were not also identified at the reference site were total beryllium, total molybdenum, 
+total aluminum, and dissolved copper. The trend analysis identified increases in dissolved aluminum at 
+both Site 352 and the reference site over the monitoring period and an increase in total iron at Site 352. 
+A number of other trends were identified in the temporal analysis for Site 308 but these trends were not 
+for parameters of interest identified in 2022.
+Results of the water quality monitoring are being used to inform the water balance and water quality models 
+that are used for operational, closure planning, and permitting purposes. For closure planning, models are 
+being used to inform both the overall approach to reclamation and closure of the HVC mine site, including",total,creek or river or lake,upstream of mine influence / reference site,,,,,,,,"""receiving environment"" but no specific site associate with Mo specifically","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""other seasonality"",
+  ""other_seasonality"": ""Observed in October"",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": """",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""October"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence "": ""Total molybdenum concentrations at both receiving environment sites were greater than at the reference site; the text notes observations in October and the year 2022.""
+}]",1,,,unknown,other seasonality,,,,,,,
+28,coliform bacteria,exceedance of guideline or regulatory limit,2022 AnnRpt-ASF_SW (1).pdf,2022,"total uranium, and in some months dissolved copper, were notably elevated at HVC Site 320 (Highmont 
+Creek below Waste Dumps) compared to the reference site and most consistently exceeded reference 
+WQG. The trend analysis also identified increases in concentrations of four of these parameters 
+(sulphate, nitrate, total molybdenum, and total selenium) over the 2000 to 2022 monitoring period. 
+This water was sent to process and not discharged to the environment in 2022.
+Total coliform bacteria was greater than the HC drinking WQG MAC in one sample collected on 
+September 27 at Site 605 (Shula Well – 13), the primary well for drinking water. However, resampling on 
+October 4 did not indicate detectable total coliform bacteria, which indicates possible contamination of 
+the September 27 sample. At this site, total iron also exceeded the BC and HC drinking water aesthetic 
+objective in November and manganese approached the BC and HC aesthetic drinking WQG in September.",total,monitoring well,near mine influence,,,,,2022,September,,possible sample contamination (so it would maybe be data quality limitation),"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""monitoring well"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 605 (Shula Well – 13)"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""September"",
+  ""date_details"": ""September 27, 2022"",
+  ""confidence"": 0.96,
+  ""evidence "": ""Total coliform bacteria exceeded the HC drinking water WQG MAC in a sample collected on September 27, 2022 at Site 605 (Shula Well – 13).""
+}]",1,,,unknown,unknown,,,,,,"September 27, 2022",
+29,molybdenum,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 - Volume I.pdf,2017,"Site 21 (HVC Site 208) – Highmont Seepage Pond, S3
+Total molybdenum concentrations exceeded the BC aquatic life and wildlife WQGs. Additionally,
+sulphate, nitrate, and total copper and uranium concentrations were greater than 80% of their respective 
+WQGs in 2017. S3 water is diverted to S1 and from there the water is piped to the mill process water 
+inventory; there are no surface water discharges to the environment from this pond.
+Site 22 (HVC Site 209) – Highmont Seepage Pond, S4
+Total molybdenum concentrations exceeded the BC aquatic life and wildlife WQGs. In addition, nitrite, 
+sulphate, and total manganese concentrations were greater than 80% of their respective WQGs. Water 
+from S4 flows to an adjacent wetland via a stabilized discharge channel and a series of ephemeral 
+wetlands which ultimately discharge to Billy Lake.
+Amendment Site (HVC Site 908) – Billy Lake
+Billy Lake is a natural lake used for fishing and is managed for irrigation; as a result, water levels are",total,seepage,downstream of tailings,,,,,2017,,,highmont tsf seepage recovery pond,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""seepage"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 21 (HVC Site 208) – Highmont Seepage Pond, S3"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Total molybdenum concentrations exceeded the BC aquatic life and wildlife WQGs at Site 21 (HVC Site 208) – Highmont Seepage Pond, S3 in 2017.""
+},
+{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""seepage"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 22 (HVC Site 209) – Highmont Seepage Pond, S4"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Total molybdenum concentrations exceeded the BC aquatic life and wildlife WQGs at Site 22 (HVC Site 209) – Highmont Seepage Pond, S4 in 2017.""
+}]",2,,,near mine influence,,,,,,,2017,
+30,molybdenum,increasing trend,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"in March, and TOC and DOC not being analysed at Site 220 in March. In addition, Site 906 was not 
+sampled in August due to wildfire evacuation.
+Water quality was monitored and assessed for parameters of interest at pit lakes, the reclaimed tailings 
+ponds, reference sites, in tailings pond seepage flowing to the receiving environment, and at four 
+receiving environment sites (Sites 304, 906, 305, and 307). A total of 13 parameters of interest were 
+identified. A number of parameters of interest were identified for all sites, including reference sites, which 
+are not influenced by the mine.
+The pit lakes tended to have similar water quality, and in general concentrations of several parameters, 
+particularly sulphate, dissolved copper, total molybdenum, total selenium, and total uranium tended to be 
+greater than WQG. The trend analysis also identified increases in sulphate and molybdenum concentrations",total,pit lake,not applicable,,,,,2021,,,not sure about time frame. we can still guess 2021,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""pit lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""pit lakes"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""not specified"",
+  ""confidence"": 0.85,
+  ""evidence"": ""The text notes that total molybdenum concentrations in pit lakes were greater than water quality guidelines and that trend analysis identified increases in molybdenum concentrations.""
+}]",1,,,unknown,unknown,,,,,,not specified,
+31,ammonia,parameter of interest,Annual Reclamation Report 2020 20210331 - Volume 1_Redacted (1).pdf,2020,"Parameters of interest with concentrations that approached or exceeded applicable permitted limits or 
+applicable WQGs in at least one sample collected at Trojan-Bethlehem area sites included DO, sulphate, 
+ammonia, nitrate, dissolved aluminum, total arsenic, total beryllium, total chromium, total and dissolved 
+copper, total and dissolved iron, total manganese, total molybdenum, total selenium, total sliver, total 
+uranium, and total zinc. The cumulative water quality analysis identified pH, TSS, sulphate, total nitrogen, 
+nitrogen species (ammonia, nitrate, and nitrite), total phosphorus, total and dissolved aluminum, total and",unknown,creek or river or lake,downstream of unspecified mine influence,,,,,2020,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Trojan-Bethlehem area sites"",
+  ""year_of_concern"": 2020,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.7,
+  ""evidence "": ""Ammonia listed among parameters of interest with concentrations that approached or exceeded applicable permitted limits or WQGs at Trojan‑Bethlehem area sites.""
+}]",1,,,unknown,unknown,,,,,,,
+32,copper,elevated levels,2022 AnnRpt-ASF_SW (1).pdf,2022,"generally higher in tailings pond seepage compared to reference sites, but elevated concentrations were 
+not apparent downstream and total zinc was not identified as a parameter of interest for tailings pond 
+seepage. Total copper and total manganese were elevated at Site 201 (i.e., in groundwater collected from 
+the L-L Dam monitoring well) compared to other tailings pond seepage, but elevated concentrations were 
+not apparent downstream. Total ammonia, nitrate, and nitrite were elevated at Site 101 compared to the 
+reference sites. Total uranium concentrations were elevated at receiving environment sites compared to 
+tailings pond seepage and reference sites, but typically only in winter months. Concentrations of all other 
+parameters of interest tended to be similar among reference and receiving environment sites. A number 
+of parameters of interest were also identified for Site 101 (Highland Tailings Pond Supernatant); however,",total,monitoring well,not applicable,,,,,2022,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""monitoring well"",
+  ""source_context"": ""unknown, not applicable"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 201"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence "": ""Total copper was reported as elevated at Site 201 (groundwater from the L‑L Dam monitoring well) compared to other tailings pond seepage.""
+}]",1,,,"unknown, not applicable",unknown,,,,,,,
+33,molybdenum,parameter of interest,2022 AnnRpt-ASF_SW (1).pdf,2022,"Table 4.4 
+Physical properties of sediment collected for the 2022 THVCP AABMP.
+Sediment characteristics
+Reference Site 
+Exposure Sites
+Calling Lake 
+Bose Lake 
+Gnawed 
+Reservoir
+Trojan Tailings
+Pond
+CAL1 
+CAL2 
+BOS2 
+BOS3
+GNA 
+TTP2 
+TTP3 
+(outlet) 
+(inlet) 
+(inlet) 
+(outlet)
+% Gravel (>2 mm) 
+<1.0 
+<1.0 
+<1.0 
+<1.0 
+<1.0 
+<1.0 
+<1.0
+% Sand (0.063 - 2.0 mm) 
+1.6 
+<1.0 
+8.1 
+14.4 
+3 
+7.4 
+7.6
+% Silt (0.063 - 4 µm) 
+88.4 
+89.3 
+83.5 
+73.1 
+85.2 
+71.4 
+83.2
+% Clay (<4 µm) 
+10 
+9.8 
+8.4 
+12.4 
+11.8 
+21.2 
+9.2
+%TOC 
+25.8 
+21.3 
+9.05 
+7.36 
+15.4 
+0.879 
+1.05
+4.2.2.2 
+Parameters of Interest
+Seven metals; arsenic, copper, mercury, molybdenum, lead, selenium, and zinc were identified as
+parameters of interest for the 2022 AABMP sediment analyses.
+Concentrations of copper exceeded the CCME sediment quality guidelines, including the probable effect
+level (PEL) at all lentic sites except Bose Lake (BOS3) (Table 4.5). The greatest concentrations occurred",in sediment,creek or river or lake,unknown,,,,,2022,,,possibly a mix of reference and downstream sites,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""sediment"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Trojan Tailings Pond"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.8,
+  ""evidence"": ""Molybdenum listed among seven metals identified as parameters of interest for the 2022 AABMP sediment analyses.""
+}]",1,,,unknown,unknown,,,,,,,
+34,molybdenum,increasing trend,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"life WQGs, including ammonia, and total copper and molybdenum. Total molybdenum concentrations also 
+exceeded the BC wildlife WQG. In addition, sulphate and total arsenic concentrations were greater than 
+80% of the BC aquatic life WQGs. Highmont Tailings Pond receives water recirculated from S3 and S5 
+seepage ponds during the winter. Copper concentrations have decreased in variability since the pond was 
+drained for spillway construction. In addition, molybdenum concentrations have increased at this site. 
+Metals concentrate in the Highmont Tailings Pond through the repeated evaporation of the water cover in 
+summer and by the re-suspension of tailings during wind events. Under PE-376, the Highmont Tailings 
+Pond spillway must flow to Seepage Pond 1 unless the flow is in excess of 860 m3/s. There were no surface 
+water discharges to the environment except for direct discharge to the environment on May 5th-12th, 2017, 
+when flow was in excess of 860 m3/s.",unknown,tailings,not applicable,concern associated with summer,,,,,,,associated with winter / summer cycle,"[{
+  ""measurement_type"":""total"",
+  ""sample_medium"":""water"",
+  ""environment_or_facilty_location"":""tailings pond"",
+  ""source_context"":""near mine influence"",
+  ""seasonality"":""not applicable"",
+  ""other_seasonality"":"""",
+  ""seepage_concentration"":"""",
+  ""other_concentration"":"""",
+  ""concern_location_name"":""Highmont Tailings Pond"",
+  ""year_of_concern"":2017,
+  ""month_of_concern"":""unknown"",
+  ""date_details"":"""",
+  ""confidence"":0.9,
+  ""evidence "":""Molybdenum concentrations have increased at this site (Highmont Tailings Pond).""
+}]",1,,,near mine influence,not applicable,,,,,,,
+35,iron,decreasing trend,2023 Annual WQ Report - appendices removed.pdf,2023,"parameters concentrations appeared to be stable from 2000 to 2014 with the increasing trend developing from 
+2014 to 2023.
+ 
+At Site 320, Mann-Kendall identified a moderate increasing trend for nitrite, sulphate and total molybdenum. 
+Nitrate concentrations are very low and the trend is not readily observed in the data. Sulphate concentrations 
+increased between 2011 to 2019 then have remained consistent. Concentrations of total molybdenum have 
+shown a steady increase since 2014.
+ 
+Highmont Area Receiving Environment:
+ 
+At Site 265, Mann-Kendall identified a moderate decreasing trend for total and dissolved iron, and total 
+manganese. The data for parameters with statistically significant trends show decreasing trends and dissolved 
+iron and total manganese are less than the applicable WQG.
+ 
+At Site 305, Mann-Kendall identified a moderate increasing trend for total iron and manganese, and a moderate",total and dissolved,creek or river or lake,downstream of tailings,,,,,several years (specify below),,trend over several years. probably some time between 2000 and 2023,"""Site 265 (SRB Pond S5 Point of Discharge at Logging Road) represents tailings pond seepage sent to  process""","[{
+  ""measurement_type"": ""total and dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 265"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2011 to 2019"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Mann‑Kendall identified a moderate decreasing trend for total and dissolved iron at Site 265.""
+}]",1,,,unknown,unknown,,,,,,2011 to 2019,
+36,iron,parameter of interest,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"N/A 
+N/A
+908 
+N/A 
+Billy Lake 
+- 
+-
+Unless otherwise indicated, parameters are totals. 
+ - indicates no temporal trends were identified for permitted water quality parameters. 
+Analysis completed over shorter period (2012 to 2017) due to limited data prior to 2012: 223. 
+Excluded from temporal analysis due to limited data: 376, 377. 
+No discharge in 2017: 264, 279.
+4.6.1 
+Highmont Seepage Ponds
+Highmont seepage ponds S1, S3, S4, and S8 (sites 206, 207, 209, and 211) were identified as having 
+significant changes for some water quality parameters over time.
+Concentrations of total iron significantly increased over time at site 207. Significant trends were not 
+identified for any other permitted parameters at site 207; total iron was not identified as a parameter of 
+interest at site 207 but dissolved iron was (Section 3.2.6). Total iron concentrations increased from a 
+historical median concentration of 0.017 mg/L to a median concentration of 0.16 mg/L measured over the",dissolved,seepage,downstream of tailings,,,Total iron concentrations increased from a historical median concentration of 0.017 mg/L to a median concentration of 0.16 mg/L,,2017,,,"queried ""Highmont seepage ponds S1, S3, S4, and S8 (sites 206, 207, 209, and 211)""","[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": ""0.16 mg/L"",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highmont Seepage Ponds S1, S3, S4, and S8 (sites 206, 207, 209, and 211) site 207"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2012 to 2017"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Total iron concentrations increased from 0.017 mg/L to 0.16 mg/L at Highmont seepage pond site 207; dissolved iron was identified as a parameter of interest.""
+}]",1,,,near mine influence,unknown,0.16 mg/L,,,,,2012 to 2017,
+37,beryllium,exceedance of guideline or regulatory limit,2022 AnnRpt-ASF_SW (1).pdf,2022,"Dissolved aluminum concentrations at Site 352 were greater than the BC long-term chronic aquatic life 
+WQGs in one sample in June (Figure 3.2-66). Total aluminum concentrations approached the BC wildlife 
+short-term acute WQG once in September (Figure 3.2-65). Total chromium concentrations at Site 352 
+were greater than the BC working long-term aquatic life WQG for Cr(VI) in four samples from April to 
+September and approached this WQG in September as well as the Cr(lll) WQG in August (Figure 3.2-63). 
+Total iron was greater than the BC short-term acute aquatic life WQG in one sample in September 
+(Figure 3.2-64). Total molybdenum was greater than the BC wildlife long-term ruminant WQG once in 
+May and total beryllium was greater than the long-term chronic BC aquatic life WQG once in September 
+(Figure 3.2-67 and 3.2-68, respectively).
+Site 308 (Dupuis Creek near the mouth at Mamit Lake) is located downstream of potential mine influences",total,creek or river or lake,downstream of unspecified mine influence,,,,,2022,September,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 352"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""September"",
+  ""date_details"": ""September 2022"",
+  ""confidence"": 0.93,
+  ""evidence"": ""total beryllium was greater than the long-term chronic BC aquatic life WQG once in September""
+}]",1,,,unknown,unknown,,,,,,September 2022,
+38,nitrite,increasing trend,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"Molybdenum concentrations at site 102 were consistently low over the last six years of monitoring (median 
+concentration of 0.007 mg/L), and have significant decreased relative to historical concentrations of greater 
+than 0.025 mg/L.
+4.3.2 
+Trojan Dam Seepage Reclaim Pond #4, Site 203
+Five water quality parameters were identified as significantly increasing over time at site 203: nitrate, nitrite, 
+total nitrogen, phosphorus, and molybdenum (Table 4.3-1). Concentrations of sulphate, and manganese 
+were identified as significantly decreasing over time at site 203. Of these, the only parameters of interest 
+identified in Section 2.3.3 were nitrate and molybdenum, where concentrations in 2017 were identified as 
+being greater than applicable criteria.
+Total nitrogen concentrations significantly increased over the last six years, driven by significant increases 
+of nitrite and nitrate. Concentrations of nitrate in 2017 ranged from 0.8 to 5.9 mg/L, while historical maxima",unknown,seepage,downstream of tailings,concern linked to freshet,,,"Trojan Dam Seepage Reclaim Pond #4, Site 203",several years (specify below),,several years up to 2017,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Trojan Dam Seepage Reclaim Pond #4, Site 203"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""increasing trend observed over the last six years up to 2017"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Total nitrogen concentrations significantly increased over the last six years, driven by significant increases of nitrite and nitrate.""
+}]",1,,,unknown,unknown,,,,,,increasing trend observed over the last six years up to 2017,
+39,silver,parameter of interest,Annual Reclamation Report for 2015 Volume II Report 2 Part 1 and 2.pdf,2015,"silver was identified as a 2015 parameter of interest as concentrations at HVC sites 102, 303 and 390 
+were identified to approach the threshold of 80% of relevant WQG.
+Concentrations of silver are greater in higher in high flow months (May through July; Figure 3.2-17). 
+These results are consistent with the cumulative monitoring dataset (2000 through 2014), with the 
+exception of sites 303 and 805, where silver concentrations have decreased over the last five years 
+(Appendix D).
+3.2.3.11 
+Total Uranium
+In the Bethlehem area, uranium was identified as a 2015 parameter of interest as observations at the 
+following sites, were consistently above BC working WQG (Figure 3.2-17):
+•
+HVC site 801, Huestis Pit
+•
+HVC site 802, Jersey Pit; and
+•
+HVC site 805, Iona Pit.
+Uranium was not identified as a parameter of interest in previous years (Appendix D); depth-dependent 
+graphs for the Huestis, Jersey, and Iona Pit lakes are presented in Appendix H. In 2015, the BC working",unknown,unknown,near mine influence,concern associated with spring,,,,2015,May,,"couldnt find more info on  the sites listed with query  ""HVC sites 102, 303 and 390""","[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""linked to freshet"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""HVC sites 102, 303, 390"",
+  ""year_of_concern"": 2015,
+  ""month_of_concern"": ""May; June; July"",
+  ""date_details"": ""May through July 2015"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Silver identified as a 2015 parameter of interest with concentrations at HVC sites 102, 303 and 390 approaching 80% of the relevant WQG and higher in high‑flow months (May‑July).""
+}]",1,,,unknown,linked to freshet,,,,,,May through July 2015,
+40,sulphate,elevated levels,Vol II Report 2 - Highland Valley Copper 2020 Water Quality Monitoring Report (5).pdf,2020,"Figure 3.2-48: Nitrite, Nitrate, and Dissolved Aluminum Concentrations, Highmont Pits and Shula
+Flats Area, 2020 .......................................................................................................................... 3-82
+Figure 3.2-49: Dissolved Cadmium, Total Chromium, Dissolved Copper, and Total Iron
+Concentrations, Highmont Pits and Shula Flats Area, 2020 ....................................................... 3-85
+Figure 3.2-50: Dissolved Iron, Total Manganese, Total Molybdenum, and Total Selenium
+Concentrations, Highmont Pits and Shula Flats Area, 2020 ....................................................... 3-86
+Figure 3.2-51: Total Uranium Concentrations, Highmont Pits and Shula Flats Area, 2020 .................... 3-88
+Figure 3.2-52: Sites Above or Approaching BC FAL Long-term Chronic Sulphate Guideline,
+Highmont Pits and Shula Flats Area, 2020 ................................................................................. 3-90",unknown,unknown,unknown,,,,,2020,,,"not mch info we should probably remove such chunks from further analysis. it's also one of the loopholes through which some table lists can still make it (given there is still info on the elevated levels, sicne there is a dedicated figure)","[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""unknown, not applicable"",
+  ""environment_or_facilty_location"": ""generally plant site / pit site"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highmont Pits and Shula Flats Area"",
+  ""year_of_concern"": 2020,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2020"",
+  ""confidence"": 0.7,
+  ""evidence "": ""Figure 3.2-52 lists sites above or approaching the BC FAL long‑term chronic sulphate guideline for the Highmont Pits and Shula Flats Area in 2020, indicating elevated sulphate levels.""
+}]",1,,,unknown,unknown,,,,,,2020,
+41,manganese,data-quality limitation,2022 AnnRpt-ASF_SW (1).pdf,2022,"unlikely that the RPDs reflect contamination. Selenium (Calling Lake), mercury (Calling Lake), manganese
+(Trojan Tailings Pond) and iron (Calling Lake) also had %RPDs greater than 20% and were greater than
+five times the detection limit. Despite RPDs >20% suggesting potential contamination issues, duplicate
+values for selenium (Calling Lake) and mercury (Calling Lake) were within the measured historical ranges
+for muscle tissues. %RPDs for manganese (Trojan Tailings Pond) and iron (Calling Lake) indicate that there
+may have been some sample contamination during dissections
+Calcium, cesium, rubidium, sodium, and strontium had concentrations with relative percent differences
+>20% and over five times the minimum detection limit. However, these metals are not commonly found
+within mine drainages and therefore any unacceptable %RPDs for these metals have no effect on the
+interpretation of results. Full QA/QC results are provided in Appendix A6.
+3.4 
+RESULTS AND DISCUSSION
+3.4.1",in tissue/leaves etc.,tailings,downstream of tailings,,,,Trojan Tailings Pond,2000,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""tailings pond"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Trojan Tailings Pond"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence "": ""Manganese (Trojan Tailings Pond) had %RPDs greater than 20% and were greater than five times the detection limit, indicating possible sample contamination during dissections.""
+}]",1,,,near mine influence,unknown,,,,,,,
+42,zinc,parameter of interest,2022 AnnRpt-ASF_SW (1).pdf,2022,"Parameters of interest in fish tissue are arsenic, copper, lead, mercury, molybdenum, selenium and zinc.
+These metals were chosen either because they are metals commonly associated with metal mining in BC,
+or because concentrations of these metals have been found elevated in water samples taken from
+waterbodies possibly influenced by THVCP mining activities.
+3.3 
+APPROACH
+3.3.1 
+Sample Collection
+Eight (8) Rainbow Trout were collected from three (3) lotic sites and five (5) lentic sites in September 2022
+under a fish collection permit issued by the provincial government. Field staff collected fish from waterbody
+sites using 1½” to 3” mesh gill nets or angling, while a battery powered backpack electrofisher (Smith Root
+LR24) was used for watercourse sites.
+All fish were placed on ice immediately following collection, frozen, and forwarded to Hatfield freezer
+facilities in North Vancouver for storage at approximately –10°C.",in tissue/leaves etc.,not applicable,not applicable,,,,,2022,September,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""animal tissue"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of unspecified mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": """",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""September"",
+  ""date_details"": ""September 2022"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Zinc is listed among parameters of interest in fish tissue; fish were collected in September 2022 from lotic and lentic sites.""
+}]",1,,,downstream of unspecified mine influence,unknown,,,,,,September 2022,
+43,nitrite,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"these sites (Section 4.0, Appendix C). Sites with sulphate concentrations above the hardness-dependent 
+guideline are presented in Appendix I.
+3.2.2.3 
+Nitrogen Species (Ammonia, Nitrate, Nitrite)
+Nitrogen concentrations were relatively high in supernatant from the Highland Valley Tailings Pond 
+(HVC site 101), and concentrations of ammonia, nitrate, and nitrite were measured above BC WQGs at this 
+monitoring site in 2017 (Table 3.2-2; Figure 3.2-7 and Figure 3.2-8). Excess water from the Highland TSF 
+water cover is recycled back to the mill circuit, and there are no surface discharges to the environment. 
+Concentrations of ammonia and nitrite in the Tailings Pond were lower in 2017 relative to 2016, and nitrogen 
+species in the TSF have generally decreased since approximately 2010 (Appendix C).
+A single observation at HVC site 370 (Inkikuh Creek at Laura Lake) exceeded the long-term average BC",unknown,tailings,not applicable,,,,,2017,,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""tailings pond"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highland Valley Tailings Pond (HVC site 101)"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Nitrite concentrations measured above BC Water Quality Guidelines at the Highland Valley Tailings Pond (HVC site 101) in 2017.""
+}]",1,,,near mine influence,unknown,,,,,,2017,
+44,uranium,elevated levels,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"sites above or greater than 80% of permit limits or applicable WQGs included nitrogen species (ammonia, 
+nitrate, and nitrite), fluoride, total chromium, copper, iron, molybdenum, selenium, uranium, and zinc, as 
+well as dissolved aluminum and iron.",unknown,unknown,unknown,,,,,,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""unknown, not applicable"",
+  ""environment_or_facilty_location"": ""unknown, not applicable"",
+  ""source_context"": ""unknown, not applicable"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": """",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.7,
+  ""evidence"": ""The text notes that sites with uranium concentrations above or greater than 80% of permit limits were identified, indicating elevated levels.""
+}]",1,,,"unknown, not applicable",unknown,,,,,,,
+45,sulphate,parameter of interest,"2024 Annual Reclamation Report (PDF, 115 MB) (2).pdf",2024,"research will apply to reclamation of waterbodies at mine closure. Monitoring of one reservoir (Gnawed 
+Reservoir) and five off site lakes (Bose, Billy, Mamit, Copper, and Spud lakes) that are potentially 
+impacted by HVC is also ongoing. Parameters of interest include arsenic, copper, manganese, 
+molybdenum, sulphate, selenium, and uranium, as well as nitrate and ammonia.
+The following sections summarize 2016 to 2024 aquatic monitoring and research program results and 
+describes plans for the research program for the next five years.
+6.2.2 Summary of Aquatic Reclamation Results
+Research and monitoring at the HVC inactive pits (Huestis and Iona pits, with Jersey Pit as a control) over 
+the past 25 years has demonstrated that they can be used simultaneously as water storage facilities, 
+bioreactors, and as research fisheries that provide a valuable aquatic resource. The 2024 monitoring and",unknown,not applicable,not applicable,,,,,,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Gnawed Reservoir; Bose Lake; Billy Lake; Mamit Lake; Copper Lake; Spud Lake"",
+  ""year_of_concern"": ""2024"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2024 monitoring"",
+  ""confidence"": 0.95,
+  ""evidence "": ""Sulphate is listed among parameters of interest for monitoring of Gnawed Reservoir and five off‑site lakes in the 2024 aquatic monitoring summary.""
+}]",1,,,unknown,unknown,,,,,,2024 monitoring,
+46,molybdenum,increasing trend,2018 Annual Reclamation Report Volume 1 2019 03 28.pdf,2018,"Potential concerns identified in the 2018 work include:
+• 
+Gnawed Lake bioreactor function unable to treat all inflowing metal concentrations, 
+with concerning exceedance of nitrite guidelines
+• 
+Trojan fishery may be declining, not due to water chemistry but may be due to a 
+combination of loss of spawning channel and lower aquatic macrophyte growth
+• 
+Billy Lake shows increasing trends for Mo and Cu in the recent wet years that are 
+approaching the guidelines for protection of aquatic life
+Full details on this project are found in the 2018 Highland Valley Copper Annual Reclamation 
+Report, Volume II – Report 6 –Aquatic Research and Reclamation of Highland Valley Copper 
+Mine Ponds and Assessment of Adjacent Lakes – 2018 Report.
+4.4.2. Passive Sulphate Reducing Bacteria Treatment Ponds
+Passive sulphate-reducing bacteria (SRB) treatment systems achieved molybdenum, copper, 
+nitrogen, and sulphate removal at HVC. Of these, the key parameter of concern is molybdenum",unknown,creek or river or lake,downstream of tailings,,,,,several years (specify below),,recent years  to 2018,no additional detail on period,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Billy Lake"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""recent wet years (trend observed over multiple years)"",
+  ""confidence"": 0.85,
+  ""evidence "": ""The text states 'Billy Lake shows increasing trends for Mo ... in the recent wet years' indicating an increasing trend of molybdenum in lake water.""
+}]",1,,,unknown,unknown,,,,,,recent wet years (trend observed over multiple years),
+47,copper,elevated levels,Annual Reclamation Report for 2015 Volume I.pdf,2015,"determine if enrichment in lichen may be related to natural dust from mineralized 
+local soils. Surface materials at 12 potential sources of dust on the mine were 
+also sampled. All sampled materials were analyzed for element concentrations.
+Geospatial regression models confirm that there is a dusting effect in the 
+Highland Valley area due to mining operations. Results show that the 
+concentrations of 13 of 18 metals analyzed in lichens are higher near the mine 
+than in the reference area, and that the concentrations of most of these metals 
+decrease with distance from dust sources. These patterns are most pronounced 
+for copper and molybdenum, with highest concentrations to the north and east of 
+the mine, likely due to prevailing winds that move dust further in these directions. 
+Results also indicate that Highway 97C from Logan Lake to Ashcroft is a key 
+dust corridor for several elements, primarily copper, with deposition extending",in tissue/leaves etc.,vegetation,not applicable,,,,,2015,,,"still influenced by mine proximity given the difference with the ref site. not coded here though since not""upstream""","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""vegetation"",
+  ""environment_or_facilty_location"": ""unknown, not applicable"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highland Valley area"",
+  ""year_of_concern"": 2015,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence "": ""The text reports higher copper concentrations in lichens near the mine, especially in the Highland Valley area, indicating elevated levels linked to dust from mining operations.""
+}]",1,,,near mine influence,unknown,,,,,,,
+48,sulphate,increasing trend,"2022 Annual Reclamation Report (PDF, 259 MB)-5 (2).pdf",2022,"Permit sites were in compliance with the required sampling frequency and parameters. Water quality was 
+monitored and assessed for parameters of interest at pit lakes, the reclaimed tailings ponds, reference 
+sites, in tailings pond seepage flowing to the receiving environment, and at four receiving environment 
+sites (Sites 304, 906, 305, and 307). A total of 13 parameters of interest were identified. A number of 
+parameters of interest were identified for all sites, including reference sites, which are not influenced by 
+the mine.
+The pit lakes tended to have similar water quality, and in general concentrations of several parameters, 
+particularly sulphate, dissolved copper, total molybdenum, total selenium, and total uranium tended to be 
+greater than WQG. The trend analysis also identified increases in sulphate and molybdenum 
+concentrations from 2000 to 2022 at all three pit lakes, and dissolved copper at Iona Pit (Site 805). In",total,pit lake,not applicable,,,,,several years (specify below),,2020-2022,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""pit lake"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""pit lakes"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2000 to 2022"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Trend analysis identified increases in sulphate concentrations from 2000 to 2022 at all three pit lakes.""
+}]",1,,,near mine influence,,,,,,,2000 to 2022,
+49,uranium,parameter of interest,Vol II Report 3 - Highland Valley Copper 2021 Groundwater Quality Report.pdf,2021,"concentrations (Figure F14). The presence of sulphate in groundwater in these areas is indicative of seepage 
+from the Highland TSF. Seepage in the Lower Sand and Gravel is being managed through the SAMP. Seepage in 
+the Upper Sand and Gravel likely flows to drains located below the L-L Dam or migrates within the Upper Till 
+aquitard unit (KCB, 2021). Sulphate concentrations in other areas of the Mine are less than the CSR DW standard 
+and were below 100 mg/L in 2021 (Figure F3).
+6.1.3 
+Dissolved Metals
+Metals identified as POIs at HVC include: copper, molybdenum and arsenic associated with the deposit; and 
+selenium, chromium, cobalt, lithium, manganese, uranium that are elevated in area wells and may or may not be 
+present in the local geology. Their presence may be due to rock mineralization and not necessarily be indicative 
+of mine effects on groundwater.
+Dissolved Copper
+Copper is enriched in the rock of the HVC copper mine and is an indicator of potential mine influence and/or",unknown,unknown,unknown,,,,,2021,,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""monitoring well"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""area wells"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.8,
+  ""evidence "": ""Uranium is listed among dissolved metals elevated in area wells, noted as a parameter of interest, with its presence possibly due to rock mineralization rather than mine effects.""
+}]",1,,,near mine influence,unknown,,,,,,,
+50,molybdenum,elevated levels,2023 Annual WQ Report - appendices removed.pdf,2023,"concentrations of dissolved copper remained comparable between the two locations, but a higher maximum 
+concentration was observed in Billy Lake. At Site 209 a statistically significant increasing trend was identified for total 
+molybdenum and a statistically significant decreasing trend was identified for sulphate. In Billy Lake (Site 908), no 
+statistically significant trends were identified.
+5.1.3.4 L-L Dam Seepage
+Within the L-L Dam Seepage Area Site 315 (Woods Creek) is a reference location. Water discharges from the L-L Dam 
+Pond (Site 101) through subsurface flow (Site 201) eventually discharging to Pukaist Creek (Sites 301 and 342). 
+Concentrations of sulphate and dissolved molybdenum were higher in Pukaist Creek than the reference concentrations. 
+The dissolved copper concentrations were comparable between the same locations. Additional parameters of interest 
+have been identified for the L-L Dam drainage area and Pukaist Creek which include uranium and manganese. The",dissolved,creek or river or lake,downstream of tailings,,,,,2023,,,"queried ""Pukaist creek""","[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of unspecified mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Pukaist Creek"",
+  ""year_of_concern"": 2023,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Concentrations of dissolved molybdenum were higher in Pukaist Creek than the reference concentrations.""
+},
+{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""unknown, not applicable"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 209"",
+  ""year_of_concern"": 2023,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Statistically significant increasing trend was identified for total molybdenum at Site 209.""
+}]",2,,,downstream of unspecified mine influence || unknown,unknown,,,,,,,
+51,sulphate,decreasing trend,2018 Annual Reclamation Report Volume 2 Report 2 2019 03 28.pdf,2018,"greater or approaching applicable criteria in Section 3.2.5.
+Total iron concentrations significantly increased from a historical median of 0.02 mg/L to a median 
+concentration of 0.10 mg/L over the 2012 through 2018 period. Observed metal loading from the Highmont 
+TSF to Billy Lake increased during the heavy freshet between 2010 and 2013, resulting in increasing trends 
+for metals of interest at all depths (Larratt 2017). Dissolved and total iron concentrations exceed guidelines 
+at deeper water due to the seasonal anaerobic zone that develops in Billy Lake, which is a common 
+occurrence in natural productive lakes in BC (Larratt 2017). Longer winters and heavy freshet in recent 
+years may have resulted in increasing trends for metals of interest downstream of Dupuis Creek.
+Sulphate concentrations at site 308 have significantly decreased over the monitoring period. Median 
+sulphate concentrations decreased to 6.6 mg/L (2012 to 2018), relative to an early median of 19.4 mg/L.
+4.6",unknown,creek or river or lake,downstream of tailings,concern linked to freshet,,19.4 mg/L to 6.6 mg/L,,several years (specify below),,2012 to 2018,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": ""6.6 mg/L at site 308 (median, 2012-2018)"",
+  ""concern_location_name"": ""site 308"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2012 to 2018"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that median sulphate concentrations decreased to 6.6 mg/L from an early median of 19.4 mg/L between 2012 and 2018.""
+}]",1,,,unknown,unknown,,"6.6 mg/L at site 308 (median, 2012-2018)",,,,2012 to 2018,
+52,aluminium,parameter of interest,Vol II Report 2 - Highland Valley Copper 2021 Water Quality Monitoring Report - Copy.pdf,2021,"Four parameters of interest were identified for receiving environment Site 352 (Guichon Creek at 
+Highway 97C; dissolved aluminum, total chromium, total iron, and dissolved oxygen). Concentrations of 
+these parameters at Site 352 were similar to or lower than concentrations observed at the reference site. 
+The trend analysis identified increases in dissolved aluminum at both Site 352 and the reference site over 
+the monitoring period and an increase in total iron at Site 352. A number of other trends were identified in 
+the temporal analysis for Site 352 but these trends were not for parameter of interest identified in 2021.
+Two parameters of interest were identified for receiving environment Site 308 (Dupuis Creek near Mouth 
+at Mamit Lake; dissolved oxygen and dissolved copper). Dissolved oxygen concentrations were similar to 
+concentrations observed at the reference site. Dissolved copper concentrations were slightly higher at",dissolved,creek or river or lake,downstream of unspecified mine influence,,,,,2021,,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 352 (Guichon Creek at Highway 97C)"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Dissolved aluminum identified as a parameter of interest at Site 352 (Guichon Creek at Highway 97C); concentrations reported and trend of increase noted.""
+}]",1,,,unknown,unknown,,,,,,,
+53,lead,exceedance of guideline or regulatory limit,2022 AnnRpt-ASF_SW (1).pdf,2022,"objective in November and manganese approached the BC and HC aesthetic drinking WQG in September. 
+Total lead was greater than the BC and HC drinking WQG MAC in September and November. 
+Concentrations greater than the iron and lead WQGs at this site are thought to be related to newly 
+installed sampling port infrastructure on the 605 well head. Replacement of sampling port components 
+are planned for 2023 to confirm this. Aesthetic objectives address parameters that may affect consumer 
+acceptance of drinking water, such as taste, odour, and colour and are not indicative of adverse effects to 
+human health; while MAC are indicative of potential effects to human health. The trend analysis did not 
+identify increasing trends over the 2000 to 2022 period in any of the parameters of interest for site 605.
+Highmont East Area
+Fourteen permit sites are present in the Highmont TSF area; two of these sites (Site 264 and Site 279)",total,monitoring well,not applicable,concern associated with summer,,,,2022,September,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""monitoring well"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""other seasonality"",
+  ""other_seasonality"": ""Exceedances observed in September and November"",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""site 605"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""September; November"",
+  ""date_details"": ""September and November 2022"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Total lead concentrations exceeded the BC and HC drinking water MAC in September and November.""
+}]",1,,,unknown,other seasonality,,,,,,September and November 2022,
+54,molybdenum,decreasing trend,Annual Reclamation Report for 2017 Volume II Report 3 - 2017 Aquatic Research and Reclamation of Mine Ponds and Assessment of Adjacent Lakes.pdf,2017,"in the seepage chemistry was between sulphate and molybdenum (R=0.82 for 2000-2017 data), 
+confirming a common source or sink between sulphate and Mo. The influence of pumping low 
+metals/low nutrient water from Trojan tailings and re-flooding much of the former Bethlehem 
+Main pond will probably exert a temporary positive effect on seepage metal concentrations 
+reporting to Bose Lake. At the same time, T-Fe has been increasing in the saddle dam seepage 
+because iron is mobilized under anaerobic conditions (3.9 ± 2.0 mg/L in 2017; Mann-Kendall, p<0.001; 
+Figure 4.3-10).  
+ 
+Total molybdenum exceeded the wildlife protection guideline in 2017 while total and dissolved 
+iron, total manganese, total copper, and total zinc exceeded their respective Aquatic Life 
+Guidelines in Bethlehem Saddle Dam seepage. However, T-Mo had a statistically significant 
+decreasing trend from 2007-2017 (Figure 4.3-9). There is a strong seasonal pattern to T-Mo",total,waste rock / waste dumps,downstream of tailings,,,,,several years (specify below),,2000-2017,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""seepage"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""other seasonality"",
+  ""other_seasonality"": ""A strong seasonal pattern is observed for total molybdenum, but the specific season is not identified."",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Bethlehem Saddle Dam seepage"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2007-2017"",
+  ""confidence"": 0.85,
+  ""evidence"": ""Total molybdenum showed a statistically significant decreasing trend from 2007‑2017 and a strong seasonal pattern in the Bethlehem Saddle Dam seepage.""
+}]",1,,,downstream of tailings,other seasonality,,,,,,2007-2017,
+55,sulphate,decreasing trend,Vol II Report 2 - Highland Valley Copper 2020 Water Quality Monitoring Report (5).pdf,2020,"nitrite), total phosphorus, total and dissolved aluminum, total and dissolved copper, total and dissolved iron, 
+total manganese, and total molybdenum as parameters with significant increasing trends in some 
+monitoring sites within the Trojan-Bethlehem area. pH, DO, TSS, chloride, sulphate, total nitrogen, nitrate, 
+nitrite, total phosphorus, total arsenic, total boron, total and dissolved copper, total iron, total manganese, 
+total molybdenum were identified as parameters with significant decreasing trends.
+Highmont Pits and Shula Flats Area
+There are three permit sites and two voluntary sites in the Highmont Pits and Shula Flats area. No permit 
+limits have been established in Permit PE-376 for this area. The three permit sites were in compliance 
+with required sampling and frequency. The 2020 monitoring results were screened against applicable 
+WQGs, which identified DO, total dissolved solids (TDS), sulphate, nitrate, nitrite, dissolved aluminum,",unknown,unknown,unknown,,,,,,,,not much specific details on date or location,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Trojan-Bethlehem area"",
+  ""year_of_concern"": 2020,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Sulphate was identified as a parameter with significant decreasing trends in monitoring sites within the Trojan‑Bethlehem area.""
+}]",1,,,unknown,unknown,,,,,,,
+56,manganese,elevated levels,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"19 parameters of interest were identified. A number of parameters of interest were identified for all sites, 
+including reference sites, which are not influenced by the mine (Table 3.2-2). Sulphate and total molybdenum 
+were higher in tailings pond seepage and the downstream receiving environment compared to reference 
+sites (Figures 3.2-5 and 3.2-19). Total copper, total manganese, and total zinc were also generally higher 
+in tailings pond seepage compared to reference sites, but elevated concentrations were not apparent 
+downstream and total zinc was not identified as a parameter of interest for tailings pond seepage 
+(Figures 3.2-14, 3.2-18, and 3.2-22). Total uranium concentrations were elevated at receiving 
+environment sites compared to tailings pond seepage and reference sites, but typically only in winter 
+months (Figure 3.2-21). Concentrations of all other parameters of interest tended to be similar among",total,seepage,downstream of tailings,,,,,,,,not much detail on the date but we could assume 2021,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""tailings pond seepage"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""tailings pond seepage"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Total manganese was generally higher in tailings pond seepage compared to reference sites, indicating elevated levels.""
+}]",1,,,near mine influence,unknown,,,,,,,
+57,molybdenum,exceedance of guideline or regulatory limit,2022 AnnRpt-ASF_SW (1).pdf,2022,"in all months except March, September, and October, and approached the BC short-term acute aquatic 
+life WQG in May. Total molybdenum (Figure 3.2-42) was greater than the BC wildlife long-term ruminant 
+and non-ruminant WQG in all months except March, September, and October.
+Total selenium concentrations approached but were not greater than the BC alert concentration January, 
+February, March, and April (Figure 3.2-43).
+3.2.4.2 
+Waste Rock Seepage Sent to Process
+Site 320 (Highmont Creek below Waste Dumps) is a waste rock seepage site (also consists of pit 
+dewatering water and non-contact water at times) where the seepage is sent to process. There was no 
+discharge to the environment from this site in 2022 though Permit PE-376 allows discharges at Site 320 
+under certain circumstances.
+Nitrate (Figure 3.2-39) was greater than the BC long-term chronic WQG for aquatic life at least once in",total,unknown,unknown,,,,,2022,January,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""waste rock / waste dumps"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""other seasonality"",
+  ""other_seasonality"": ""Exceedances occurred in all months except March, September, and October, with a peak approaching the short‑term acute aquatic life WQG in May."",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 320 (Highmont Creek below Waste Dumps)"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""January; February; April; May; June; July; August; November; December"",
+  ""date_details"": ""Exceedance observed throughout 2022, in all months except March, September, and October."",
+  ""confidence"": 0.95,
+  ""evidence "": ""Total molybdenum was greater than the BC wildlife long‑term ruminant and non‑ruminant WQG in all months except March, September, and October, and approached the BC short‑term acute aquatic life WQG in May.""
+}]",1,,,downstream of waste rock,other seasonality,,,,,,"Exceedance observed throughout 2022, in all months except March, September, and October.",
+58,tss,exceedance of guideline or regulatory limit,2019 Annual Reclamation Report Volume 1 2020 04 30.pdf,2019,"BOD and TSS exceedances for the WWTP. Response, actions, monitoring and future actions described.  
+Also reviewed Teck Environmental Incident Quick Report September 27, 2018 4:40 pm which requires 
+identification of actual/anticipated offsite impacts, Incident description, external reporting (e.g. MOE), 
+immediate measures taken and next planned steps, and photographs. 
+Compliance appears to be well managed, and electronic information is well documented and readily 
+accessible. 
+ 
+MATERIALS MANAGEMENT:  Audit trail – Interview with Nick Raymond, Purchasing Supervisor. Reviewed 
+procedures for purchase of supplies and purchase of Contract services. Reviewed procedure for approval 
+and purchase of chemicals. Discussed Life Cycle Analysis requirements and sustainability as well as 
+communication of requirements to suppliers and contractors, including First Nations.  Reviewed contract",unknown,permitted discharge site,not applicable,,,,,2018,September,,"prob wwtp effluent, in September 2018 give the incident report date","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""generally plant site / pit site"",
+  ""source_context"": ""not applicable"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""WWTP"",
+  ""year_of_concern"": 2019,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence "": ""BOD and TSS exceedances for the WWTP are noted, indicating TSS exceeded regulatory limits.""
+}]",1,,,not applicable,unknown,,,,,,,
+59,nitrate,increasing trend,2018 Annual Reclamation Report Volume 2 Report 8 2019 03 28.pdf,2018,"peaks in sulphate, nitrate, and dissolved molybdenum and selenium following freshet have 
+increased at the Lornex north-west waste rock dump seepage pond (site 202) with 
+concentrations likely influenced by an unusually intense period of snowmelt in May.
+• 
+Dissolved metal concentrations in leachate from the non-acidic barrels (pH 6.6 to 9.1) were 
+two to four orders of magnitude lower than the acidic leachate (pH 3.8 to 4.4) from the 
+Bethlehem oxidized intrusive rock barrels.
+• 
+Arsenic concentrations in the barrel leachate were highest in the Valley intrusive barrels 
+consistent with their higher solid phase arsenic content.
+• 
+Molybdenum concentrations in the barrel leachate were strongly influenced by pH and 
+showed no consistent relationship with rock type.",unknown,seepage,downstream of waste rock,concern linked to freshet,,,Lornex north-west waste rock dump seepage pond (site 202),2018,May,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""linked to freshet"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Lornex north-west waste rock dump seepage pond (site 202)"",
+  ""year_of_concern"": 2018,
+  ""month_of_concern"": ""May"",
+  ""date_details"": ""May 2018 (unusually intense period of snowmelt)"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states peaks in nitrate following freshet increased at the Lornex north‑west waste rock dump seepage pond (site 202) with concentrations likely influenced by an unusually intense period of snowmelt in May.""
+}]",1,,,downstream of waste rock,linked to freshet,,,,,,May 2018 (unusually intense period of snowmelt),
+60,copper,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 - Volume I.pdf,2017,"Witches Brook receives water from the mine and flows into Guichon Creek. Particulate transport affects 
+total metals during freshet at this site. In 2017, nitrite, nitrate, sulphate, total chromium, copper, and iron, 
+and dissolved aluminum and iron exceeded BC aquatic life WQGs and total molybdenum concentrations 
+exceeded the BC wildlife WQG. The ammonia concentration in one sample collected in May 2017 was 
+greater than 80% of the BC long term average aquatic life WQG. No samples were collected at this site in 
+March or October, as required by Permit PE-376, as there was no flow during these months in 2017. All 
+permit requirements were met at this site.
+Guichon Creek Area
+Amendment Site (HVC Site 317) – Guichon Creek upstream of Witches Brook
+This site is located on Guichon Creek above confluence with Witches Brook. Dissolved aluminum, and 
+total chromium and copper exceeded the BC aquatic life WQGs; total iron concentrations at this site were",unknown,creek or river or lake,downstream of unspecified mine influence,concern linked to freshet,,,,2017,,,"because ""Witches Brook receives water from the mine and flows into Guichon Creek"", we know it is downstream of mine influence. So this is different from site 317, which is the reference site","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""upstream of mine influence / reference site"",
+  ""seasonality"": ""linked to freshet"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Guichon Creek Area Amendment Site (HVC Site 317) – Guichon Creek upstream of Witches Brook"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""May"",
+  ""date_details"": ""May 2017 (sample collected during freshet)"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The text states that total copper exceeded the BC aquatic life WQGs at Guichon Creek upstream of Witches Brook in 2017, with a sample collected in May 2017 and mentions freshet‑related exceedances.""
+}]",1,,,upstream of mine influence / reference site,linked to freshet,,,,,,May 2017 (sample collected during freshet),
+61,uranium,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"WQGs in 2017. All permit requirements were met at this site in 2017.
+Highmont Area
+Fourteen permit sites are present in the Highmont area; two of these sites have permit limits established by 
+Permit PE-376. Parameters of interest with concentrations that were greater than 80% or exceeded permit 
+limits or WQGs at Highmont area permit sites include pH, sulphate, nitrogen species (ammonia, nitrate, and 
+nitrite), total arsenic, chromium, copper, iron, manganese, molybdenum, selenium, and uranium, and 
+dissolved aluminum and iron concentrations.
+Site 24 (HVC Site 104) – Highmont Tailings Pond
+All permit requirements were met at this site in 2017. No permit limits apply to the Highmont Tailings Pond; 
+however, metal concentrations were high and concentrations of various parameters exceeded BC aquatic 
+life WQGs, including ammonia, and total copper and molybdenum. Total molybdenum concentrations also",unknown,unknown,unknown,,,,,2017,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""unknown, not applicable"",
+  ""environment_or_facilty_location"": ""tailings pond"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 24 (HVC Site 104) – Highmont Tailings Pond"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.8,
+  ""evidence "": ""Uranium is listed among parameters that exceeded permit limits or water quality guidelines at the Highmont Tailings Pond in 2017.""
+}]",1,,,near mine influence,unknown,,,,,,,
+62,manganese,increasing trend,Annual Reclamation Report for 2015 Volume II Report 3.pdf,2015,"in the fall (ANOVA single factor, p<0.001; Table 4.8-4). When only the surface samples above the 
+thermocline are considered, the spring bloom phase lowered T-Mo more than T-Cu. 
+3. When all depths are combined, there was a small (not statistically significant) decline in total 
+molybdenum and total copper from the spring to the fall in most years. At the same time, sodium 
+increased slightly, indicating that the detected T-Mo and T-Cu removals, although small, were 
+genuine and not a reflection of dilution (Figure 4.8-13).  
+4. Sulphate, calcium and hardness increase from spring to fall despite the marl precipitation, 
+probably through the continuous influx of groundwater. Their concentrations are lowest during 
+the ice-off bloom. 
+5. In other parameters, manganese concentrations increased as anoxic conditions in the 
+permanent bottom water layer intensified. Nitrate concentrations at the surface decreased over",unknown,creek or river or lake,unknown,,,,,,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""permanent bottom water layer"",
+  ""year_of_concern"": 2015,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that manganese concentrations increased as anoxic conditions in the permanent bottom water layer intensified, indicating an increasing trend.""
+}]",1,,,unknown,unknown,,,,,,,
+63,strontium,elevated levels,Annual Reclamation Report for 2015 Volume II Report 12.pdf,2015,"concentrations in juice and soil.
+4.4.5. Summary of patterns in soapberry materials
+Overall, results show that there were eight metals with higher concentrations near to the
+mine than farther away for at least one or more of the four soapberry materials. The elevated
+metals include aluminum, arsenic, barium, copper, iron, lead, manganese, and strontium
+(Table 4‐2). For some metals, the dusting effect on a given plant part (i.e., leaves and berries)
+or derivative (i.e., tea and juice) is detectable as a concentration decrease with increasing
+distance from the active mine boundary, whereas other metals are detectable as having a
+higher concentrations near the mine than within the Lac Le Jeune reference area (Table 4‐2).
+Some metals display both patterns.
+The metals showing statistically significant dust effects differ across the four soapberry
+materials for two reasons:
+1. Soapberry leaves, tea, berries and juice are different materials, and are analyzed",in tissue/leaves etc.,vegetation,not applicable,,,,,2015,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""vegetation"",
+  ""environment_or_facilty_location"": ""generally plant site / pit site"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""active mine boundary"",
+  ""year_of_concern"": 2015,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.8,
+  ""evidence "": ""The text states that strontium is among the metals with higher concentrations near the mine than farther away in soapberry materials (leaves, berries, tea, juice).""
+}]",1,,,near mine influence,,,,,,,,
+64,arsenic,parameter of interest,2019 AnnRpt-ASF.pdf,2019,"trend water quality analysis identified pH, total nitrogen, nitrate, sulphate, and total manganese as 
+parameters with significant increasing trends while TSS, and total copper were identified as parameters 
+with significant decreasing trends in at least one HVC monitoring site.
+LL Dam/Thompson Valley Area
+There are six permitted water quality sites in the LL Dam/Thompson Valley (LL) area. No permit limits 
+have been established in Permit PE-376 for this area; all 2019 monitoring results were instead screened 
+to applicable WQGs. All sites were in compliance with the required sampling frequencies and parameters. 
+Parameters of interest identified in at least one sample at the permit sites within the LL area included 
+sulphate, nitrogen species (ammonia, nitrite, and nitrate), arsenic, dissolved aluminum, chromium, 
+dissolved copper, total iron, dissolved iron, manganese, molybdenum, uranium, and zinc. Cumulative",unknown,unknown,near mine influence,,,,,2019,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown, not applicable"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""LL Dam/Thompson Valley Area"",
+  ""year_of_concern"": 2019,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence "": ""Arsenic is listed among parameters of interest identified in at least one sample at the permit sites within the LL Dam/Thompson Valley area.""
+}]",1,,,unknown,unknown,,,,,,,
+65,chromium,parameter of interest,2019 AnnRpt-ASF.pdf,2019,"Site 317 is a reference site and the observed dissolved aluminum WQG exceedances are attributed to 
+elevated loadings from the catchment outside of the influence of HVC during freshet.
+Overall, the variability observed in 2019 is not unusual in the context of the cumulative dataset 
+(Appendix G). Apart from the instances discussed above, dissolved aluminum values in this region were 
+typically below 0.025 mg/L in 2019.
+3.2.6.2 
+Total Chromium
+In the GC area, total chromium was identified as a 2019 parameter of interest as concentrations 
+exceeded the BC working long-term chronic aquatic life WQG of 0.001 mg/L for Cr(VI) at the upstream 
+reference site (HVC Site 317) in March, April, and May at HVC Site 352 (Guichon Creek downstream of 
+Witches Brook) in March (Table 3.2-6; Figure 3.2-62). In general, higher total chromium concentrations 
+observed in the spring were consistent with peak suspended sediment and associated with particulates 
+and freshet (Appendix G).",total,creek or river or lake,upstream of mine influence / reference site,,,,,2019,March,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""creek or river or lake"",
+  ""source_context"": ""upstream of mine influence / reference site"",
+  ""seasonality"": ""linked to freshet"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": ""0.001 mg/L (exceeding BC WQG) observed in March, April, May 2019"",
+  ""concern_location_name"": ""HVC Site 317"",
+  ""year_of_concern"": 2019,
+  ""month_of_concern"": ""March; April; May"",
+  ""date_details"": ""March, April, May 2019"",
+  ""confidence"": 0.96,
+  ""evidence"": ""Total chromium concentrations exceeded the BC chronic aquatic life WQG of 0.001 mg/L at the upstream reference site (HVC Site 317) in March, April, and May 2019.""
+},
+{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of unspecified mine influence"",
+  ""seasonality"": ""linked to freshet"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": ""0.001 mg/L (exceeding BC WQG) observed in March 2019"",
+  ""concern_location_name"": ""HVC Site 352 (Guichon Creek downstream of Witches Brook)"",
+  ""year_of_concern"": 2019,
+  ""month_of_concern"": ""March"",
+  ""date_details"": ""March 2019"",
+  ""confidence"": 0.94,
+  ""evidence"": ""Total chromium concentrations exceeded the BC chronic aquatic life WQG of 0.001 mg/L at HVC Site 352 (Guichon Creek downstream of Witches Brook) in March 2019.""
+}]",2,,,upstream of mine influence / reference site || downstream of unspecified mine influence,linked to freshet,,"0.001 mg/L (exceeding BC WQG) observed in March, April, May 2019 || 0.001 mg/L (exceeding BC WQG) observed in March 2019",,,,"March, April, May 2019 || March 2019",
+66,biochemical oxygen demand,exceedance of guideline or regulatory limit,2019 Annual Reclamation Report Volume 1 2020 04 30.pdf,2019,"NCI 8619 05 May 2018; and 8762 13 Sept. 2018. 
+o 
+Site Line Reports on MOE Compliance Inspection 4 Oct, 2017 - one regulatory and two non-
+compliances – all were closed.
+Reviewed MOE Inspection Report on Effluent, Oct. 18, 2018 that had six (6) Non-Conformances and saw 
+Site Line Follow-up of example NCs from this report.  Reviewed Corrective Action Plan Site Line examples – 
+which included the following entries: “What happened, Location, Cause, Person Involved, Witness, 
+Documents and Images, Corrective Action Plan, Non-Compliance (description) and Incident Assessment.” 
+Reviewed Incident P-376 WWTP Effluent NC, September 27, 2018 – Memo at 4:25 p.m. from Sarah 
+Whitehouse to Jamie Dickson, Peter Martell and Leslie Berkes describing the Non-Compliance which was 
+BOD and TSS exceedances for the WWTP. Response, actions, monitoring and future actions described.  
+Also reviewed Teck Environmental Incident Quick Report September 27, 2018 4:40 pm which requires",unknown,permitted discharge site,near mine influence,,,,,2018,September,,WWTP effluent. seems like the wwtp acts on wastewater form different mine locations,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""permitted discharge site"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""WWTP Effluent"",
+  ""year_of_concern"": 2018,
+  ""month_of_concern"": ""September"",
+  ""date_details"": ""September 27, 2018"",
+  ""confidence"": 0.95,
+  ""evidence"": ""BOD exceedance reported for WWTP effluent on September 27, 2018.""
+}]",1,,,unknown,unknown,,,,,,"September 27, 2018",
+67,ammonia,exceedance of guideline or regulatory limit,Vol II Report 2 - Highland Valley Copper 2020 Water Quality Monitoring Report (5).pdf,2020,"Parameters of interest with concentrations that approached or exceeded applicable permitted limits or 
+applicable WQGs in at least one sample collected at Valley Pit and Plant Site area sites included pH, 
+BOD, DO, sulphate, nitrogen species (nitrate, nitrite, and ammonia), total arsenic, dissolved cadmium, 
+total chromium, dissolved copper, total iron, total manganese, total molybdenum, total selenium, total 
+uranium, and total coliform bacteria. The cumulative water quality analysis identified significant increasing 
+trends in pH, chloride, sulphate, total nitrogen, nitrate, and total manganese, total molybdenum, and total 
+zinc as parameters with significant increasing trends while DO, total suspended solids (TSS), chloride, 
+total aluminum, total barium, total boron, BOD, total copper, total molybdenum, total lead, total uranium, 
+and total zinc were identified as parameters with significant decreasing trends in at least one Valley Pit 
+and Plant Site area monitoring site.",unknown,unknown,unknown,,,,,2022,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""generally plant site / pit site"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Valley Pit and Plant Site area"",
+  ""year_of_concern"": 2020,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.95,
+  ""evidence"": ""Ammonia listed among parameters that approached or exceeded applicable permitted limits or WQGs in at least one sample collected at Valley Pit and Plant Site area sites.""
+}]",1,,,near mine influence,,,,,,,,
+68,selenium,exceedance of guideline or regulatory limit,Vol II Report 2 - Highland Valley Copper 2021 Water Quality Monitoring Report - Copy.pdf,2021,"605). A total of 13 parameters of interest were identified. A number of parameters of interest were 
+identified for all sites, including the reference site, which is not influenced by the mine (Table 3.2-4).
+Sulphate, nitrate, total molybdenum, total selenium, total uranium, and in some months dissolved copper, 
+were notably elevated at HVC Site 320 (Highmont Creek below Waste Dumps) compared to the 
+reference site and most consistently exceeded applicable WQG.
+Although concentrations greater than drinking WQG were observed at Site 600 (Shula Well –12), it was 
+not used for provision of drinking water, and is currently being deepened.  Site 605 (Shula Well – 13) is 
+the primary drinking well and was consistently used as the drinking water source in 2021.",total,creek or river or lake,downstream of waste rock,,,,,2021,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""HVC Site 320 (Highmont Creek below Waste Dumps)"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.95,
+  ""evidence"": ""The text states that total selenium was notably elevated at HVC Site 320 (Highmont Creek below Waste Dumps) and most consistently exceeded applicable water quality guidelines.""
+}]",1,,,downstream of waste rock,unknown,,,,,,,
+69,copper,parameter of interest,2022 AnnRpt-ASF_SW (1).pdf,2022,"were higher at one of the reference sites (Site 303). Total molybdenum exceeded the PE-376 SPO for 
+Site 304 in one sample collected on April 11. Two samples were collected on April 11 and only the 
+duplicate sample exceeded the SPO, thus this was not considered a non-compliance and was not reported 
+to ENV. Duplicate samples collected the following week (April 19) indicated that the SPO was not 
+exceeded in either sample, which was also the case for all other samples collected at this site in 2022. 
+Of the parameters of interest identified at receiving environment sites in the Trojan-Bethlehem area, only 
+total molybdenum at Site 906 (Bose Lake), and dissolved copper at Sites 304 and 307 had increases in 
+concentrations detected over the 2000 to 2022 monitoring period. A number of other trends were 
+identified in the temporal analysis for the Trojan-Bethlehem area but these trends were not for parameters 
+of interest identified in 2022.",dissolved,creek or river or lake,downstream of tailings,,,,,2022,,,2022 because this is probably the year that copper was parameter of interest site 304 is Trojan Creek at End of Diversion,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of unspecified mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 304 and Site 307"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2000 to 2022 monitoring period"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that dissolved copper at Sites 304 and 307 had increases in concentrations detected over the 2000 to 2022 monitoring period.""
+}]",1,,,downstream of unspecified mine influence,unknown,,,,,,2000 to 2022 monitoring period,
+70,iron,decreasing trend,"2024 Annual Reclamation Report (PDF, 115 MB) (2).pdf",2024,"total iron (Site 305), total manganese (Site 305), total molybdenum (Sites 375 and 376), and sulphate 
+(Sites 375 and 376) at permitted sites. Site 305 had anomalous total metal results from September 3, 
+2024. Statistically significant decreasing trends were identified for total aluminum (Site 317), total iron 
+(Sites 265, 307, 308, 911, and 317), total manganese (Site 317), total molybdenum (Site 305), and 
+dissolved iron (Sites 265 and 911) at permitted sites. Concentrations of sulphate and dissolved 
+molybdenum in Billy Lake (Site 908) were less than the discharge concentrations from Highmont 
+Seepage Pond S4 (Site 209). Dissolved copper concentrations in Billy Lake were similar to the discharge. 
+The concentrations of sulphate and dissolved copper in Witches Brook (Site 307) were higher than 
+discharge concentrations from Highmont Seepage Pond S9 (Site 223). The concentrations of dissolved 
+molybdenum were slightly less in Witches Brook then the discharge concentrations.",total and dissolved,unknown,unknown,,,,,2024,,,"mixed site context (some is seepage, some overall ifnluence, but also reference)","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""creek or river or lake"",
+  ""source_context"": ""not applicable"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Sites 265, 307, 308, 911, and 317"",
+  ""year_of_concern"": 2024,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""Statistically significant decreasing trends identified in 2024"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Statistically significant decreasing trends were identified for total iron (Sites 265, 307, 308, 911, and 317) at permitted sites.""
+},
+{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facility_location"": ""creek or river or lake"",
+  ""source_context"": ""not applicable"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Sites 265 and 911"",
+  ""year_of_concern"": 2024,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""Statistically significant decreasing trends identified in 2024"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Statistically significant decreasing trends were identified for dissolved iron (Sites 265 and 911) at permitted sites.""
+}]",2,,,not applicable,unknown,,,,,,Statistically significant decreasing trends identified in 2024,
+71,copper,elevated levels,Annual Reclamation Report for 2017 - Volume I.pdf,2017,"exceeded the BC aquatic life long-term average WQG and total molybdenum concentrations exceeded 
+the BC wildlife WQG. A single observed total copper concentration in July was greater than the 80% of 
+the BC aquatic life short-term maximum WQG. There are no direct surface water discharges to the 
+environment from this impoundment.
+Site 12 (HVC Site 212) – Bose Lake Dam Seepage
+Dissolved cadmium and iron as well as total chromium, copper, iron, manganese, molybdenum, and zinc 
+concentrations were above the BC aquatic life WQGs in 2017. Total molybdenum concentrations also 
+exceeded the BC wildlife WQG. Seepage is received from the reclaimed Bethlehem tailings area.",total and dissolved,unknown,downstream of tailings,,,,,2017,,,we dont really know where exactly are the elevated levels mentioned first. need to investigate to see if we also had copper as exceeding guideline in this chunk,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 12 (HVC Site 212) – Bose Lake Dam Seepage"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""July"",
+  ""date_details"": ""July 2017"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Total copper concentration exceeded BC aquatic life short‑term maximum WQG in July 2017 at Site 12 (HVC Site 212) – Bose Lake Dam Seepage; seepage receives water from reclaimed Bethlehem tailings.""
+}]",1,,,downstream of tailings,unknown,,,,,,July 2017,
+72,molybdenum,increasing trend,"2022 Annual Reclamation Report (PDF, 259 MB)-5 (2).pdf",2022,"metal enrichment in comparison to previous monitoring years.  
+• 
+Low-grade ore continues to be classified as non-PAG with sulphide contents equal to or less than 
+0.16%. 
+• 
+Production overburden continues to be classified as non-PAG with sulphide contents equal to or 
+less than 0.03%.  
+• 
+Arsenic, copper, manganese, molybdenum, selenium, and uranium concentrations in the 
+production overburden, tailings and waste rock were typically within historical ranges.  
+• 
+Analysis of trends in tailings and waste rock seep chemistry from 2009 to 2022 shows 
+concentration peaks in sulphate and dissolved molybdenum following freshet at most sampling 
+sites.  
+• 
+Increases in sulphate, nitrate, major cations, and molybdenum concentrations in L-L Dam Finger 
+Drain #1 observed to start July 2021 were observed in 2022, though with significant seasonal 
+variability. The increase in these constituents is currently attributed to modifications to the",dissolved,seepage,downstream of tailings,concern linked to freshet,,,,several years (specify below),,probably June 2021 to 2022,"not sure what this means "" observed to start July 2021 were observed in 2022""","[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""downstream of both tailings and waste rock"",
+  ""seasonality"": ""linked to freshet"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""L-L Dam Finger Drain #1"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""July"",
+  ""date_details"": ""increase in dissolved molybdenum started in July 2021 and was observed through 2022"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Analysis shows concentration peaks in dissolved molybdenum following freshet and increases observed at L‑L Dam Finger Drain #1 starting July 2021 and persisting in 2022.""
+}]",1,,,downstream of both tailings and waste rock,linked to freshet,,,,,,increase in dissolved molybdenum started in July 2021 and was observed through 2022,
+73,copper,elevated levels,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"19 parameters of interest were identified. A number of parameters of interest were identified for all sites, 
+including reference sites, which are not influenced by the mine (Table 3.2-2). Sulphate and total molybdenum 
+were higher in tailings pond seepage and the downstream receiving environment compared to reference 
+sites (Figures 3.2-5 and 3.2-19). Total copper, total manganese, and total zinc were also generally higher 
+in tailings pond seepage compared to reference sites, but elevated concentrations were not apparent 
+downstream and total zinc was not identified as a parameter of interest for tailings pond seepage 
+(Figures 3.2-14, 3.2-18, and 3.2-22). Total uranium concentrations were elevated at receiving 
+environment sites compared to tailings pond seepage and reference sites, but typically only in winter 
+months (Figure 3.2-21). Concentrations of all other parameters of interest tended to be similar among",total,seepage,,,,,,2021,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""tailings pond seepage"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.95,
+  ""evidence "": ""Total copper concentrations were generally higher in tailings pond seepage compared to reference sites.""
+}]",1,,,near mine influence,,,,,,,,
+74,selenium,parameter of interest,"2022 Annual Reclamation Report (PDF, 259 MB)-5 (2).pdf",2022,"Dissolved copper was identified as a parameter of interest in two of the three monitored tailings pond 
+seepages (Sites 203 and 220) and increases in concentrations were also apparent between 2000 and 
+2022. Although a similar trend of increasing dissolved copper was not identified for either reference site, 
+dissolved copper concentrations observed at HVC reference Site 303 in 2022 were similar to or higher 
+than that observed at the tailings pond seepage sites.
+The receiving environment sites, in particular Sites 305 and 307, tended to have elevated total 
+molybdenum, total selenium, and total uranium compared to reference sites and these parameters were 
+identified as parameters of interest. Ammonia was identified as a parameter of interest at Site 906 only, 
+total molybdenum was identified as a parameter of interest for all four sites (Sites 304, 906, 305, and 
+307), total selenium was identified as a parameter of interest at Site 307 only, and total uranium was",total,creek or river or lake,downstream of tailings,,,,,2022,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""unknown, not applicable"",
+  ""environment_or_facilty_location"": ""unknown, not applicable"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 307"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that total selenium was identified as a parameter of interest at Site 307 only, with elevated levels compared to reference sites.""
+}]",1,,,downstream of tailings,unknown,,,,,,,
+75,nitrogen,elevated levels,Annual Reclamation Report for 2015 Volume II Report 3.pdf,2015,"water to reach Bethlehem Dam and ultimately the seepage to Bose Lake. The net effect of 
+pumping Trojan water to Bethlehem tailings is expected to be very positive for the pond habitats 
+and positive for metals reporting to Bose Lake (Figure 4.3-9).
+Table 4.3-1: Aqueous metals in Bethlehem tailings ponds at peak spring volume
+Note: Trojan inflows in 2011 – 2013 averaged 3.8 ± 0.57 mg/L SO4, 3.04 ± 1.02 mg/L T-Na, 0.041 ± 0.007 mg/L T-
+Cu, 0.008 ± 0.002 mg/L T-Mo
+Nutrients from the surrounding terrestrial reclamation supplied high N, P and sulphate 
+concentrations to both Bethlehem ponds. High pH encourages bacterial denitrification in 
+anaerobic pond sediments, contributing to the frequently non-detectable nitrate, nitrite and low 
+ammonia concentrations. As a result, most of the nitrogen detected in these ponds was held in 
+organic compounds (TKN). Both TKN and phosphate showed significant increasing trends in the 
+Bethlehem tailings ponds (Figure 4.3-2).
+Units: mg/L 
+Main",in tissue/leaves etc.,tailings,not applicable,,,,,2015,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""tailings pond"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""linked to freshet"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Bethlehem tailings ponds"",
+  ""year_of_concern"": 2015,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""spring season (peak spring volume)"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text notes that most nitrogen in the ponds is held in organic compounds (TKN) and that both TKN and phosphate showed significant increasing trends in the Bethlehem tailings ponds, indicating elevated nitrogen levels.""
+}]",1,,,near mine influence,linked to freshet,,,,,,spring season (peak spring volume),
+76,beryllium,data-quality limitation,2018 Annual Reclamation Report Volume 2 Report 2 2019 03 28.pdf,2018,"Water samples were analyzed in accordance with procedures adapted from British Columbia 
+Environmental Laboratory Manual (Austin 2015). Table 2.3-1 outlines the analytical methods and 
+associated realized detection limits (DL) for parameters listed in Permit PE-376. Where applicable, the DLs 
+specified in Permit PE-376 for analytical procedures are also reported in Table 2.3-1. Reported DLs largely 
+met the permit requirements, except for: 269 sulphate measurements, 32 ammonia measurements, 
+26 nitrate measurements, 65 copper measurements, 21 iron measurements, and 147 total zinc 
+measurements. Additionally, for some observations the realized DL was greater than or equal to available 
+BC WQG, including total beryllium (51 samples), total cadmium (10 samples),total chromium (13 samples), 
+total copper (1 sample), total silver (6 samples), total mercury (6 samples), and dissolved cadmium",total,unknown,unknown,,,,,2018,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown, not applicable"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": """",
+  ""year_of_concern"": 2018,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text notes that total beryllium measurements (51 samples) had realized detection limits greater than or equal to BC WQG, indicating a data-quality limitation.""
+}]",1,,,unknown,unknown,,,,,,,
+77,copper,parameter of interest,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"In the Trojan-Bethlehem area the receiving environment sites, in particular Sites 305 (Witches Brook 
+Downstream Highmont Creek) and 307 (Witches Brook Upstream of Guichon Creek), tended to have 
+elevated total molybdenum, total selenium, and total uranium compared to reference sites and these 
+parameters were identified as parameters of interest at both sites. Total molybdenum was identified as 
+a parameter of interest for all four sites (Sites 304, 906, 305, and 307), total selenium was identified as a 
+parameter of interest at Site 307 only, and total uranium was identified as a parameter of interest at Sites 
+305 and 307. Dissolved copper was identified as parameter of interest at all four receiving environment 
+sites but concentrations were higher at one of the reference sites (Site 303). Dissolved aluminum, total 
+chromium and total and dissolved iron were also identified as parameters of interest at either Site 304,",dissolved,creek or river or lake,downstream of unspecified mine influence,,,,,2021,,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Sites 304, 906, 305, 307"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.95,
+  ""evidence"": ""Dissolved copper was identified as parameter of interest at all four receiving environment sites (Sites 304, 906, 305, 307).""
+}]",1,,,unknown,unknown,,,,,,,
+78,magnesium,elevated levels,Vol II Report 3 - Highland Valley Copper 2021 Groundwater Quality Report.pdf,2021,"parameters including major ions, conventional parameters and dissolved parameters (dissolved metal and 
+dissolved organic carbon) while total metals and total organic carbon were all below the RDL. Contaminated de-
+ionized water may have been used to fill the general and dissolved parameter bottles but the source of 
+contamination in this blank sample cannot be confirmed. It is unlikely that this field blank is representative of 
+sample contamination as this is a unique and isolated result. Only one of the sixteen blanks had detectable results 
+that may be indicative of contamination during sampling or transport with dissolved magnesium and dissolved 
+molybdenum concentrations greater than five times the RDL and concentrations of dissolved calcium, dissolved 
+sodium, and dissolved strontium were RDL but below five times the RDL. It is inferred that water quality may be 
+affected by entrainment of particulate matter during sampling. The source of this could be dust particulates or",dissolved,not applicable,not applicable,,,,,,,,unknown? or should have been data quality limitation? field blank is not a real sample,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": ""dissolved magnesium > five times RDL"",
+  ""concern_location_name"": ""field blank"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""unknown"",
+  ""confidence"": 0.9,
+  ""evidence "": ""The text states that dissolved magnesium concentrations were greater than five times the RDL in a field blank sample.""
+}]",1,,,unknown,unknown,,dissolved magnesium > five times RDL,,,,unknown,
+79,beryllium,exceedance of guideline or regulatory limit,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"dissolved copper (Figure 3.2-15), and total and dissolved iron (Figures 3.2-16 and 3.2-17), which are 
+naturally-occurring at concentrations that are above and/or approaching WQGs. Concentrations of total 
+beryllium (Figure 3.2-11), total uranium (Figure 3.2-21), and total zinc (Figure 3.2-22) were also greater 
+than the BC long-term chronic WQGs for aquatic life at a subset of the reference sites (Sites 315, 341, 
+359, and 379) in the early part of the year, but these exceedances were far less common.
+Total arsenic also approached but was not greater than the BC short-term acute WQG for aquatic life at 
+Site 341 from January to August (Figure 3.2-11).",total,creek or river or lake,upstream of mine influence / reference site,,,,,2021,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""other seasonality"",
+  ""other_seasonality"": ""early part of the year"",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Sites 315, 341, 359, and 379"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""early part of the year 2021"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Total beryllium concentrations exceeded BC long‑term chronic WQGs for aquatic life at Sites 315, 341, 359 and 379 in the early part of the year.""
+}]",1,,,unknown,other seasonality,,,,,,early part of the year 2021,
+80,molybdenum,increasing trend,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"Seven parameters of interest (dissolved oxygen, ammonia, dissolved copper, total iron, dissolved iron, 
+total manganese, and total molybdenum) were identified for Billy Lake (Site 908). All parameters of 
+interest identified for Billy Lake were also identified as parameters of interest for tailings pond seepage 
+flowing to the receiving environment in the Highmont East Area. The trend analysis identified associated 
+increases in dissolved copper, total iron, dissolved iron, total manganese, and total molybdenum over the 
+2000 to 2021 monitoring period for Billy Lake. A number of other trends were identified in the temporal 
+analysis for Billy Lake but these trends were not for parameter of interest identified in 2021.",total,creek or river or lake,downstream of tailings,,,,,several years (specify below),,2000 to 2021,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Billy Lake (Site 908)"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2000 to 2021 monitoring period"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Trend analysis identified increases in total molybdenum over the 2000‑2021 monitoring period for Billy Lake.""
+}]",1,,,downstream of tailings,unknown,,,,,,2000 to 2021 monitoring period,
+81,aluminium,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"aluminum, and total chromium and copper concentrations were above BC aquatic life WQGs in 2017. Total 
+iron concentrations were greater than the 80% of the BC long-term average WQG in May of 2017. This site 
+is an upstream reference site above mine influence, indicating that these exceedances may be a result of 
+background conditions.
+Site 14 (HVC Site 303) – Trojan Creek at South Seas Road
+With the exception of a total organic carbon measurement not collected in October, all other permit 
+requirements were met at this site in 2017. Total chromium, copper, and iron, and dissolved aluminum 
+concentrations were above the BC aquatic life WQGs in 2017. This site is an upstream reference site above 
+mine influence, indicating that total copper concentrations are elevated naturally in the area. Total copper 
+exceedances at this site are observed seasonally and associated with elevated total suspended solids 
+during spring freshet.
+Site 3 (HVC Site 102) – Trojan Tailings Pond",dissolved,creek or river or lake,upstream of mine influence / reference site,concern linked to freshet,,,,2017,,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""upstream of mine influence / reference site"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Trojan Creek at South Seas Road"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.95,
+  ""evidence"": ""The text states that dissolved aluminum concentrations were above the BC aquatic life WQGs in 2017 at Trojan Creek at South Seas Road, an upstream reference site.""
+}]",1,,,upstream of mine influence / reference site,unknown,,,,,,,
+82,beryllium,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2015 Volume II Report 6.pdf,2015,"representing concentrations of these parameters observed in Pukaist Creek.
+ 
+For parameters in the TSF seepage where concentrations were historically below detection limits 
+(beryllium, cadmium, chromium, cobalt, lead, nickel, selenium, silver, tin, titanium, and zinc), only the 
+2015 detection limits were used to assign input concentrations.
+ 
+In the TSF seepage, the 95th percentile model input concentration for beryllium was assigned the average 
+observed concentration rather than the 2015 detection limit due to elevated non-detect samples that 
+exceeded the 30-day mean aquatic life guideline (0.00013 mg/L) which would have skewed the model 
+results based on high detection limits rather than observed data.
+ 
+Uranium and arsenic inputs were developed using only data from 2009 to 2015 only due to elevated 
+detection limits in previous monitoring results.
+ 
+Anomalous iron concentrations in two Shula wells (Station 574 and 605) were not included in the background",unknown,seepage,downstream of tailings,,,,,2015,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""TSF seepage"",
+  ""year_of_concern"": 2015,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2015"",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that elevated non-detect samples of beryllium in the TSF seepage exceeded the 30‑day mean aquatic life guideline (0.00013 mg/L), indicating an exceedance of the regulatory limit.""
+}]",1,,,downstream of tailings,unknown,,,,,,2015,
+83,chromium,elevated levels,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"molybdenum, selenium, and uranium exceeded BC aquatic life WQGs while total molybdenum 
+concentrations exceeded the BC wildlife WQG during 2017. Total chromium concentrations were greater 
+than 80% of the BC aquatic life chromium (VI) working guideline at this site. HVC site 320 is located on 
+Highmont Creek below the Highmont waste rock dump (Larratt, 2014).
+Site 15 (HVC Site 304) – Trojan Creek at End of Diversion
+Concentrations of several water quality parameters are affected by valve settings that control the flow from 
+Reclaim #3 and Reclaim #4 seepage ponds. Total copper concentrations exceeded the established 
+maximum permit limit of 0.03 mg/L in May and June. All other permit requirements for this site were met in 
+2017. Total molybdenum concentrations in August, September, and December were greater than 80% of 
+the permit limit of 0.35 mg/L established at this site. In addition, total chromium, copper, iron, and zinc, and",total,creek or river or lake,downstream of waste rock,,,,HVC site 320 is located on Highmont Creek below the Highmont waste rock dump,2017,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Highmont Creek below the Highmont waste rock dump"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.85,
+  ""evidence"": ""Total chromium concentrations were greater than 80% of the BC aquatic life chromium (VI) working guideline at this site, which is located on Highmont Creek below the Highmont waste rock dump.""
+}]",1,,,downstream of waste rock,unknown,,,,,,2017,
+84,phosphorus,increasing trend,2018 Annual Reclamation Report Volume 2 Report 2 2019 03 28.pdf,2018,"4.3.2 
+Trojan Dam Seepage Reclaim Pond #4, Site 203
+Five water quality parameters were identified as significantly increasing over time at site 203: nitrate, nitrite, 
+total nitrogen, phosphorus, and molybdenum (Table 4.3-1). Of these, the only parameters of interest identified 
+in Section 2.3.3 were nitrate and molybdenum, where concentrations in 2018 were identified as being greater 
+than applicable criteria.
+Total nitrogen concentrations significantly increased over the last seven years, driven by significant increases 
+of nitrite and nitrate. Concentrations of nitrate in 2018 ranged from 1.14 to 6.91 mg/L, while historical maxima 
+were 0.5 mg/L (2000 to 2011). Nitrite concentrations increased to 0.025 mg/L in 2018 relative to historical 
+maxima of 0.003 mg/L (2000 to 2011).
+Phosphorus concentrations at site 203 significantly increased over time wherein median phosphorus 
+concentrations over the 2012 through 2018 period increased to 0.33 mg/L, relative to historical",unknown,seepage,downstream of tailings,,0.33 mg/L,,,several years (specify below),,2012-2018,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""seepage"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": ""0.33 mg/L (median, 2012-2018) at Trojan Dam Seepage Reclaim Pond #4, Site 203"",
+  ""concern_location_name"": ""Trojan Dam Seepage Reclaim Pond #4, Site 203"",
+  ""year_of_concern"": 2018,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2012-2018 period, with 2018 values noted"",
+  ""confidence"": 0.9,
+  ""evidence "": ""The text states that phosphorus concentrations at site 203 significantly increased over time, with median concentrations over the 2012‑2018 period rising to 0.33 mg/L.""
+}]",1,,,unknown,unknown,,"0.33 mg/L (median, 2012-2018) at Trojan Dam Seepage Reclaim Pond #4, Site 203",,,,"2012-2018 period, with 2018 values noted",
+85,manganese,increasing trend,2017 Dam Safety Inspection Report - Highland Tailings Storage Facility.pdf,2017," Influence from naturally occurring high background levels
+ Particulate transport during the unusually high freshet
+ Seepage from LL Dam and unlined seepage collection ponds
+ Longer term trends in the receiving environment downstream of the dam indicate that 
+Sulphate, Fe, Mn, and Mo have been increasing over time, which may be attributed to 
+seepage from the LL Dam and unlined seepage collection ponds.
+Further discussion on specific WQG exceedances and water quality trends observed during 2017 can 
+be found in the 2017 Annual Water Quality Monitoring Report (ERM 2018).
+THVCP have implemented the Sulphate Adaptive Management Plan to mitigate influence of seepage 
+from the Highland TSF on downstream water quality and increase water available to downstream 
+users in Pukaist creek. This is a multi‐year program which includes installation of interception wells 
+downstream of the dam, lining of seepage collection ponds and diversion of non‐contact water",unknown,seepage,downstream of tailings,,,,,several years (specify below),,,not sure which years,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of tailings"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Pukaist creek"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Longer term trends indicate Mn increasing downstream of the LL Dam, attributed to seepage from the dam and unlined ponds.""
+}]",1,,,downstream of tailings,unknown,,,,,,2017,
+86,manganese,parameter of interest,2018 Annual Reclamation Report Volume 1 2019 03 28.pdf,2018,"Gnawed Lake and Witches Brook Area
+There are four permit sites in the Gnawed Lake-Witches Brook area. Permit limits have been 
+established for one of the sites as a part of Permit PE-376 for this area. HVC site 304 was out of 
+compliance in April and May due to total copper and molybdenum exceeding the permit limits. 
+Nitrate was above 80% of the permit limit at this site during select times of the year. All sites 
+were in compliance with required sampling and frequency. Parameters of interest identified in at 
+least one sample at the permit sites within the area included nitrogen species (nitrate and 
+nitrite), sulphate, total chromium, copper, iron, manganese, mercury, molybdenum, selenium, 
+and uranium, as well as dissolved aluminum and iron.
+Guichon Creek Area
+Four permit sites are present in the Guichon Creek area. No permit limits are established in 
+Permit PE-376 for this area. All sites were in compliance with required sampling frequency and",unknown,creek or river or lake,unknown,,,,,,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""unknown, not applicable"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Gnawed Lake and Witches Brook Area"",
+  ""year_of_concern"": 2018,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.8,
+  ""evidence "": ""Manganese is listed among parameters of interest identified in at least one sample at the permit sites in the Gnawed Lake‑Witches Brook area.""
+}]",1,,,unknown,unknown,,,,,,,
+87,iron,data-quality limitation,2022 376 Aquatic Monitoring Annual Report (1).pdf,2022,"unlikely that the RPDs reflect contamination. Selenium (Calling Lake), mercury (Calling Lake), manganese
+(Trojan Tailings Pond) and iron (Calling Lake) also had %RPDs greater than 20% and were greater than
+five times the detection limit. Despite RPDs >20% suggesting potential contamination issues, duplicate
+values for selenium (Calling Lake) and mercury (Calling Lake) were within the measured historical ranges
+for muscle tissues. %RPDs for manganese (Trojan Tailings Pond) and iron (Calling Lake) indicate that there
+may have been some sample contamination during dissections
+Calcium, cesium, rubidium, sodium, and strontium had concentrations with relative percent differences
+>20% and over five times the minimum detection limit. However, these metals are not commonly found
+within mine drainages and therefore any unacceptable %RPDs for these metals have no effect on the
+interpretation of results. Full QA/QC results are provided in Appendix A6.
+3.4 
+RESULTS AND DISCUSSION
+3.4.1",unknown,creek or river or lake,upstream of mine influence / reference site,,,,,2002,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""unknown, not applicable"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Calling Lake"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""Iron concentrations in Calling Lake showed %RPD >20% and > five times the detection limit, indicating possible sample contamination during dissections, a data-quality limitation.""
+}]",1,,,unknown,unknown,,,,,,,
+88,arsenic,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 - Volume I.pdf,2017,"chromium, copper, iron, and zinc are elevated naturally in the area.
+Site 1 (HVC Site 101) – Highland Valley Tailings Pond Supernatant
+Highland Valley TSF is the Mine’s active tailings facility and also acts as a reservoir for the process water 
+inventory, which is recycled in the ore processing operation. pH levels and concentrations of ammonia, 
+nitrate, nitrite, sulphate, total arsenic, chromium, mercury, molybdenum, and selenium, and dissolved 
+cadmium were above the BC aquatic life WQGs. In addition to exceeding the BC aquatic life long-term 
+average WQG, total molybdenum concentrations also exceeded the BC wildlife WQGs at this site in 
+2017. There are no surface water discharges to the environment from the TSF and therefore, 
+exceedances of WQGs are not relevant as there are no potential risks to aquatic life.
+Site 11 (HVC Site 201) – LL Dam Monitoring Well
+Total chromium and uranium concentrations were above their respective aquatic life WQGs in 2017 in the",total,tailings,unknown,,,,,2017,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""tailings pond"",
+  ""source_context"": ""not applicable"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 1 (HVC Site 101) – Highland Valley Tailings Pond Supernatant"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The text states that total arsenic concentrations were above the BC aquatic life WQGs at the Highland Valley Tailings Pond Supernatant in 2017.""
+}]",1,,,not applicable,unknown,,,,,,2017,
+89,molybdenum,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2015 Volume II Report 8.pdf,2015,"Data provided by HVC indicates that groundwater samples have been collected periodically between 
+1990 and 2012. Available groundwater data are plotted as time series graphs in Figure 8.3.
+There are no significant increasing trends of any parameters of concern. There appear to be 
+increasing trends in pH and hardness, which may indicate the dissolution of carbonates within the 
+aquifer stratigraphy.
+In November 2010, groundwater samples analyzed for pH were greater than the BC MOE drinking 
+water guideline upper limit at HM1 (8.56) and HM2 (8.57). The dissolved iron BC MOE freshwater 
+aquatic life guideline of 0.35 mg/L was exceeded by HM1 (0.63 mg/L) and HM2 (0.726 mg/L) in 
+October 2009. HM2 also exceeded the total iron BC MOE freshwater aquatic life guideline of 1 mg/L 
+in October 2005 (2.59 mg/L). Samples analyzed from HM1 and HM2 exceeded the total molybdenum 
+BC MOE livestock water supply guideline of 0.08 mg/L in October 2005 (0.0935 mg/L and 0.121 mg/L,",total,monitoring well,near mine influence,,,0.0935 mg/L and 0.121 mg/L,,2005,October,,"groundwater samples. HM1/HM2 probably monitoring wells, confirmed with query ""groundwater HM1 / HM2""","[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""monitoring well"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": ""0.0935 mg/L (HM1, October 2005); 0.121 mg/L (HM2, October 2005)"",
+  ""concern_location_name"": ""HM1 and HM2"",
+  ""year_of_concern"": 2005,
+  ""month_of_concern"": ""October"",
+  ""date_details"": ""October 2005"",
+  ""confidence"": 0.95,
+  ""evidence"": ""Samples from HM1 (0.0935 mg/L) and HM2 (0.121 mg/L) exceeded the total molybdenum BC MOE livestock water supply guideline of 0.08 mg/L in October 2005.""
+}]",1,,,unknown,unknown,,"0.0935 mg/L (HM1, October 2005); 0.121 mg/L (HM2, October 2005)",,,,October 2005,
+90,selenium,elevated levels,2022 AnnRpt-ASF_SW (1).pdf,2022,"(Figure 3.2-12), total arsenic (Figure 3.2-11) and total molybdenum (Figure 3.2-19) also approached the BC 
+short-term acute, long-term chronic WQG for aquatic life and long-term chronic wildlife WQG for ruminants 
+at a subset of the reference sites (Sites 315, 341, 370C, and 379) from March to November. Total selenium 
+(Figure 3.2-20) was also approaching the BC alert WQG at Site 359 in August.
+Three of the approaching and elevated WQG values for dissolved copper were flagged in the laboratory 
+QC for dissolved copper concentrations being greater than the total copper concentrations and they were 
+sent for re-analysis, thus this result should be interpreted with some caution.
+3.2.2.4 
+Receiving Environment
+The receiving environment sites, Sites 301 (Pukaist Creek Downstream of L-L Dam) and 342 (Lower 
+Pukaist Creek) are sampled as required by Permit PE-376. Pukaist Creek is influenced by the presence",total,creek or river or lake,upstream of mine influence / reference site,,,,,2022,August,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Site 359"",
+  ""year_of_concern"": 2022,
+  ""month_of_concern"": ""August"",
+  ""date_details"": ""August"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Total selenium approached the BC alert WQG at Site 359 in August.""
+}]",1,,,unknown,unknown,,,,,,August,
+91,iron,increasing trend,Vol II Report 3 - Highland Valley Copper 2021 Groundwater Quality Report.pdf,2021,"elsewhere on Site. The increasing iron and sulphate concentrations at LL-PW12-02 are also discussed in the 
+2021 SAMP Annual Report (KCB, 2022) where field notes state that a blue-green water colour was observed 
+during sampling, that the logger had black staining and that the steel casing was corroding. Inspection of this well 
+with a downhole camera on 18 May 2021 showed the steel casing is rusted above the water line and scaling 
+appears on casing near the screen which was easily sloughed off. The bottom of the well contained substantial 
+quantity of large flakes of unknown composition. Continued sampling and investigation is required to determine 
+the source of dissolved iron in these samples and potential resolution of the issue (e.g. replacement with a PVC 
+monitoring well if iron is related to the steel well casing).
+Tungsten concentrations exceeding the CSR DW standard were measured across the Site in 2020 for the first",dissolved,monitoring well,,,,,,2021,,,"might be data quality limitation could find info on well location with query ""LL-PW12-02""","[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""monitoring well"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""LL-PW12-02"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""May"",
+  ""date_details"": ""18 May 2021"",
+  ""confidence"": 0.95,
+  ""evidence"": ""The text notes increasing iron concentrations at monitoring well LL-PW12-02, with a downhole camera inspection on 18 May 2021 showing rusted steel casing, indicating a dissolved iron trend.""
+}]",1,,,near mine influence,unknown,,,,,,18 May 2021,
+92,molybdenum,increasing trend,Annual Reclamation Report for 2015 Volume II Report 2 Part 1 and 2.pdf,2015,"3.2.1.6 
+Total Molybdenum
+Molybdenum concentrations at permitted sites in the HVP area in 2015 were frequently above the BC 
+wildlife water supply guideline, the most sensitive applicable WQG (Figure 3.2-4). Molybdenum 
+concentrations were highest and most variable at the Pit Dewatering Booster (site 596), likely due to 
+increased molybdenum concentrations from pit wall runoff; molybdenum concentrations were observed to 
+increase substantially at the end of 2014 to above the BC 30-day WQG (1 mg/L), and this increase 
+carried through to 2015. Molybdenum concentrations at this site followed a similar pattern to copper 
+concentrations with an increase in 2014 and 2015.
+Total molybdenum concentrations in the Lornex Waste Rock Dump seepage and the Sewage Treatment 
+Plant (HVC sites 202 and 602, respectively) exceeded the BC wildlife WQG but remained below the 
+BC WQG throughout 2015, consistent with previous years. Molybdenum concentrations at the Sewage",total,permitted discharge site,downstream of pit lake,,,,,several years (specify below),,2014 to 2015,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""permitted discharge site"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Pit Dewatering Booster (site 596)"",
+  ""year_of_concern"": ""several years"",
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""increase observed at the end of 2014 and continued through 2015"",
+  ""confidence"": 0.9,
+  ""evidence"": ""Total molybdenum concentrations increased substantially at the Pit Dewatering Booster (site 596) at the end of 2014 and continued through 2015, exceeding the BC 30‑day wildlife water quality guideline.""
+}]",1,,,downstream of waste rock,unknown,,,,,,increase observed at the end of 2014 and continued through 2015,
+93,cadmium,data-quality limitation,2018 Annual Reclamation Report Volume 2 Report 2 2019 03 28.pdf,2018,"Water samples were analyzed in accordance with procedures adapted from British Columbia 
+Environmental Laboratory Manual (Austin 2015). Table 2.3-1 outlines the analytical methods and 
+associated realized detection limits (DL) for parameters listed in Permit PE-376. Where applicable, the DLs 
+specified in Permit PE-376 for analytical procedures are also reported in Table 2.3-1. Reported DLs largely 
+met the permit requirements, except for: 269 sulphate measurements, 32 ammonia measurements, 
+26 nitrate measurements, 65 copper measurements, 21 iron measurements, and 147 total zinc 
+measurements. Additionally, for some observations the realized DL was greater than or equal to available 
+BC WQG, including total beryllium (51 samples), total cadmium (10 samples),total chromium (13 samples), 
+total copper (1 sample), total silver (6 samples), total mercury (6 samples), and dissolved cadmium",total and dissolved,unknown,unknown,,,,,2018,,,,"[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""not applicable"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": """",
+  ""year_of_concern"": 2018,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that the realized detection limit for dissolved cadmium was greater than or equal to the BC Water Quality Guideline, indicating a data-quality limitation.""
+}]",1,,,not applicable,unknown,,,,,,,
+94,uranium,exceedance of guideline or regulatory limit,2021 Vol II Report 2 Water Quality Monitoring Report.pdf,2021,"were identified for all sites, including reference sites, which are not influenced by the mine (Table 3.2-3).
+The pit lakes tended to have similar water quality and in general concentrations of several parameters, 
+particularly sulphate, dissolved copper, total molybdenum, total selenium, and total uranium tended to be 
+greater than WQG. This water is not directly released to the downstream receiving environment 
+(Figures 3.2-24 to 3.2-36).
+Few parameters of interest were identified for the tailings ponds and concentrations of most water quality 
+parameters were often similar to or lower than reference site concentrations (Figures 3.2-24 to 3.2-36).
+Concentrations of several parameters were elevated in tailings pond seepage compared to reference 
+sites, particularly: sulphate, dissolved cadmium, total manganese, total molybdenum, total selenium, and 
+total uranium; though sulphate, dissolved cadmium, and total uranium did not approach or exceed WQG",total,pit lake,not applicable,,,,,2021,,,what to do when there is also exceedance at ref site? not necessarily the case here but to keep in mind,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""pit lake"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""pit lakes"",
+  ""year_of_concern"": 2021,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""total uranium tended to be greater than WQG in pit lakes water""
+}]",1,,,near mine influence,unknown,,,,,,,
+95,copper,elevated levels,Annual Reclamation Report for 2015 Volume II Report 12.pdf,2015,"3.4.3. Source samples
+Compared to concentration averages for natural soils, the concentrations of 15 of the 18
+elements are elevated in at least one or more of the materials collected from the eight dust‐
+source sampling locations (see Table G2 in Appendix G).15 The 15 elements showing elevated
+concentrations include: arsenic, barium, calcium, cadmium, cobalt, chromium, copper, iron,
+molybdenum, nickel, phosphorus, lead, sulfur, strontium and zinc. These levels provide
+additional indication that the elevated elements measured in lichen are likely linked to mine
+dust. In contrast, concentrations of aluminum, manganese and nitrogen are higher in soils
+than in the source samples. For aluminum, concentrations are relatively high in samples
+taken from roads, suggesting that it is possible that the elevated Al concentrations in lichen
+may be due to increased road dust due to mining activities. For manganese and nitrogen, the",unknown,in dust / soil,not applicable,,,,,2015,,,not much detail on the location,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""soil/dust"",
+  ""environment_or_facilty_location"": ""unknown"",
+  ""source_context"": ""near mine influence"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""dust‑source sampling locations"",
+  ""year_of_concern"": 2015,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.8,
+  ""evidence"": ""The text states that copper is one of the 15 elements with elevated concentrations in the dust‑source sampling locations, indicating elevated levels linked to mine dust.""
+}]",1,,,near mine influence,unknown,,,,,,,
+96,sulphate,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"Amendment Site (HVC Site 375) – Highmont Creek above Influence of Mining
+No water quality permit limits have been established for this site. Nitrate, total copper, molybdenum, and 
+selenium, and dissolved aluminum concentrations exceeded BC aquatic life WQGs while total molybdenum 
+concentrations exceeded the BC wildlife WQG during 2017. This site is located on Highmont Creek South, 
+upstream of mining influence (Larratt, 2014). The observed exceedances are reflective of natural variability of 
+water quality parameters at this site.
+Amendment Site (HVC Site 320) – Highmont Creek below Waste Dump
+No water quality permit limits have been established for this site. Nitrate, nitrite, sulphate, total copper, iron, 
+molybdenum, selenium, and uranium exceeded BC aquatic life WQGs while total molybdenum 
+concentrations exceeded the BC wildlife WQG during 2017. Total chromium concentrations were greater",unknown,creek or river or lake,downstream of waste rock,,,,,2017,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""upstream of mine influence / reference site"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Amendment Site (HVC Site 375) – Highmont Creek above Influence of Mining"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.96,
+  ""evidence "": ""Sulphate exceeded BC aquatic life WQGs during 2017 at Amendment Site (HVC Site 375) – Highmont Creek above Influence of Mining.""
+},
+{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""downstream of waste rock"",
+  ""seasonality"": """",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Amendment Site (HVC Site 320) – Highmont Creek below Waste Dump"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.96,
+  ""evidence "": ""Sulphate exceeded BC aquatic life WQGs during 2017 at Amendment Site (HVC Site 320) – Highmont Creek below Waste Dump.""
+}]",2,,,upstream of mine influence / reference site || downstream of waste rock,,,,,,,2017,
+97,sulphate,exceedance of guideline or regulatory limit,Vol II Report 2 - Highland Valley Copper 2020 Water Quality Monitoring Report (5).pdf,2020,"Parameters of interest with concentrations that approached or exceeded applicable permitted limits or 
+applicable WQGs in at least one sample collected at Valley Pit and Plant Site area sites included pH, 
+BOD, DO, sulphate, nitrogen species (nitrate, nitrite, and ammonia), total arsenic, dissolved cadmium, 
+total chromium, dissolved copper, total iron, total manganese, total molybdenum, total selenium, total 
+uranium, and total coliform bacteria. The cumulative water quality analysis identified significant increasing 
+trends in pH, chloride, sulphate, total nitrogen, nitrate, and total manganese, total molybdenum, and total 
+zinc as parameters with significant increasing trends while DO, total suspended solids (TSS), chloride, 
+total aluminum, total barium, total boron, BOD, total copper, total molybdenum, total lead, total uranium, 
+and total zinc were identified as parameters with significant decreasing trends in at least one Valley Pit 
+and Plant Site area monitoring site.",unknown,plant site / pit site,not applicable,,,,,2020,,,,"[{
+  ""measurement_type"": ""unknown, not applicable"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""generally plant site / pit site"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Valley Pit and Plant Site area"",
+  ""year_of_concern"": 2020,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": """",
+  ""confidence"": 0.9,
+  ""evidence"": ""The text states that sulphate concentrations approached or exceeded applicable permitted limits or WQGs in at least one sample collected at Valley Pit and Plant Site area sites.""
+}]",1,,,unknown,unknown,,,,,,,
+98,aluminium,elevated levels,Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,2017,"vanadium, and zinc were also considerably higher in the April 27th sample than any other sample collected 
+at this site. Given that most of the observed high metal concentrations were associated with total metal 
+concentrations, potential contamination of the total metal sample is likely. Total aluminum concentrations 
+in May returned to the range previously observed at this site, it is possible that the April 27th exceedance 
+is the result of sample contamination.
+Guideline exceedances were not observed at the upstream permitted sites including Pukaist Creek 
+downstream of the LL Dam (site 301) and LL Dam Monitoring Well (HVC site 201).
+3.2.2.5 
+Dissolved Aluminum
+High concentrations of dissolved aluminum were measured in 2017 at voluntary water quality monitoring 
+HVC sites 315 and 379 on Woods Creek, Inkikuh Creek at Laura Lake (HVC site 370), Coldstream Creek 
+(341B), and Pimainus Creek at Thompson River (HVC site 359). Dissolved aluminum concentrations were",dissolved,creek or river or lake,upstream of mine influence / reference site,,,,,2017,,,"from querying ""HVC sites 315 and 379 on Woods Creek, Inkikuh Creek at Laura Lake (HVC site 370), Coldstream Creek (341B), and Pimainus Creek at Thompson River"", seems like most of these are reference sites.","[{
+  ""measurement_type"": ""dissolved"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""unknown"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Woods Creek; Inkikuh Creek at Laura Lake; Coldstream Creek; Pimainus Creek at Thompson River"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""2017"",
+  ""confidence"": 0.9,
+  ""evidence"": ""High concentrations of dissolved aluminum were measured in 2017 at HVC sites 315 and 379 on Woods Creek, Inkikuh Creek at Laura Lake, Coldstream Creek, and Pimainus Creek at Thompson River.""
+}]",1,,,unknown,unknown,,,,,,2017,
+99,iron,exceedance of guideline or regulatory limit,Annual Reclamation Report for 2017 - Volume I.pdf,2017,"concentrations were above the BC aquatic life WQG, and total uranium concentrations were within 80% 
+of the BC working aquatic life WQG. In addition, total molybdenum concentrations exceeded the BC 
+wildlife WQGs. Discharged water from the Waste Water Treatment Plant goes to the 7-Day Pond and is 
+later used in the mine process water inventory.
+LL Dam/Thompson Valley Area
+Amendment Site (HVC Site 315) – Woods Creek above highway
+The water quality of Woods Creek has the potential to influence water quality of Pukaist Creek. 
+Concentrations of total chromium, copper, iron, and zinc, and dissolved aluminum were above the BC 
+aquatic life WQGs, while concentrations of total mercury and dissolved iron were greater than 80% of 
+their respective aquatic life WQGs. This site is an upstream reference site, indicating that aluminum, 
+chromium, copper, iron, and zinc are elevated naturally in the area.
+Site 1 (HVC Site 101) – Highland Valley Tailings Pond Supernatant",total,creek or river or lake,upstream of mine influence / reference site,,,,,2017,,,,"[{
+  ""measurement_type"": ""total"",
+  ""sample_medium"": ""water"",
+  ""environment_or_facilty_location"": ""creek or river or lake"",
+  ""source_context"": ""upstream of mine influence / reference site"",
+  ""seasonality"": ""unknown"",
+  ""other_seasonality"": """",
+  ""seepage_concentration"": """",
+  ""other_concentration"": """",
+  ""concern_location_name"": ""Woods Creek"",
+  ""year_of_concern"": 2017,
+  ""month_of_concern"": ""unknown"",
+  ""date_details"": ""unknown"",
+  ""confidence"": 0.9,
+  ""evidence "": ""Concentrations of total iron were above the BC aquatic life WQGs, and the site is described as an upstream reference site, indicating natural elevation of iron.""
+}]",1,,,upstream of mine influence / reference site,unknown,,,,,,unknown,

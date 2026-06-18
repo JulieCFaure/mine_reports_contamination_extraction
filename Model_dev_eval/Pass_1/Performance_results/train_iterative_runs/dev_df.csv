@@ -1,0 +1,1080 @@
+pdf_name,text,label_has_contaminant,gold_labels,pred_mentions,raw_mentions_json,gold_contaminants,pred_contaminants,matched_contaminants,n_gold_contaminants,n_pred_contaminants,n_matched_contaminants,n_matched_concern_type
+Annual Reclamation Report for 2015 Volume II Report 2 Part 1 and 2.pdf,"Table 2.2-1.  Sampling Container and Preservation Requirements .......................................................... 2-3
+Table 2.3-1.  Water Quality Parameters and 2015 Realized Detection Limits .......................................... 2-4
+Table 3.2-1.  Water Quality Monitoring Stations, Highland Valley Pit Area ............................................... 3-6
+Table 3.2-2.  Water Quality Monitoring Sites, L-L Dam/ Thompson Valley Area ..................................... 3-14
+Table 3.2-3.  Water Quality Monitoring Sites and Screening Results, Bethlehem Area .......................... 3-22
+Table 3.2-4.  Water Quality Monitoring Sites, Gnawed Lake and Witches Brook Area ........................... 3-37
+Table 3.2-5.  Water Quality Monitoring Sites, Guichon Creek Area ........................................................ 3-44
+Table 3.2-6.  Water Quality Monitoring Sites, Highmont Area ................................................................. 3-50",False,[],[],[],[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 3 2019 03 28.pdf,"-
+-
+Benzo(g,h,i)perylene
+µg/L
+-
+-
+-
+-
+-
+Indeno(c,d-123)pyrene
+µg/L
+-
+-
+-
+-
+-
+Dibenzo(a,h)anthracene
+µg/L
+-
+-
+-
+-
+-
+Quinoline
+µg/L
+-
+-
+-
+-
+-
+Benzo(b,j)fluoranthenes
+µg/L
+-
+-
+-
+-
+-
+Benzo(k)fluoranthene
+µg/L
+-
+-
+-
+-
+-
+Alkylated PAHs
+1-Methylnaphthalene
+µg/L
+-
+-
+-
+-
+-
+2-Methylnaphthalene
+µg/L
+-
+-
+-
+-
+-
+Ungrouped Analytes
+General Organics
+Extractable Petroleum Hydrocarbons (C10-C19)
+mg/L
+-
+-
+-
+-
+-
+Extractable Petroleum Hydrocarbons (C10-C32)
+mg/L
+-
+-
+-
+-
+-
+Light Extractable Petroleum Hydrocarbons (C10-C19) Less PAHs
+mg/L
+-
+-
+-
+-
+-
+Heavy Extractable Petroleum Hydrocarbons (C19-C32) Less PAHs
+mg/L
+-
+-
+-
+-
+-
+Volatile hydrocarbons (c6-c10)
+mg/L
+-
+-
+-
+-
+-
+Volatile petroleum hydrocarbons (c6-c10)
+mg/L
+-
+-
+-
+-
+-
+LL-MW07-02A
+LL-MW07-02B
+LL-MW07-02B
+LL-MW07-02B
+LL-MW07-02B
+LL-MW08-01A
+LL-MW08-01A
+LL-MW08-01A
+LL-MW08-01A
+LL-MW08-01B
+LL-MW08-01B
+03-28-2018
+11-08-2018
+06-11-2018
+09-20-2018
+11-27-2018
+03-13-2018
+05-29-2018
+09-05-2018
+11-29-2018
+03-13-2018
+05-29-2018
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-",False,[],[],[],[],[],[],0,0,0,0
+2019 AnnRpt-ASF.pdf,"Figure 3.2-30: Total Chromium and Total Copper Concentrations at Monitoring Sites,
+Trojan-Bethlehem Area, 2019 ..................................................................................................... 3-48
+Figure 3.2-31: Dissolved Copper and Total Iron Concentrations at Monitoring Sites,
+Trojan-Bethlehem Area, 2019 ..................................................................................................... 3-50
+Figure 3.2-32: Dissolved Iron and Total Manganese Concentrations at Monitoring Sites,
+Trojan-Bethlehem Area, 2019 ..................................................................................................... 3-52
+Figure 3.2-33: Total Molybdenum and Total Selenium Concentrations at Monitoring Sites,
+Trojan-Bethlehem Area, 2019 ..................................................................................................... 3-54
+Figure 3.2-34: Total Uranium and Total Zinc Concentrations at Monitoring Sites, Trojan-Bethlehem",False,[],[],[],[],[],[],0,0,0,0
+"2022 Annual Reclamation Report (PDF, 259 MB)-5 (2).pdf","required sampling frequency and parameters, with the exception Site 379 which had missing analysis of 
+orthophosphate in June.
+Water quality was monitored and assessed for parameters of interest at reference sites (Sites 379, 315, 
+341B, 341, 370, 370C, and 359), in tailings pond seepage (201 and 101), and at two receiving 
+environment sites (Sites 301 and 342) in the Highland TSF area. A total of 18 parameters of interest were 
+identified. A number of parameters of interest were identified for all sites, including reference sites, which 
+are not influenced by the mine. Sulphate and total molybdenum were higher in tailings pond seepage and 
+the downstream receiving environment compared to reference sites. Total copper and total zinc were also 
+generally higher in tailings pond seepage compared to reference sites, but elevated concentrations were 
+not apparent downstream and total zinc was not identified as a parameter of interest for tailings pond",True,"[{'name': 'sulphate', 'concern': 'elevated levels', 'limit': ''}, {'name': 'molybdenum', 'concern': 'elevated levels', 'limit': ''}, {'name': 'copper', 'concern': 'elevated levels', 'limit': ''}, {'name': 'orthophosphate', 'concern': 'other', 'limit': ''}]","[{'contaminant': 'sulphate', 'concern_type': 'elevated levels', 'evidence': 'Sulphate and total molybdenum were higher in tailings pond seepage and the downstream receiving environment compared to reference sites.', 'context': 'Sulphate concentrations were higher in seepage and downstream compared to reference sites.', 'limit_exceeded': '', 'confidence': 0.96}, {'contaminant': 'total molybdenum', 'concern_type': 'elevated levels', 'evidence': 'Sulphate and total molybdenum were higher in tailings pond seepage and the downstream receiving environment compared to reference sites.', 'context': 'Total molybdenum concentrations were higher in seepage and downstream compared to reference sites.', 'limit_exceeded': '', 'confidence': 0.96}, {'contaminant': 'total copper', 'concern_type': 'elevated levels', 'evidence': 'Total copper and total zinc were also generally higher in tailings pond seepage compared to reference sites, but elevated concentrations were not apparent downstream and total zinc was not identified as a parameter of interest for tailings pond', 'context': 'Total copper concentrations were generally higher in seepage compared to reference sites.', 'limit_exceeded': '', 'confidence': 0.95}, {'contaminant': 'total zinc', 'concern_type': 'elevated levels', 'evidence': 'Total copper and total zinc were also generally higher in tailings pond seepage compared to reference sites, but elevated concentrations were not apparent downstream and total zinc was not identified as a parameter of interest for tailings pond', 'context': 'Total zinc concentrations were generally higher in seepage compared to reference sites, though not downstream.', 'limit_exceeded': '', 'confidence': 0.94}]","[
+  {
+    ""contaminant"": ""sulphate"",
+    ""concern_type"": ""elevated levels"",
+    ""evidence"": ""Sulphate and total molybdenum were higher in tailings pond seepage and the downstream receiving environment compared to reference sites."",
+    ""context"": ""Sulphate concentrations were higher in seepage and downstream compared to reference sites."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.96
+  },
+  {
+    ""contaminant"": ""total molybdenum"",
+    ""concern_type"": ""elevated levels"",
+    ""evidence"": ""Sulphate and total molybdenum were higher in tailings pond seepage and the downstream receiving environment compared to reference sites."",
+    ""context"": ""Total molybdenum concentrations were higher in seepage and downstream compared to reference sites."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.96
+  },
+  {
+    ""contaminant"": ""total copper"",
+    ""concern_type"": ""elevated levels"",
+    ""evidence"": ""Total copper and total zinc were also generally higher in tailings pond seepage compared to reference sites, but elevated concentrations were not apparent downstream and total zinc was not identified as a parameter of interest for tailings pond"",
+    ""context"": ""Total copper concentrations were generally higher in seepage compared to reference sites."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.95
+  },
+  {
+    ""contaminant"": ""total zinc"",
+    ""concern_type"": ""elevated levels"",
+    ""evidence"": ""Total copper and total zinc were also generally higher in tailings pond seepage compared to reference sites, but elevated concentrations were not apparent downstream and total zinc was not identified as a parameter of interest for tailings pond"",
+    ""context"": ""Total zinc concentrations were generally higher in seepage compared to reference sites, though not downstream."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.94
+  }
+]","['copper', 'molybdenum', 'orthophosphate', 'sulfate']","['copper', 'molybdenum', 'sulfate', 'zinc']","['copper', 'molybdenum', 'sulfate']",4,4,3,3
+2023 Annual WQ Report - appendices removed.pdf,"5
+n/a
+50
+n/a
+n/a
+1
+2,000
+n/a
+5
+n/a
+n/a
+120
+1
+88
+80
+n/a
+n/a
+10
+n/a
+n/a
+n/a
+7,000
+n/a
+n/a
+n/a
+20
+n/a
+3,000
+Canadian Drinking Water Quality (GCDWQ)d
+n/a
+100e
+6f
+10f
+2,000f
+n/a
+n/a
+5,000f
+7f
+n/a
+50f
+n/a
+n/a
+n/a
+1,000g
+300g
+5f
+n/a
+n/a
+20g
+1f
+n/a
+n/a
+n/a
+n/a
+50f
+n/a
+n/a
+200,000g 7,000f
+n/a
+n/a
+n/a
+20f
+n/a
+5,000g
+Highmont Area Receiving Environment
+908
+HVC_908_20230302_7
+2023 03 02
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+HVC_908_20230302_8
+2023 03 02
+103
+< 3.0 < 0.10
+0.33
+67.2
+< 0.020 < 0.050
+< 10
+< 0.0250 33,100
+< 0.50
+-
+-
+< 0.10
+2.29
+1,870 < 0.050 < 1.0
+5,680 1,040
+-
+59.5
+< 0.50
+128
+1,790
+0.063
+8,300 < 0.010
+5,830
+213
+< 0.010 < 0.10 < 0.30 0.984
+0.64
+< 3.0
+HVC_908_20230323_0
+2023 03 23
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+HVC_908_20230323_1
+2023 03 23
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+HVC_908_20230323_2
+2023 03 23
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-
+-",False,[],[],[],[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 12 2019 03 28.pdf,"Sample ID 
+Description
+Client ID
+Sampled Date
+Grouping
+Analyte
+Sampled Time
+DUSTFALL
+WATER
+WATER
+WATER
+WATER
+WATER
+04-SEP-18
+04-SEP-18
+04-SEP-18
+04-SEP-18
+04-SEP-18
+LORNEX 1 AUG 1-
+SEPT 4
+LORNEX 2A AUG 
+1-SEPT 4
+LORNEX 3 AUG 1-
+SEPT 4
+ LORNEX 5A AUG 
+1-SEPT 4
+LORNEX 8 AUG 1-
+SEPT 4
+L2161116-1
+L2161116-2
+L2161116-3
+L2161116-4
+L2161116-5
+Total Dustfall (mg/dm2.day)
+Total Insoluble Dustfall (mg/dm2.day)
+Total Soluble Dustfall (mg/dm2.day)
+Ammonia, Total (as N) (mg/dm2.day)
+Chloride (Cl) (mg/dm2.day)
+Nitrate (as N) (mg/dm2.day)
+Sulfate (SO4) (mg/dm2.day)
+Aluminum (Al)-Total (mg/dm2.day)
+Antimony (Sb)-Total (mg/dm2.day)
+Arsenic (As)-Total (mg/dm2.day)
+Barium (Ba)-Total (mg/dm2.day)
+Beryllium (Be)-Total (mg/dm2.day)
+Bismuth (Bi)-Total (mg/dm2.day)
+Boron (B)-Total (mg/dm2.day)
+Cadmium (Cd)-Total (mg/dm2.day)
+Calcium (Ca)-Total (mg/dm2.day)
+Chromium (Cr)-Total (mg/dm2.day)
+Cobalt (Co)-Total (mg/dm2.day)
+Copper (Cu)-Total (mg/dm2.day)
+Iron (Fe)-Total (mg/dm2.day)
+Lead (Pb)-Total (mg/dm2.day)",False,[],[],[],[],[],[],0,0,0,0
+Annual Reclamation Report for 2015 Volume II Report 12.pdf,"Dust Mapping and Traditional Plant Study—March 2016 
+30
+Figure 4-1. Sample site locations for soapberry leaves and tea within the HVC study area and the Lac Le Jeune reference area. Year of sample collection is 
+indicated.",False,[],[],[],[],[],[],0,0,0,0
+Vol II Report 2 - Highland Valley Copper 2020 Water Quality Monitoring Report (5).pdf,"6 
+References
+2001. British Columbia Drinking Water Protection Act. SBC.
+Austin, Joyce. 2020. British Columbia Environmental Laboratory Manual. Analysis, Reporting and
+Knowledge Services, Knowledge Management Branch, BC Ministry of Environment and Climate 
+Change Strategy, Victoria, BC.
+CCME. 2019. Water Quality Guidelines for the Protection of Aquatic Life. Canadian Council of Ministers
+of the Environment.
+Clark, M.J.R. (editor) 2003. British Columbia Field Sampling Manual. Water and Air Protection: Victoria,
+BC. 312 pp.
+ENV. 2013. British Columbia Field Sampling Manual: For Continuous Monitoring Plus the Collection of Air,
+Air-Emission, Water, Wastewater, Soil, Sediment, and Biological Samples, 2013 Edition 
+(Permittee). Water, Air and Climate Branch, Ministry of Water, Land and Air Protection: 
+Victoria, BC.
+ENV. 2016. British Columbia Technical Guidance 4, Environmental Management Act Authorizations:",False,[],[],[],[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 8 2019 03 28.pdf,Figure 4-15: Sulphate concentrations in Bethlehem and Trojan tailings seeps,False,[],[],[],[],[],[],0,0,0,0
+Annual Reclamation Report for 2017 Volume II Report 2 - 2017 Annual Water Quality Monitoring Report.pdf,"Amendment Site (HVC Site 223) – Highmont Seepage Pond, S9
+All permit requirements were met at this site in 2017. No permit limits apply to S9 Highmont Seepage Pond. 
+Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs 
+in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG. In addition, total chromium 
+concentrations were greater than 80% of the BC aquatic life chromium (VI) working guideline in July, 2017.
+Site 25 (HVC Site 210) – SRB Pond, S5 (Inlet)
+With the exception of missing total organic carbon and field conductivity measurements in April and August, 
+respectively, all other permit requirements were met at this site in 2017. No permit limits apply to the S5 SRB 
+Seepage Pond inlet site. Ammonia, total chromium, copper, iron, and molybdenum, and dissolved iron 
+concentrations exceeded the BC aquatic life WQGs, while total molybdenum concentrations exceeded the BC",True,"[{'name': 'iron', 'concern': 'exceedance of guideline or regulatory limit', 'limit': 'BC aquatic life WQGs'}, {'name': 'copper', 'concern': 'exceedance of guideline or regulatory limit', 'limit': 'BC aquatic life WQGs'}, {'name': 'manganese', 'concern': 'exceedance of guideline or regulatory limit', 'limit': 'BC aquatic life WQGs'}, {'name': 'chromium', 'concern': 'elevated levels', 'limit': ''}, {'name': 'ammonia', 'concern': 'exceedance of guideline or regulatory limit', 'limit': 'BC aquatic life WQGs'}, {'name': 'chromium', 'concern': 'exceedance of guideline or regulatory limit', 'limit': 'BC aquatic life WQGs'}, {'name': 'molybdenum', 'concern': 'exceedance of guideline or regulatory limit', 'limit': 'BC aquatic life WQGs'}]","[{'contaminant': 'dissolved iron', 'concern_type': 'exceedance of guideline or regulatory limit', 'evidence': 'Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG.', 'context': 'Dissolved iron levels were above the BC aquatic life water quality guidelines.', 'limit_exceeded': 'BC aquatic life WQGs', 'confidence': 0.99}, {'contaminant': 'total copper', 'concern_type': 'exceedance of guideline or regulatory limit', 'evidence': 'Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG.', 'context': 'Total copper concentrations exceeded the applicable water quality guideline.', 'limit_exceeded': 'BC aquatic life WQGs', 'confidence': 0.99}, {'contaminant': 'iron', 'concern_type': 'exceedance of guideline or regulatory limit', 'evidence': 'Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG.', 'context': 'Total iron concentrations were above the BC aquatic life guideline.', 'limit_exceeded': 'BC aquatic life WQGs', 'confidence': 0.99}, {'contaminant': 'manganese', 'concern_type': 'exceedance of guideline or regulatory limit', 'evidence': 'Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG.', 'context': 'Manganese levels exceeded the BC aquatic life water quality guideline.', 'limit_exceeded': 'BC aquatic life WQGs', 'confidence': 0.99}, {'contaminant': 'total molybdenum', 'concern_type': 'exceedance of guideline or regulatory limit', 'evidence': 'Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG.', 'context': 'Total molybdenum concentrations were above the BC wildlife water quality guideline.', 'limit_exceeded': 'BC wildlife WQG', 'confidence': 0.99}, {'contaminant': 'total chromium', 'concern_type': 'elevated levels', 'evidence': 'In addition, total chromium concentrations were greater than 80% of the BC aquatic life chromium (VI) working guideline in July, 2017.', 'context': 'Total chromium approached the BC aquatic life chromium (VI) working guideline.', 'limit_exceeded': 'BC aquatic life chromium (VI) working guideline', 'confidence': 0.98}, {'contaminant': 'ammonia', 'concern_type': 'exceedance of guideline or regulatory limit', 'evidence': 'Ammonia, total chromium, copper, iron, and molybdenum, and dissolved iron concentrations exceeded the BC aquatic life WQGs, while total molybdenum concentrations exceeded the BC', 'context': 'Ammonia concentrations exceeded the BC aquatic life water quality guideline.', 'limit_exceeded': 'BC aquatic life WQGs', 'confidence': 0.99}, {'contaminant': 'copper', 'concern_type': 'exceedance of guideline or regulatory limit', 'evidence': 'Ammonia, total chromium, copper, iron, and molybdenum, and dissolved iron concentrations exceeded the BC aquatic life WQGs, while total molybdenum concentrations exceeded the BC', 'context': 'Copper levels were above the BC aquatic life water quality guideline.', 'limit_exceeded': 'BC aquatic life WQGs', 'confidence': 0.99}, {'contaminant': 'molybdenum', 'concern_type': 'exceedance of guideline or regulatory limit', 'evidence': 'Ammonia, total chromium, copper, iron, and molybdenum, and dissolved iron concentrations exceeded the BC aquatic life WQGs, while total molybdenum concentrations exceeded the BC', 'context': 'Molybdenum concentrations exceeded the BC aquatic life water quality guideline.', 'limit_exceeded': 'BC aquatic life WQGs', 'confidence': 0.99}]","[
+  {
+    ""contaminant"": ""dissolved iron"",
+    ""concern_type"": ""exceedance of guideline or regulatory limit"",
+    ""evidence"": ""Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG."",
+    ""context"": ""Dissolved iron levels were above the BC aquatic life water quality guidelines."",
+    ""limit_exceeded"": ""BC aquatic life WQGs"",
+    ""confidence"": 0.99
+  },
+  {
+    ""contaminant"": ""total copper"",
+    ""concern_type"": ""exceedance of guideline or regulatory limit"",
+    ""evidence"": ""Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG."",
+    ""context"": ""Total copper concentrations exceeded the applicable water quality guideline."",
+    ""limit_exceeded"": ""BC aquatic life WQGs"",
+    ""confidence"": 0.99
+  },
+  {
+    ""contaminant"": ""iron"",
+    ""concern_type"": ""exceedance of guideline or regulatory limit"",
+    ""evidence"": ""Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG."",
+    ""context"": ""Total iron concentrations were above the BC aquatic life guideline."",
+    ""limit_exceeded"": ""BC aquatic life WQGs"",
+    ""confidence"": 0.99
+  },
+  {
+    ""contaminant"": ""manganese"",
+    ""concern_type"": ""exceedance of guideline or regulatory limit"",
+    ""evidence"": ""Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG."",
+    ""context"": ""Manganese levels exceeded the BC aquatic life water quality guideline."",
+    ""limit_exceeded"": ""BC aquatic life WQGs"",
+    ""confidence"": 0.99
+  },
+  {
+    ""contaminant"": ""total molybdenum"",
+    ""concern_type"": ""exceedance of guideline or regulatory limit"",
+    ""evidence"": ""Dissolved iron, and total copper, iron, and manganese concentrations exceeded the BC aquatic life WQGs in 2017 and total molybdenum concentrations exceeded the BC wildlife WQG."",
+    ""context"": ""Total molybdenum concentrations were above the BC wildlife water quality guideline."",
+    ""limit_exceeded"": ""BC wildlife WQG"",
+    ""confidence"": 0.99
+  },
+  {
+    ""contaminant"": ""total chromium"",
+    ""concern_type"": ""elevated levels"",
+    ""evidence"": ""In addition, total chromium concentrations were greater than 80% of the BC aquatic life chromium (VI) working guideline in July, 2017."",
+    ""context"": ""Total chromium approached the BC aquatic life chromium (VI) working guideline."",
+    ""limit_exceeded"": ""BC aquatic life chromium (VI) working guideline"",
+    ""confidence"": 0.98
+  },
+  {
+    ""contaminant"": ""ammonia"",
+    ""concern_type"": ""exceedance of guideline or regulatory limit"",
+    ""evidence"": ""Ammonia, total chromium, copper, iron, and molybdenum, and dissolved iron concentrations exceeded the BC aquatic life WQGs, while total molybdenum concentrations exceeded the BC"",
+    ""context"": ""Ammonia concentrations exceeded the BC aquatic life water quality guideline."",
+    ""limit_exceeded"": ""BC aquatic life WQGs"",
+    ""confidence"": 0.99
+  },
+  {
+    ""contaminant"": ""copper"",
+    ""concern_type"": ""exceedance of guideline or regulatory limit"",
+    ""evidence"": ""Ammonia, total chromium, copper, iron, and molybdenum, and dissolved iron concentrations exceeded the BC aquatic life WQGs, while total molybdenum concentrations exceeded the BC"",
+    ""context"": ""Copper levels were above the BC aquatic life water quality guideline."",
+    ""limit_exceeded"": ""BC aquatic life WQGs"",
+    ""confidence"": 0.99
+  },
+  {
+    ""contaminant"": ""molybdenum"",
+    ""concern_type"": ""exceedance of guideline or regulatory limit"",
+    ""evidence"": ""Ammonia, total chromium, copper, iron, and molybdenum, and dissolved iron concentrations exceeded the BC aquatic life WQGs, while total molybdenum concentrations exceeded the BC"",
+    ""context"": ""Molybdenum concentrations exceeded the BC aquatic life water quality guideline."",
+    ""limit_exceeded"": ""BC aquatic life WQGs"",
+    ""confidence"": 0.99
+  }
+]","['ammonia', 'chromium', 'copper', 'iron', 'manganese', 'molybdenum']","['ammonia', 'chromium', 'copper', 'iron', 'manganese', 'molybdenum']","['ammonia', 'chromium', 'copper', 'iron', 'manganese', 'molybdenum']",6,6,6,6
+"2022 Annual Reclamation Report (PDF, 259 MB)-5 (2).pdf","Continued production monitoring of waste rock, tailings, cyclone sands, overburden and low-grade ore is 
+advised to maintain a geochemical inventory of waste materials and to verify the overall proportion of 
+PAG rock remains negligible as mining continues.
+Further to this, the sampling guidance provided in the ML/ARD Monitoring and Waste Handling Plan will 
+be implemented when mining is forecasted to occur within a pyrite halo where there is higher likelihood of 
+encountering PAG materials so that they can be segregated.
+Although ARD potential is low and the potential for acidic runoff is remote, metal leaching can and does 
+occur on-site, with notable sources being waste rock and low-grade ore piles, and tailings facilities. 
+Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, 
+selenium and manganese. The metal leaching potential from solid sample monitoring data (production",True,"[{'name': 'molybdenum', 'concern': 'known source or pathway', 'limit': ''}, {'name': 'copper', 'concern': 'known source or pathway', 'limit': ''}, {'name': 'arsenic', 'concern': 'known source or pathway', 'limit': ''}, {'name': 'uranium', 'concern': 'known source or pathway', 'limit': ''}, {'name': 'selenium', 'concern': 'known source or pathway', 'limit': ''}, {'name': 'manganese', 'concern': 'known source or pathway', 'limit': ''}]","[{'contaminant': 'molybdenum', 'concern_type': 'known source or pathway', 'evidence': 'Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese.', 'context': 'Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant.', 'limit_exceeded': '', 'confidence': 0.9}, {'contaminant': 'copper', 'concern_type': 'known source or pathway', 'evidence': 'Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese.', 'context': 'Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant.', 'limit_exceeded': '', 'confidence': 0.9}, {'contaminant': 'arsenic', 'concern_type': 'known source or pathway', 'evidence': 'Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese.', 'context': 'Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant.', 'limit_exceeded': '', 'confidence': 0.9}, {'contaminant': 'uranium', 'concern_type': 'known source or pathway', 'evidence': 'Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese.', 'context': 'Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant.', 'limit_exceeded': '', 'confidence': 0.9}, {'contaminant': 'selenium', 'concern_type': 'known source or pathway', 'evidence': 'Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese.', 'context': 'Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant.', 'limit_exceeded': '', 'confidence': 0.9}, {'contaminant': 'manganese', 'concern_type': 'known source or pathway', 'evidence': 'Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese.', 'context': 'Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant.', 'limit_exceeded': '', 'confidence': 0.9}]","[
+  {
+    ""contaminant"": ""molybdenum"",
+    ""concern_type"": ""known source or pathway"",
+    ""evidence"": ""Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese."",
+    ""context"": ""Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  },
+  {
+    ""contaminant"": ""copper"",
+    ""concern_type"": ""known source or pathway"",
+    ""evidence"": ""Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese."",
+    ""context"": ""Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  },
+  {
+    ""contaminant"": ""arsenic"",
+    ""concern_type"": ""known source or pathway"",
+    ""evidence"": ""Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese."",
+    ""context"": ""Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  },
+  {
+    ""contaminant"": ""uranium"",
+    ""concern_type"": ""known source or pathway"",
+    ""evidence"": ""Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese."",
+    ""context"": ""Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  },
+  {
+    ""contaminant"": ""selenium"",
+    ""concern_type"": ""known source or pathway"",
+    ""evidence"": ""Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese."",
+    ""context"": ""Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  },
+  {
+    ""contaminant"": ""manganese"",
+    ""concern_type"": ""known source or pathway"",
+    ""evidence"": ""Metals typically present in mine contact waters can include molybdenum, copper, arsenic, uranium, selenium and manganese."",
+    ""context"": ""Metal leaching from waste rock, low‑grade ore piles and tailings is a pathway that could release this contaminant."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  }
+]","['arsenic', 'copper', 'manganese', 'molybdenum', 'selenium', 'uranium']","['arsenic', 'copper', 'manganese', 'molybdenum', 'selenium', 'uranium']","['arsenic', 'copper', 'manganese', 'molybdenum', 'selenium', 'uranium']",6,6,6,6
+2018 Annual Reclamation Report Volume 2 Report 3 2019 03 28.pdf,"10.0 REFERENCES
+AE (Associated Environmental Consultants Inc.) 2018. Memo: Highland Valley Copper Groundwater Sampling
+Support Q2 – Summary and Recommendations. Prepared for Teck Highland Valley Copper Partnership. 
+12 July 2018.
+BC ENV. 2103a. British Columbia Field Sampling Manual for Continuous Monitoring and the Collection of Air, Air-
+Emission, Water, Wastewater, Soil, Sediment, and Biological Samples, 2013 Edition (Permittee).
+BC ENV. 2013b. British Columbia Environmental Laboratory Manual (2013 Permittee Edition).
+BC ENV. 2017a. British Columbia Working Water Quality Guidelines: Aquatic Life, Wildlife & Agriculture, Updated
+June 2017.
+BC ENV. 2017b. Protocol 21 for Contaminated Sites, Water Use Determination. Version 2.0. 31 October 2017.
+BC ENV. 2017d, Technical Guidance on Contaminated Sites 3. Environmental Quality Standards. Version 2.
+1 November 2017.
+BC ENV. 2018a. British Columbia Approved Water Quality Guidelines: Aquatic Life, Wildlife & Agriculture,",False,[],[],[],[],[],[],0,0,0,0
+2023 Annual WQ Report - appendices removed.pdf,"Sample
+Sample
+Sample Date
+Hardness
+Aluminum
+Antimony
+Arsenic
+Barium
+Beryllium
+Bismuth
+Boron
+Cadmium
+Calcium
+Chromium
+Chromium, trivalent
+Chromium, hexavalent
+Cobalt
+Copper
+Iron
+Lead
+Lithium
+Magnesium
+Manganese
+Mercury
+Molybdenum
+Nickel
+Phosphorous
+Potassium
+Selenium
+Silicon
+Silver
+Sodium
+Strontium
+Thallium
+Tin
+Titanium
+Uranium
+Vanadium
+Zinc
+Location
+ID
+(yyyy mm dd) mg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+µg/L
+BC Guideline
+BCWQG Drinking Water (DW) - AOb
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+1,000
+300
+n/a
+n/a
+n/a
+20
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+n/a
+5,000
+BCWQG Drinking Water (DW) - MACc
+n/a
+9,500
+6
+10
+n/a
+n/a
+n/a
+5,000
+5
+n/a
+50
+n/a
+n/a
+1
+2,000
+n/a
+5
+n/a
+n/a
+120
+1
+88
+80
+n/a
+n/a
+10
+n/a
+n/a
+n/a
+7,000
+n/a
+n/a
+n/a
+20
+n/a
+3,000
+Canadian Drinking Water Quality (GCDWQ)d
+n/a
+100e
+6f
+10f
+2,000f
+n/a
+n/a
+5,000f
+7f
+n/a
+50f",False,[],[],[],[],[],[],0,0,0,0
+1557 2021 AnnRpt.pdf,"10 of 27
+:
+Page
+Work Order
+:
+:
+Client
+Teck Resources Limited
+Highland Valley Copper
+:
+Project
+Matrix: Air
+Evaluation: û = Holding time exceedance ; ü = Within Holding Time
+Analysis
+Extraction / Preparation
+Container / Client Sample ID(s)
+Sampling Date
+Analysis Date
+Preparation 
+Date
+Eval
+Eval
+Method
+Holding Times
+Holding Times
+Rec
+Actual
+Rec
+Actual
+Analyte Group
+Anions and Nutrients : Sulfate by IC (Dustfall, mg)
+HDPE dustfall canister (algecide)
+Lornex 3 July 9 - Aug 5
+01-Oct-2021
+01-Oct-2021
+05-Aug-2021
+E244.SO4
+----
+----
+----
+0 days
+Anions and Nutrients : Sulfate by IC (Dustfall, mg)
+HDPE dustfall canister (algecide)
+Lornex 6 July 9 - Aug 5
+01-Oct-2021
+01-Oct-2021
+05-Aug-2021
+E244.SO4
+----
+----
+----
+0 days
+Anions and Nutrients : Sulfate by IC (Dustfall, mg)
+HDPE dustfall canister (algecide)
+Lornex 8 July 9 - Aug 5
+01-Oct-2021
+01-Oct-2021
+05-Aug-2021
+E244.SO4
+----
+----
+----
+0 days
+Anions and Nutrients : Sulfate by IC (Dustfall, mg)
+HDPE dustfall canister (algecide)",False,[],[],[],[],[],[],0,0,0,0
+2022 AnnRpt-ASF_SW (1).pdf,"other months in October. Total molybdenum concentrations at both receiving environment sites were 
+greater than concentrations at the reference site. The parameters of interest identified in the receiving 
+environment that were not also identified at the reference site were total beryllium, total molybdenum, 
+total aluminum, and dissolved copper. The trend analysis identified increases in dissolved aluminum at 
+both Site 352 and the reference site over the monitoring period and an increase in total iron at Site 352. 
+A number of other trends were identified in the temporal analysis for Site 308 but these trends were not 
+for parameters of interest identified in 2022.
+Results of the water quality monitoring are being used to inform the water balance and water quality models 
+that are used for operational, closure planning, and permitting purposes. For closure planning, models are 
+being used to inform both the overall approach to reclamation and closure of the HVC mine site, including",True,"[{'name': 'aluminum', 'concern': 'increasing trend', 'limit': ''}, {'name': 'iron', 'concern': 'increasing trend', 'limit': ''}, {'name': 'beryllium', 'concern': 'parameter of interest', 'limit': ''}, {'name': 'molybdenum', 'concern': 'parameter of interest', 'limit': ''}, {'name': 'copper', 'concern': 'parameter of interest', 'limit': ''}]","[{'contaminant': 'total molybdenum', 'concern_type': 'elevated levels', 'evidence': 'Total molybdenum concentrations at both receiving environment sites were greater than concentrations at the reference site.', 'context': 'Molybdenum levels are higher than the reference site, indicating elevated concentrations.', 'limit_exceeded': '', 'confidence': 0.95}, {'contaminant': 'total beryllium', 'concern_type': 'parameter of interest', 'evidence': 'The parameters of interest identified in the receiving environment that were not also identified at the reference site were total beryllium, total molybdenum, total aluminum, and dissolved copper.', 'context': 'Beryllium is listed as a parameter of interest in the receiving environment.', 'limit_exceeded': '', 'confidence': 0.9}, {'contaminant': 'total aluminum', 'concern_type': 'parameter of interest', 'evidence': 'The parameters of interest identified in the receiving environment that were not also identified at the reference site were total beryllium, total molybdenum, total aluminum, and dissolved copper.', 'context': 'Aluminum is identified as a parameter of interest in the receiving environment.', 'limit_exceeded': '', 'confidence': 0.9}, {'contaminant': 'dissolved copper', 'concern_type': 'parameter of interest', 'evidence': 'The parameters of interest identified in the receiving environment that were not also identified at the reference site were total beryllium, total molybdenum, total aluminum, and dissolved copper.', 'context': 'Copper is noted as a parameter of interest in the receiving environment.', 'limit_exceeded': '', 'confidence': 0.9}, {'contaminant': 'dissolved aluminum', 'concern_type': 'increasing trend', 'evidence': 'The trend analysis identified increases in dissolved aluminum at both Site 352 and the reference site over the monitoring period.', 'context': 'Dissolved aluminum shows an increasing trend over time.', 'limit_exceeded': '', 'confidence': 0.95}, {'contaminant': 'total iron', 'concern_type': 'increasing trend', 'evidence': 'The trend analysis identified increases in dissolved aluminum at both Site 352 and the reference site over the monitoring period and an increase in total iron at Site 352.', 'context': 'Total iron is increasing at Site 352.', 'limit_exceeded': '', 'confidence': 0.95}]","[
+  {
+    ""contaminant"": ""total molybdenum"",
+    ""concern_type"": ""elevated levels"",
+    ""evidence"": ""Total molybdenum concentrations at both receiving environment sites were greater than concentrations at the reference site."",
+    ""context"": ""Molybdenum levels are higher than the reference site, indicating elevated concentrations."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.95
+  },
+  {
+    ""contaminant"": ""total beryllium"",
+    ""concern_type"": ""parameter of interest"",
+    ""evidence"": ""The parameters of interest identified in the receiving environment that were not also identified at the reference site were total beryllium, total molybdenum, total aluminum, and dissolved copper."",
+    ""context"": ""Beryllium is listed as a parameter of interest in the receiving environment."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  },
+  {
+    ""contaminant"": ""total aluminum"",
+    ""concern_type"": ""parameter of interest"",
+    ""evidence"": ""The parameters of interest identified in the receiving environment that were not also identified at the reference site were total beryllium, total molybdenum, total aluminum, and dissolved copper."",
+    ""context"": ""Aluminum is identified as a parameter of interest in the receiving environment."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  },
+  {
+    ""contaminant"": ""dissolved copper"",
+    ""concern_type"": ""parameter of interest"",
+    ""evidence"": ""The parameters of interest identified in the receiving environment that were not also identified at the reference site were total beryllium, total molybdenum, total aluminum, and dissolved copper."",
+    ""context"": ""Copper is noted as a parameter of interest in the receiving environment."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.9
+  },
+  {
+    ""contaminant"": ""dissolved aluminum"",
+    ""concern_type"": ""increasing trend"",
+    ""evidence"": ""The trend analysis identified increases in dissolved aluminum at both Site 352 and the reference site over the monitoring period."",
+    ""context"": ""Dissolved aluminum shows an increasing trend over time."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.95
+  },
+  {
+    ""contaminant"": ""total iron"",
+    ""concern_type"": ""increasing trend"",
+    ""evidence"": ""The trend analysis identified increases in dissolved aluminum at both Site 352 and the reference site over the monitoring period and an increase in total iron at Site 352."",
+    ""context"": ""Total iron is increasing at Site 352."",
+    ""limit_exceeded"": """",
+    ""confidence"": 0.95
+  }
+]","['aluminum', 'beryllium', 'copper', 'iron', 'molybdenum']","['aluminum', 'beryllium', 'copper', 'iron', 'molybdenum']","['aluminum', 'beryllium', 'copper', 'iron', 'molybdenum']",5,5,5,4
+2018 Annual Reclamation Report Volume 2 Report 9 2019 03 28.pdf,"coordinates, sampling depths, and a description of sediments are summarized in Appendix A4.
+3.2.1.1 
+Sample Collection
+Lakes/Ponds
+Field staff collected sediment samples from all lakes/ponds using a 6”x 6” Ekman grab (area 0.023 m2).
+Four replicate grabs (three for benthos and one for chemistry) were collected at two sites for Bose, Mamit
+and Calling Lake, while four replicate grabs were collected at just one site at Gnawed Lake, Reclaim Pond
+#4 and Lower Trojan Pond. Samples were collected at two sites on larger lakes or a single site on smaller
+lakes. Results in each waterbody are presented in Section 4.0 and locations are shown in Appendix A1.
+The following criteria were satisfied for each replicate grab:
+ 
+Grab did not contain large, foreign objects;
+ 
+An adequate penetration depth was achieved;
+ 
+Sampler was not overfilled or leaking; and
+ 
+Samples contained as little aquatic vegetation as possible.",False,[],[],[],[],[],[],0,0,0,0
+2022 AnnRpt-ASF_SW (1).pdf,"-
+Aquatic Life/
+Wildlife 
+Ammonia, total chromium*, 
+dissolved copper, total 
+molybdenum, nitrate, nitrite, 
+dissolved oxygen**, total 
+selenium, sulphate
+Total selenium, 
+nitrite 
+Total manganese 
+Total antimony, total 
+arsenic, nitrate, 
+nitrite, pH, total 
+selenium
+Ultra-
+oligotrophic - 
+Mesotrophic
+Yes  
+-
+Aquatic Life/
+Wildlife 
+Total aluminum, dissolved 
+aluminum, total chromium, 
+dissolved iron, total iron, 
+dissolved oxygen, total zinc
+Dissolved 
+copper, dissolved 
+aluminum, total 
+aluminum, total 
+beryllium
+- 
+Total arsenic, total 
+copper 
+Eutrophic - 
+Hyper-
+eutrophic
+No 
+Orthophosphate not 
+analysed in June
+Aquatic Life/
+Wildlife 
+Dissolved aluminum, total 
+chromium, dissolved copper, 
+total iron, dissolved iron, 
+dissolved oxygen
+Dissolved 
+aluminum, total 
+aluminum, total 
+beryllium, 
+total chromium, 
+dissolved copper, 
+total iron, total 
+zinc
+Dissolved aluminum - 
+Eutrophic - 
+Hyper-
+eutrophic
+Yes 
+-
+Aquatic Life/
+Wildlife 
+Total chromium, dissolved 
+oxygen",False,[],[],[],[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 9 2019 03 28.pdf,"EC. 2012b. Canadian Aquatic Biomonitoring Network [CABIN]. Laboratory methods: processing, taxonomy, 
+and quality control of benthic macroinvertebrate samples. April 2012.
+ERM. 2018. Highland Valley Copper 2017 water quality monitoring report, Volume II Report 3. Prepared for 
+Highland Valley Copper, Teck Resources Ltd. Prepared by ERM..
+Goede RW. 1993. Fish health/condition assessment procedures. Utah Division of Wildlife Resources, 
+Logan, UT.
+Harley J, Lieske C, Bhojwani S, Castellini JM, López JA, O’Hara TM. 2015. Mercury and methylmercury 
+distribution in tissues of sculpins from the Bering Sea. Polar Biology, 38(9):1535-1543. September 
+2015.
+Hatfield. 2012. Highland Valley Copper 2011 monitoring program. Prepared for Highland Valley Copper, 
+Logan Lake, B.C. March 2012.
+Hatfield. 2013. Highland Valley Copper 2012 monitoring program; Water Quality Monitoring Report. 
+Prepared for Highland Valley Copper, Logan Lake, B.C. March 2013.",False,[],[],[],[],[],[],0,0,0,0
+Vol II Report 2 - Highland Valley Copper 2020 Water Quality Monitoring Report (5).pdf,"Figure 3.2-68: Water Quality Monitoring Sites in the Guichon Creek Area, Highland Valley Copper,
+2020 .......................................................................................................................................... 3-118
+Figure 3.2-69: Dissolved Oxygen, Dissolved Aluminum, Total Chromium, and Dissolved Copper
+Concentrations, Guichon Creek Area, 2020 ............................................................................. 3-121
+Figure 3.2-70: Total Iron, Dissolved Iron, Total Molybdenum, and Total Selenium Concentrations,
+Guichon Creek Area, 2020 ....................................................................................................... 3-122
+Figure 3.2-71: Total Uranium Concentrations, Guichon Creek Area, 2020 ........................................... 3-124",False,[],[],[],[],[],[],0,0,0,0
+2018 Annual Reclamation Report Volume 2 Report 14 2019 03 28.pdf,"At each site a soil pit was dug by an excavator until it hit refusal or unweathered, un-
+salvageable bedrock. Notable soil horizons/layers were then described in terms of depth,
+coarse fragments, and rooting abundance/depth; site data such as slope gradient, aspect and
+slope position were also noted.
+Surficial material samples were collected from six sites in areas that were deemed to have
+salvage potential due to adequate soil depth (i.e. a minimum depth of 30 cm). Samples were
+stored cold and sent to Pacific Soil Analysis Incorporated (PSAI; Burnaby, BC) for analysis of
+particle-size distribution (PSD), electrical conductivity (EC) and pH. Sub-samples were
+forwarded to the BC Ministry of Environment and Climate Change Strategy Analytical
+Laboratory (Victoria, BC) to determine metal content through inductively coupled plasma
+mass spectrometry (ICP-MS). The metal content of each sample was compared to the",False,[],[],[],[],[],[],0,0,0,0
