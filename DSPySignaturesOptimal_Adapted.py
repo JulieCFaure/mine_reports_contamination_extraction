@@ -1037,7 +1037,95 @@ class pass2_signature4(dspy.Signature):
         )
     )
 
+# manual more edits to be stricter and fix a few typos (adding important rules)
+class pass2_signature5(dspy.Signature):
+    text: str = dspy.InputField(
+        desc="Chunk text from ONE PDF. Do NOT combine chunks."
+    )
+    year_chunk: int = dspy.InputField(
+        desc="Year corresponding to the report the chunk text is taken from")
+    contaminant : str = dspy.InputField(desc= "contaminant of concern identified from the chunk text")
+    concern_type : str = dspy.InputField(desc= "type of concern linked to the contaminant identified from the chunk text")
 
+    mentions_json: str = dspy.OutputField(
+        desc=(
+            "Return ONLY a valid JSON array. No markdown. No commentary. Use double quotes only.\n\n"
+
+            "Goal:\n"
+            "Extract details about the concern with the type concern_type for contaminant from this chunk.\n\n"
+
+            "Schema (exact keys):\n"
+            "[{\n"
+            "  \"measurement_type\": \"<if the measurement referenced to characterize the concern is explicitly given in the chunk, pick the analytical form from the following options: dissolved; total; total and dissolved; unknown; not applicable>\",\n"
+            "  \"sample_medium\": \"<if the measurement referenced to characterize the concern is explicitly given in the chunk, pick the sample medium from the following options: sediment; animal tissue; vegetation / plant tissue; water; soil / dust; unknown; not applicable>\",\n"
+            "  \"environment_or_facility_location\": \"<if location of the concern (in environment or at facility) is explicitly given in the chunk, pick from the following options: tailings pond; waste rock / waste dumps; creek or river or lake; seepage; pond inlet; groundwater / monitoring well; permitted discharge site; pit lake; broad plant site / pit site; unknown / needs RAG; not applicable>\",\n"  # specify here that "seepage" also includes seepage reclamation pond
+            "  \"source_context\": \"<if contaminant source or mine influence can be inferred, pick from the following: downstream of tailings; downstream of pit lake; downstream of waste rock; downstream of both tailings and waste rock; downstream of unspecified mine influence; upstream of mine influence / reference site; near mine influence; away from mine influence; unknown / needs RAG; not applicable. Upstream or downstream influence can be picked only if contaminant is present in liquid (e.g.in creek)>\",\n"
+            "  \"seasonality\": \"<if concern is linked to seasonal changes, pick from the following: linked to freshet; other seasonality; unknown; not applicable>\",\n"
+            "  \"other_seasonality\": \"<if Other seasonality is picked above, describe is one sentence the seasonality. Leave empty if seasonality is only linked to a measurement date without recurrent annual pattern.>\",\n"
+            "  \"seepage_concentration\": \"<seepage concentration with unit. If concern is linked to a measured seepage concentration for the contaminant>\",\n"
+            "  \"other_concentration\": \"<other concentration with unit and location. If concern is linked to a measured concentration other than seepage concentration for the contaminant>\",\n"
+            "  \"concern_location_name\": \"<string with exact location or site name associated with the concern, taken verbatim from the chunk. include full names>\",\n"
+            "  \"rag_query_location\": \"<best short query to resolve location/source context with RAG. Use only site names, site codes, area names, and location descriptors explicitly present in the chunk. Prefer the richest location phrase available. Do not include contaminant names, concentration words, trend words, exceedance words, WQG words, or years unless they are part of the location name. If only a site code is present, use only that site code. If no location is present, leave empty.>\",\n"
+            "  \"year_of_concern\": \"<one integer between 1950 and 2026, or pick from the following options: several years; unknown. If the date is not explicitly identified in the chunk but it seems obvious that year_chunk, then pick year_chunk>\",\n"
+            "  \"month_of_concern\": \"<month(s) of concern. pick up to 12 months from: January; February; March; April; May; June; July; August; September; October; November; December; unknown>\",\n"
+            "  \"date_details\": \"<add date range or explain the several dates if several dates picked in year_of_concern>\",\n"
+            "  \"confidence\": <number between 0 and 1>,\n"
+            "  \"context\" : \"<short text providing context on the reasoning.>\"\n"
+            "}]\n\n"
+
+            "Important rules: "
+            "Do not use a nearby site heading as evidence unless the contaminant and concern_type are explicitly stated under that exact site. If a broad area-level contaminant list is followed by a specific site heading, keep the broad area as the location in concern_location_name and set environment_or_facility_location to 'unknown / needs RAG'."
+            "If only a broad area name or monitoring area is given, do not infer a specific environment/facility class. Use 'unknown / needs RAG' in environment_or_facility_location and source_context."
+            "Do not assign a location or other concern details from a heading, area, or site that appears after the sentence containing the requested contaminant and concern_type, unless the same contaminant and concern_type are repeated under that heading.\n"
+            "Use source_context = 'near mine influence' only when the chunk explicitly says near the mine, close to the active mine boundary, mine-influenced, affected by mine influence, or compares near-mine and away/reference locations. Do not use 'near mine influence' just because the sample is from a mine facility.\n"
+            "Use exactly the schema keys and exactly one of the allowed class values for categorical fields. Do not invent, combine, or modify class values.\n"
+        )
+    )
+
+# 7/2/2026 - after adding the new categories and splitting some. and after relabeling accordingly
+class pass2_signature5(dspy.Signature):
+    text: str = dspy.InputField(
+        desc="Chunk text from ONE PDF. Do NOT combine chunks."
+    )
+    year_chunk: int = dspy.InputField(
+        desc="Year corresponding to the report the chunk text is taken from")
+    contaminant : str = dspy.InputField(desc= "contaminant of concern identified from the chunk text")
+    concern_type : str = dspy.InputField(desc= "type of concern linked to the contaminant identified from the chunk text")
+
+    mentions_json: str = dspy.OutputField(
+        desc=(
+            "Return ONLY a valid JSON array. No markdown. No commentary. Use double quotes only.\n\n"
+
+            "Goal:\n"
+            "Extract details about the concern with the type concern_type for contaminant from this chunk.\n\n"
+
+            "Schema (exact keys):\n"
+            "[{\n"
+            "  \"measurement_type\": \"<if the measurement referenced to characterize the concern is explicitly given in the chunk, pick the analytical form from the following options: dissolved; total; total and dissolved; unknown; not applicable>\",\n"
+            "  \"sample_medium\": \"<if the measurement referenced to characterize the concern is explicitly given in the chunk, pick the sample medium from the following options: sediment; animal tissue; vegetation / plant tissue; water; soil / dust; unknown; not applicable>\",\n"
+            "  \"environment_or_facility_location\": \"<if location of the concern (in environment or at facility) is explicitly given in the chunk, pick from the following options: tailings pond; waste rock / waste dumps; creek or river or lake; seepage; pond inlet; groundwater / monitoring well; permitted discharge site; pit lake; broad plant site / pit site; unknown / needs RAG; not applicable>\",\n"  # specify here that "seepage" also includes seepage reclamation pond
+            "  \"source_context\": \"<if contaminant source or mine influence can be inferred, pick from the following: downstream of tailings; downstream of pit lake; downstream of waste rock; downstream of both tailings and waste rock; downstream of unspecified mine influence; upstream of mine influence / reference site; near mine influence; away from mine influence; unknown / needs RAG; not applicable. Upstream or downstream influence can be picked only if contaminant is present in liquid (e.g.in creek)>\",\n"
+            "  \"seasonality\": \"<if concern is linked to seasonal changes, pick from the following: linked to freshet; other seasonality; unknown; not applicable>\",\n"
+            "  \"other_seasonality\": \"<if Other seasonality is picked above, describe is one sentence the seasonality. Leave empty if seasonality is only linked to a measurement date without recurrent annual pattern.>\",\n"
+            "  \"seepage_concentration\": \"<seepage concentration with unit. If concern is linked to a measured seepage concentration for the contaminant>\",\n"
+            "  \"other_concentration\": \"<other concentration with unit and location. If concern is linked to a measured concentration other than seepage concentration for the contaminant>\",\n"
+            "  \"concern_location_name\": \"<string with exact location or site name associated with the concern, taken verbatim from the chunk. include full names>\",\n"
+            "  \"rag_query_location\": \"<best short query to resolve location/source context with RAG. Use only site names, site codes, area names, and location descriptors explicitly present in the chunk. Prefer the richest location phrase available. Do not include contaminant names, concentration words, trend words, exceedance words, WQG words, or years unless they are part of the location name. If only a site code is present, use only that site code. If no location is present, leave empty.>\",\n"
+            "  \"year_of_concern\": \"<one integer between 1950 and 2026, or pick from the following options: several years; unknown. If the date is not explicitly identified in the chunk but it seems obvious that year_chunk, then pick year_chunk>\",\n"
+            "  \"month_of_concern\": \"<month(s) of concern. pick up to 12 months from: January; February; March; April; May; June; July; August; September; October; November; December; unknown>\",\n"
+            "  \"date_details\": \"<add date range or explain the several dates if several dates picked in year_of_concern>\",\n"
+            "  \"confidence\": <number between 0 and 1>,\n"
+            "  \"context\" : \"<short text providing context on the reasoning.>\"\n"
+            "}]\n\n"
+
+            "Important rules: "
+            "Do not use a nearby site heading as evidence unless the contaminant and concern_type are explicitly stated under that exact site. If a broad area-level contaminant list is followed by a specific site heading, keep the broad area as the location in concern_location_name and set environment_or_facility_location to 'unknown / needs RAG'."
+            "If only a broad area name or monitoring area is given, do not infer a specific environment/facility class. Use 'unknown / needs RAG' in environment_or_facility_location and source_context."
+            "Do not assign a location or other concern details from a heading, area, or site that appears after the sentence containing the requested contaminant and concern_type, unless the same contaminant and concern_type are repeated under that heading.\n"
+            "Use source_context = 'near mine influence' only when the chunk explicitly says near the mine, close to the active mine boundary, mine-influenced, affected by mine influence, or compares near-mine and away/reference locations. Do not use 'near mine influence' just because the sample is from a mine facility.\n"
+            "Use exactly the schema keys and exactly one of the allowed class values for categorical fields. Do not invent, combine, or modify class values.\n"
+        )
+    )
 
 
 

@@ -6,7 +6,7 @@ import numpy as np
 import pandas as pd
 from dotenv import load_dotenv
 import dspy
-from DSPySignaturesOptimal_Adapted import pass2_signature2, pass2_signature3, pass2_signature4
+from DSPySignaturesOptimal_Adapted import pass2_signature2, pass2_signature3, pass2_signature4, pass2_signature5
 
 
 # -----------------------------
@@ -45,6 +45,20 @@ for t in tasks:
     rows.append(row)
 
 df_input = pd.DataFrame(rows)
+
+# JF - remove later
+# -----------------------------
+# Run only potentially problematic rows
+# -----------------------------
+problematic_rows = [0, 3, 61, 71]
+
+df_problematic = df_input.loc[problematic_rows].copy()
+
+print(
+    df_problematic[
+        ["contaminant", "concern_type", "pdf_name"]
+    ]
+)
 
 
 # -----------------------------
@@ -158,10 +172,10 @@ def run_pass2_on_df(
     results_pkl = os.path.join(output_dir, "pass2_results.pkl")
     errors_json = os.path.join(output_dir, "pass2_errors.json")
 
-    perf_csv = os.path.join(
-        perf_results_dir,
-        f"{signature_name}_results.csv"
-    )
+    # perf_csv = os.path.join(
+    #     perf_results_dir,
+    #     f"{signature_name}_results.csv"
+    # )
 
     prog = dspy.Predict(signature)
 
@@ -239,12 +253,12 @@ def run_pass2_on_df(
     with open(errors_json, "w", encoding="utf-8") as f:
         json.dump(errors, f, ensure_ascii=False, indent=2)
 
-    df_out.to_csv(perf_csv, index=False)
+    # df_out.to_csv(perf_csv, index=False)
 
     print("\nDone.")
     print("Saved CSV:", results_csv)
     print("Saved PKL:", results_pkl)
-    print("Saved performance CSV:", perf_csv)
+    # print("Saved performance CSV:", perf_csv)
     print("Rows in results:", len(df_out))
     print("Errors:", len(errors))
 
@@ -258,10 +272,10 @@ def run_pass2_on_df(
 # Run
 # -----------------------------
 out = run_pass2_on_df(
-    df_input=df_input,
+    df_input=df_problematic, #df_input
     output_dir="./outputs/pass2_test",
-    signature=pass2_signature4,
-    signature_name="pass2_signature2_train",
+    signature=pass2_signature5,
+    signature_name="pass2_signatur5_train",
     model="openai/openai/gpt-oss-120b:together",
     max_tokens=4000,
     temperature=0.0,

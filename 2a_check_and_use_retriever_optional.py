@@ -7,8 +7,8 @@ from pathlib import Path
 import pandas as pd
 
 ### inputs:
-INDEX_DIR = "faiss_indexes/faiss_copper_mountain_index"
-search_kwargs = 150
+INDEX_DIR = "faiss_hvc_all_index"
+search_kwargs = 10
 # query = "Production Waste Rock table"
 # queries = [
 #     "Production Waste Rock Appendix mg/kg aqua regia ICP-MS",
@@ -20,7 +20,7 @@ search_kwargs = 150
 #     "solid sample monitoring data production waste rock mg/kg",
 #     "waste rock samples collected as blast hole chip composites",
 # ]
-queries = ["production tailings dataset"]
+queries = ["site 352"]
 
 
 emb = HuggingFaceBgeEmbeddings(model_name="BAAI/bge-small-en-v1.5")
