@@ -1,730 +1,376 @@
-import os
 import json
+import os
 import pickle
-import random
-import numpy as np
+import re
+from pathlib import Path
+from typing import Any
+
+import dspy
 import pandas as pd
 from dotenv import load_dotenv
-import dspy
-from DSPySignaturesOptimal_Adapted import pass2_signature2, pass2_signature3, pass2_signature4, pass2_signature5
+
+from DSPySignaturesOptimal_Adapted import pass2_signature13
+from Small_helper_functions import loads_array_robust
 
 
-# -----------------------------
-# Load Label Studio JSON
-# -----------------------------
-path = "Model_dev_eval/Pass_2/split_sets/2026_04_20/train.json"
+# =========================================================
+# Configuration
+# =========================================================
 
-with open(path, "r", encoding="utf-8") as f:
-    tasks = json.load(f)
+REPO_DIR = Path(__file__).resolve().parent
 
-
-# -----------------------------
-# Build input dataframe
-# -----------------------------
-rows = []
-
-for t in tasks:
-    row = {
-        "contaminant": t["data"].get("contaminant", ""),
-        "concern_type": t["data"].get("concern_type", ""),
-        "pdf_name": t["data"].get("pdf_name", ""),
-        "year_chunk": t["data"].get("year_pdf", None),
-        "text": t["data"].get("text", "")
-    }
-
-    if t.get("annotations"):
-        for r in t["annotations"][-1]["result"]:
-            name = r["from_name"]
-            value = r["value"]
-
-            if "choices" in value:
-                row[name] = value["choices"][0]
-            elif "text" in value:
-                row[name] = " ".join(value["text"]).strip()
-
-    rows.append(row)
-
-df_input = pd.DataFrame(rows)
-
-# JF - remove later
-# -----------------------------
-# Run only potentially problematic rows
-# -----------------------------
-problematic_rows = [0, 3, 61, 71]
-
-df_problematic = df_input.loc[problematic_rows].copy()
-
-print(
-    df_problematic[
-        ["contaminant", "concern_type", "pdf_name"]
-    ]
+INPUT_JSON = (
+    REPO_DIR
+    / "Model_dev_eval"
+    / "Pass_2"
+    / "split_sets"
+    / "2026_07_03_updated"
+    / "train.json"
 )
 
+OUTPUT_DIR = REPO_DIR / "outputs" / "pass2_train"
 
-# -----------------------------
-# Helper to parse DSPy JSON
-# -----------------------------
-def flatten_pred_mentions(pred_json):
-    out = {
-        "pred_n_mentions": 0,
-        "pred_measurement_name": "",
-        "pred_location_of_concern": "",
-        "pred_source_context": "",
-        "pred_seasonality": "",
-        "pred_seepage_concentration": "",
-        "pred_other_concentration": "",
-        "pred_site_name": "",
-        "pred_year_of_measurement": "",
-        "pred_month_of_measurement": "",
-        "pred_date_details": "",
-        "pred_notes": "",
-    }
+MODEL = "openai/openai/gpt-oss-120b:together"
+MAX_TOKENS = 4000
+TEMPERATURE = 0.0
 
-    if not pred_json:
-        return out
-
-    try:
-        mentions = json.loads(pred_json)
-
-        if isinstance(mentions, dict):
-            mentions = [mentions]
-
-        if not isinstance(mentions, list):
-            return out
-
-        out["pred_n_mentions"] = len(mentions)
-
-        def collect(keys):
-            vals = []
-            for m in mentions:
-                for key in keys:
-                    v = m.get(key, "")
-                    if isinstance(v, list):
-                        v = " | ".join(str(x) for x in v if str(x).strip())
-                    elif v is None:
-                        v = ""
-                    else:
-                        v = str(v).strip()
-
-                    if v:
-                        vals.append(v)
-                        break
-
-            vals = list(dict.fromkeys(vals))
-            return " || ".join(vals)
-
-        out["pred_measurement_name"] = collect(["measurement_name", "measurement_names"])
-        out["pred_location_of_concern"] = collect(["location_of_concern"])
-        out["pred_source_context"] = collect(["source_context"])
-        out["pred_seasonality"] = collect(["seasonality"])
-        out["pred_seepage_concentration"] = collect(["seepage_concentration"])
-        out["pred_other_concentration"] = collect(["other_concentration"])
-        out["pred_site_name"] = collect(["site_name"])
-        out["pred_year_of_measurement"] = collect(["year_of_measurement"])
-        out["pred_month_of_measurement"] = collect(["month_of_measurement"])
-        out["pred_date_details"] = collect(["date_details"])
-        out["pred_notes"] = collect(["notes"])
-
-    except Exception:
-        pass
-
-    return out
+OUTPUT_FIELDS = [
+    "measurement_type",
+    "sample_medium",
+    "environment_or_facility_location",
+    "source_context",
+    "seasonality",
+    "other_seasonality",
+    "seepage_concentration",
+    "other_concentration",
+    "concern_location_name",
+    "rag_query_location",
+    "year_of_concern",
+    "month_of_concern",
+    "date_details",
+    "confidence",
+    "context",
+]
 
 
-# -----------------------------
-# Pass 2 runner
-# -----------------------------
-def run_pass2_on_df(
-    df_input,
-    output_dir,
-    signature,
-    model="openai/openai/gpt-oss-120b:together",
-    max_tokens=4000,
-    temperature=0.0,
-    seed=42,
-    cache=True,
-    signature_name=None,
-    perf_results_dir="Pass_2/Performance_results/train_iterative_runs",
-):
-    np.random.seed(seed)
-    random.seed(seed)
+# =========================================================
+# Helpers
+# =========================================================
 
-    load_dotenv()
-    key = os.environ["HUGGINGFACE_API_KEY"]
+def load_json(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        raise FileNotFoundError(f"Input file not found: {path}")
 
-    lm = dspy.LM(
-        model=model,
-        model_type="chat",
-        temperature=temperature,
-        max_tokens=max_tokens,
-        api_base="https://router.huggingface.co/v1",
-        api_key=key,
-    )
-    dspy.configure(lm=lm, cache=cache)
+    with path.open("r", encoding="utf-8") as file:
+        data = json.load(file)
 
-    os.makedirs(output_dir, exist_ok=True)
-    os.makedirs(perf_results_dir, exist_ok=True)
+    if not isinstance(data, list):
+        raise ValueError(f"Expected a JSON list in {path}")
 
-    if signature_name is None:
-        signature_name = getattr(signature, "__name__", str(signature))
+    return data
 
-    results_csv = os.path.join(output_dir, "pass2_results.csv")
-    results_pkl = os.path.join(output_dir, "pass2_results.pkl")
-    errors_json = os.path.join(output_dir, "pass2_errors.json")
 
-    # perf_csv = os.path.join(
-    #     perf_results_dir,
-    #     f"{signature_name}_results.csv"
-    # )
+def get_report_year(data: dict[str, Any]) -> int:
+    """
+    Retrieve the report year used as year_chunk.
 
-    prog = dspy.Predict(signature)
+    Prefer year_pdf or year_chunk from the task data. Fall back to
+    a four-digit year in the PDF filename.
+    """
+    candidates = [
+        data.get("year_chunk"),
+        data.get("year_pdf"),
+    ]
 
-    rows = []
-    errors = []
+    for value in candidates:
+        if value is None or str(value).strip() == "":
+            continue
 
-    for i, row in df_input.iterrows():
         try:
-            year_chunk = int(row["year_chunk"]) if pd.notna(row["year_chunk"]) else 0
+            return int(float(value))
+        except (TypeError, ValueError):
+            match = re.search(r"\b(?:19|20)\d{2}\b", str(value))
+            if match:
+                return int(match.group())
 
-            res = prog(
-                text=row["text"],
-                year_chunk=year_chunk,
-                contaminant=row["contaminant"],
-                concern_type=row["concern_type"],
-            )
+    pdf_name = str(data.get("pdf_name", ""))
+    match = re.search(r"\b(?:19|20)\d{2}\b", pdf_name)
 
-            pred_json = getattr(res, "mentions_json", "")
-            pred_cols = flatten_pred_mentions(pred_json)
+    if match:
+        return int(match.group())
 
-            rows.append({
-                "row_id": i,
-                "contaminant": row["contaminant"],
-                "concern_type": row["concern_type"],
-                "pdf_name": row["pdf_name"],
-                "year_chunk": year_chunk,
-                "text": row["text"],
+    raise ValueError(
+        "Could not determine year_chunk for "
+        f"chunk_id={data.get('chunk_id')}, "
+        f"pdf_name={data.get('pdf_name')}"
+    )
 
-                # gold/manual labels
-                "measurement_name": row.get("measurement_name", ""),
-                "location_of_concern": row.get("location_of_concern", ""),
-                "source_context": row.get("source_context", ""),
-                "seasonality": row.get("seasonality", ""),
-                "seepage_concentration": row.get("seepage_concentration", ""),
-                "other_concentration": row.get("other_concentration", ""),
-                "site_name": row.get("site_name", ""),
-                "year_of_measurement": row.get("year_of_measurement", ""),
-                "month_of_measurement": row.get("month_of_measurement", ""),
-                "date_details": row.get("date_details", ""),
-                "notes": row.get("notes", ""),
 
-                # raw DSPy output
-                "pred_mentions_json": pred_json,
-
-                # parsed DSPy output
-                **pred_cols
-            })
-
-            if i % 50 == 0:
-                print(f"Processed row {i}/{len(df_input)}")
-
-        except Exception as e:
-            errors.append({
-                "row_id": i,
-                "pdf_name": row.get("pdf_name", "unknown.pdf"),
-                "error": str(e),
-            })
-
-    df_out = pd.DataFrame(rows)
-
-    df_out.to_csv(results_csv, index=False)
-
-    with open(results_pkl, "wb") as f:
-        pickle.dump(
-            {
-                "results_df": df_out,
-                "errors": errors,
-                "model": model,
-                "max_tokens": max_tokens,
-                "signature": signature_name,
-            },
-            f,
+def parse_mentions(raw_output: Any) -> list[dict[str, Any]]:
+    """
+    Convert the DSPy mentions_json output to a list of dictionaries.
+    """
+    if isinstance(raw_output, list):
+        parsed = raw_output
+    elif isinstance(raw_output, dict):
+        parsed = [raw_output]
+    else:
+        parsed = loads_array_robust(
+            raw_output,
+            default=[],
         )
 
-    with open(errors_json, "w", encoding="utf-8") as f:
-        json.dump(errors, f, ensure_ascii=False, indent=2)
+    if isinstance(parsed, dict):
+        parsed = [parsed]
 
-    # df_out.to_csv(perf_csv, index=False)
+    if not isinstance(parsed, list):
+        return []
 
-    print("\nDone.")
-    print("Saved CSV:", results_csv)
-    print("Saved PKL:", results_pkl)
-    # print("Saved performance CSV:", perf_csv)
-    print("Rows in results:", len(df_out))
-    print("Errors:", len(errors))
+    return [
+        item
+        for item in parsed
+        if isinstance(item, dict)
+    ]
 
-    return {
-        "results_df": df_out,
-        "errors": errors,
+
+def serialize_raw_output(raw_output: Any) -> str:
+    if raw_output is None:
+        return ""
+
+    if isinstance(raw_output, str):
+        return raw_output
+
+    return json.dumps(
+        raw_output,
+        ensure_ascii=False,
+    )
+
+
+def empty_prediction_row(
+    row_id: int,
+    task: dict[str, Any],
+    error: str = "",
+) -> dict[str, Any]:
+    data = task.get("data", {})
+
+    row = {
+        "row_id": row_id,
+        "task_id": task.get("id"),
+        "chunk_id": data.get("chunk_id"),
+        "pdf_name": data.get("pdf_name", ""),
+        "year_pdf": data.get("year_pdf", ""),
+        "contaminant": data.get("contaminant", ""),
+        "concern_type": data.get("concern_type", ""),
+        "text": data.get("text", ""),
+        "pred_mentions_json": "",
+        "error": error,
     }
 
+    for field in OUTPUT_FIELDS:
+        row[field] = ""
 
-# -----------------------------
-# Run
-# -----------------------------
-out = run_pass2_on_df(
-    df_input=df_problematic, #df_input
-    output_dir="./outputs/pass2_test",
-    signature=pass2_signature5,
-    signature_name="pass2_signatur5_train",
-    model="openai/openai/gpt-oss-120b:together",
-    max_tokens=4000,
-    temperature=0.0,
-    perf_results_dir="Model_dev_eval/Pass_2/Performance_results/train_iterative_runs",
+    return row
+
+
+# =========================================================
+# Configure DSPy
+# =========================================================
+
+load_dotenv()
+
+api_key = os.environ.get("HUGGINGFACE_API_KEY")
+
+if not api_key:
+    raise RuntimeError(
+        "HUGGINGFACE_API_KEY was not found in the environment."
+    )
+
+lm = dspy.LM(
+    model=MODEL,
+    model_type="chat",
+    temperature=TEMPERATURE,
+    max_tokens=MAX_TOKENS,
+    api_base="https://router.huggingface.co/v1",
+    api_key=api_key,
 )
 
-
-# import os
-# import json
-# import pickle
-# import random
-# import numpy as np
-# import pandas as pd
-# from dotenv import load_dotenv
-# import dspy
-# from DSPySignaturesOptimal_Adapted import pass2_signature1
-
-
-
-# # -----------------------------
-# # Load Label Studio JSON
-# # -----------------------------
-# path = "Model_dev_eval/Pass_2/split_sets/2026_04_20/train.json"
-
-# with open(path, "r", encoding="utf-8") as f:
-#     tasks = json.load(f)
-
-
-# # -----------------------------
-# # Build input dataframe
-# # -----------------------------
-# df_input = pd.DataFrame([
-#     {
-#         "contaminant": t["data"].get("contaminant", ""),
-#         "concern_type": t["data"].get("concern_type", ""),
-#         "pdf_name": t["data"].get("pdf_name", ""),
-#         "year_chunk": t["data"].get("year_pdf", None),
-#         "text": t["data"].get("text", "")
-#     }
-#     for t in tasks
-# ])
-
-
-# # # Optional cleanup
-# # df_input["contaminant"] = df_input["contaminant"].fillna("").astype(str)
-# # df_input["concern_type"] = df_input["concern_type"].fillna("").astype(str)
-# # df_input["pdf_name"] = df_input["pdf_name"].fillna("").astype(str)
-# # df_input["text"] = df_input["text"].fillna("").astype(str)
-
-# # # force year_chunk to int where possible
-# # df_input["year_chunk"] = pd.to_numeric(df_input["year_chunk"], errors="coerce").fillna(0).astype(int)
-
-
-# # -----------------------------
-# # Pass 2 runner
-# # -----------------------------
-# def run_pass2_on_df(
-#     df_input,
-#     output_dir,
-#     signature,
-#     model="openai/openai/gpt-oss-120b:together",
-#     max_tokens=4000,
-#     temperature=0.0,
-#     seed=42,
-#     cache=True,
-#     signature_name=None,
-#     perf_results_dir="Pass_2/Performance_results/train_iterative_runs",
-# ):
-#     """
-#     Run pass 2 DSPy annotation on a dataframe.
-
-#     Required input columns:
-#     - contaminant
-#     - concern_type
-#     - pdf_name
-#     - year_chunk
-#     - text
-#     """
-
-#     np.random.seed(seed)
-#     random.seed(seed)
-
-#     load_dotenv()
-#     key = os.environ["HUGGINGFACE_API_KEY"]
-
-#     lm = dspy.LM(
-#         model=model,
-#         model_type="chat",
-#         temperature=temperature,
-#         max_tokens=max_tokens,
-#         api_base="https://router.huggingface.co/v1",
-#         api_key=key,
-#     )
-#     dspy.configure(lm=lm, cache=cache)
-
-#     os.makedirs(output_dir, exist_ok=True)
-#     os.makedirs(perf_results_dir, exist_ok=True)
-
-#     if signature_name is None:
-#         signature_name = getattr(signature, "__name__", str(signature))
-
-#     results_csv = os.path.join(output_dir, "pass2_results.csv")
-#     results_pkl = os.path.join(output_dir, "pass2_results.pkl")
-#     errors_json = os.path.join(output_dir, "pass2_errors.json")
-
-#     perf_csv = os.path.join(
-#         perf_results_dir,
-#         f"{signature_name}_results.csv"
-#     )
-
-#     prog = dspy.Predict(signature)
-
-#     rows = []
-#     errors = []
-
-#     for i, row in df_input.iterrows():
-#         try:
-#             year_chunk = int(row["year_chunk"]) if pd.notna(row["year_chunk"]) else 0
-
-#             res = prog(
-#                 text=row["text"],
-#                 year_chunk=year_chunk,
-#                 contaminant=row["contaminant"],
-#                 concern_type=row["concern_type"],
-#             )
-
-#             rows.append({
-#                 "row_id": i,
-#                 "contaminant": row["contaminant"],
-#                 "concern_type": row["concern_type"],
-#                 "pdf_name": row["pdf_name"],
-#                 "year_chunk": year_chunk,
-#                 "text": row["text"],
-#                 "pred_mentions_json": getattr(res, "mentions_json", "")
-#             })
-
-#             if i % 50 == 0:
-#                 print(f"Processed row {i}/{len(df_input)}")
-
-#         except Exception as e:
-#             errors.append({
-#                 "row_id": i,
-#                 "pdf_name": row.get("pdf_name", "unknown.pdf"),
-#                 "error": str(e),
-#             })
-
-#     df_out = pd.DataFrame(rows)
-
-#     # save normal outputs
-#     df_out.to_csv(results_csv, index=False)
-
-#     with open(results_pkl, "wb") as f:
-#         pickle.dump(
-#             {
-#                 "results_df": df_out,
-#                 "errors": errors,
-#                 "model": model,
-#                 "max_tokens": max_tokens,
-#                 "signature": signature_name,
-#             },
-#             f,
-#         )
-
-#     with open(errors_json, "w", encoding="utf-8") as f:
-#         json.dump(errors, f, ensure_ascii=False, indent=2)
-
-#     # extra csv copy for performance results folder
-#     df_out.to_csv(perf_csv, index=False)
-
-#     print("\nDone.")
-#     print("Saved CSV:", results_csv)
-#     print("Saved PKL:", results_pkl)
-#     print("Saved performance CSV:", perf_csv)
-#     print("Rows in results:", len(df_out))
-#     print("Errors:", len(errors))
-
-#     return {
-#         "results_df": df_out,
-#         "errors": errors,
-#     }
-
-
-# # -----------------------------
-# # Run
-# # -----------------------------
-# out = run_pass2_on_df(
-#     df_input=df_input,
-#     output_dir="./outputs/pass2_test",
-#     signature=pass2_signature1,
-#     signature_name="pass2_signature1_train",
-#     model="openai/openai/gpt-oss-120b:together",
-#     max_tokens=4000,
-#     temperature=0.0,
-#     perf_results_dir="Model_dev_eval/Pass_2/Performance_results/train_iterative_runs",
-# )
-# ####################################
-
-
-# # import json
-# # import pandas as pd
-# # import dspy
-# # from DSPySignaturesOptimal_Adapted import ExtractChunkMentions2
-
-# # path to your labeled file
-# path = "Model_dev_eval/Pass_2/labeled_sets/2026_04_07_prelim_pass2_labels.json"
-
-# with open(path, "r", encoding="utf-8") as f:
-#     tasks = json.load(f)
-
-# # import os
-# import json
-# # import pandas as pd
-# # import dspy
-# # from dotenv import load_dotenv
-
-# # load_dotenv()
-# # key = os.environ["HUGGINGFACE_API_KEY"]
-
-# # lm = dspy.LM(
-# #     model="openai/openai/gpt-oss-120b:together",
-# #     model_type="chat",
-# #     temperature=0.0,
-# #     max_tokens=4000,
-# #     api_base="https://router.huggingface.co/v1",
-# #     api_key=key,
-# # )
-
-# # dspy.configure(lm=lm, cache=True)
-
-# # prog = dspy.Predict(ExtractChunkMentions2)
-
-# # rows = []
-
-# # for task in tasks:
-# #     anns = task.get("annotations", [])
-# #     labels = {}
-
-# #     if anns:
-# #         for r in anns[0].get("result", []):
-# #             name = r.get("from_name")
-# #             val = r.get("value", {})
-# #             if "choices" in val:
-# #                 labels[name] = val["choices"][0] if len(val["choices"]) == 1 else val["choices"]
-# #             elif "text" in val:
-# #                 labels[name] = " | ".join(val["text"])
-
-# #     d = task["data"]
-
-# #     gold = [{
-# #         "site_name": labels.get("site_name", ""),
-# #         "measurement_names": [],
-# #         "year_of_measurement": labels.get("year_of_measurement", "Unknown"),
-# #         "month_of_measurement": labels.get("month_of_measurement", "Unknown"),
-# #         "date_details": labels.get("date_details", ""),
-# #         "location_of_concern": labels.get("location_of_concern", "unknown"),
-# #         "source_context": labels.get("source_context", "unknown"),
-# #         "seasonality": labels.get("seasonality", [] if "seasonality" not in labels else labels["seasonality"]),
-# #         "seepage_concentration": labels.get("seepage_concentration", ""),
-# #         "other_concentration": labels.get("other_concentration", ""),
-# #         "notes": labels.get("notes", "")
-# #     }]
-
-# #     res = prog(
-# #         contaminant=d.get("contaminant", ""),
-# #         concern_type=d.get("concern_type", ""),
-# #         pdf_name=d.get("pdf_name", ""),
-# #         year_hint=str(d.get("year_pdf", "")),
-# #         text=d.get("text", "")
-# #     )
-
-# #     rows.append({
-# #         "contaminant": d.get("contaminant", ""),
-# #         "concern_type": d.get("concern_type", ""),
-# #         "pdf_name": d.get("pdf_name", ""),
-# #         "gold_mentions_json": json.dumps(gold, ensure_ascii=False),
-# #         "pred_mentions_json": getattr(res, "mentions_json", "")
-# #     })
-
-# # df_compare = pd.DataFrame(rows)
-# # print(df_compare.head(3))
-
-# # df_compare.to_csv("pass2_results.csv", index=False)
-
-# # =========================================================
-# # Function to run Pass 2 on an existing dataframe of chunks
-# # One row in output = one input chunk
-# # =========================================================
-
-# df_input = pd.DataFrame([
-#     {
-#         "contaminant": t["data"].get("contaminant", ""),
-#         "concern_type": t["data"].get("concern_type", ""),
-#         "pdf_name": t["data"].get("pdf_name", ""),
-#         "year_hint": str(t["data"].get("year_pdf", "")),
-#         "text": t["data"].get("text", "")
-#     }
-#     for t in tasks
-# ])
-
-# import os
-# import json
-# import pickle
-# import random
-# import numpy as np
-# import pandas as pd
-
-# from dotenv import load_dotenv
-# import dspy
-
-
-# def run_pass2_on_df(
-#     df_input,
-#     output_dir,
-#     signature,
-#     model="openai/openai/gpt-oss-120b:together",
-#     max_tokens=4000,
-#     temperature=0.0,
-#     seed=42,
-#     cache=True,
-#     signature_name=None,
-# ):
-#     """
-#     Run pass 2 DSPy annotation on a dataframe.
-
-#     Required input columns in df_input:
-#     - contaminant
-#     - concern_type
-#     - pdf_name
-#     - year_hint   (or year_pdf)
-#     - text
-
-#     Output:
-#     - one row per chunk
-#     - columns = original chunk info + pred_mentions_json
-#     """
-
-#     # =========================
-#     # 1. Reproducibility
-#     # =========================
-#     np.random.seed(seed)
-#     random.seed(seed)
-
-#     # =========================
-#     # 2. Configure DSPy
-#     # =========================
-#     load_dotenv()
-#     key = os.environ["HUGGINGFACE_API_KEY"]
-
-#     lm = dspy.LM(
-#         model=model,
-#         model_type="chat",
-#         temperature=temperature,
-#         max_tokens=max_tokens,
-#         api_base="https://router.huggingface.co/v1",
-#         api_key=key,
-#     )
-#     dspy.configure(lm=lm, cache=cache)
-
-#     # =========================
-#     # 3. Paths
-#     # =========================
-#     os.makedirs(output_dir, exist_ok=True)
-
-#     if signature_name is None:
-#         signature_name = getattr(signature, "__name__", str(signature))
-
-#     results_csv = os.path.join(output_dir, "pass2_results.csv")
-#     results_pkl = os.path.join(output_dir, "pass2_results.pkl")
-#     errors_json = os.path.join(output_dir, "pass2_errors.json")
-
-#     # =========================
-#     # 4. Run pass 2
-#     # =========================
-#     prog = dspy.Predict(signature)
-
-#     rows = []
-#     errors = []
-
-#     for i, row in df_input.iterrows():
-#         try:
-#             year_hint = row["year_hint"] if "year_hint" in df_input.columns else row.get("year_pdf", "")
-
-#             res = prog(
-#                 contaminant=row["contaminant"],
-#                 concern_type=row["concern_type"],
-#                 pdf_name=row["pdf_name"],
-#                 year_hint=str(year_hint),
-#                 text=row["text"],
-#             )
-
-#             rows.append({
-#                 "row_id": i,
-#                 "contaminant": row["contaminant"],
-#                 "concern_type": row["concern_type"],
-#                 "pdf_name": row["pdf_name"],
-#                 "year_hint": year_hint,
-#                 "text": row["text"],
-#                 "pred_mentions_json": getattr(res, "mentions_json", "")
-#             })
-
-#             if i % 50 == 0:
-#                 print(f"Processed row {i}/{len(df_input)}")
-
-#         except Exception as e:
-#             errors.append({
-#                 "row_id": i,
-#                 "pdf_name": row.get("pdf_name", "unknown.pdf"),
-#                 "error": str(e),
-#             })
-
-#     # =========================
-#     # 5. Save outputs
-#     # =========================
-#     df_out = pd.DataFrame(rows)
-#     df_out.to_csv(results_csv, index=False)
-
-#     with open(results_pkl, "wb") as f:
-#         pickle.dump(
-#             {
-#                 "results_df": df_out,
-#                 "errors": errors,
-#                 "model": model,
-#                 "max_tokens": max_tokens,
-#                 "signature": signature_name,
-#             },
-#             f,
-#         )
-
-#     with open(errors_json, "w", encoding="utf-8") as f:
-#         json.dump(errors, f, ensure_ascii=False, indent=2)
-
-#     print("\nDone.")
-#     print("Saved CSV:", results_csv)
-#     print("Saved PKL:", results_pkl)
-#     print("Rows in results:", len(df_out))
-#     print("Errors:", len(errors))
-
-#     return {
-#         "results_df": df_out,
-#         "errors": errors,
-#     }
-
-# # df must have: contaminant, concern_type, pdf_name, year_hint, text
-
-# out = run_pass2_on_df(
-#     df_input=df,
-#     output_dir="./outputs/pass2_test",
-#     signature=ExtractChunkMentions_pass2,
-#     model="openai/openai/gpt-oss-120b:together",
-#     max_tokens=4000,
-#     temperature=0.0,
-# )
+# Disable cache for a clean evaluation run.
+dspy.configure(
+    lm=lm,
+    cache=False,
+)
+
+predictor = dspy.Predict(pass2_signature13)
+
+
+# =========================================================
+# Run Pass 2
+# =========================================================
+
+tasks = load_json(INPUT_JSON)
+
+results = []
+errors = []
+
+print(f"Loaded {len(tasks)} tasks from:")
+print(INPUT_JSON)
+
+for row_id, task in enumerate(tasks):
+    data = task.get("data", {})
+
+    try:
+        text = str(data.get("text", ""))
+        contaminant = str(data.get("contaminant", ""))
+        concern_type = str(data.get("concern_type", ""))
+        year_chunk = get_report_year(data)
+
+        if not text:
+            raise ValueError("Task has no chunk text.")
+
+        if not contaminant:
+            raise ValueError("Task has no contaminant.")
+
+        if not concern_type:
+            raise ValueError("Task has no concern_type.")
+
+        prediction = predictor(
+            text=text,
+            year_chunk=year_chunk,
+            contaminant=contaminant,
+            concern_type=concern_type,
+        )
+
+        raw_output = getattr(
+            prediction,
+            "mentions_json",
+            "",
+        )
+
+        mentions = parse_mentions(raw_output)
+
+        # Signature 5 should return exactly one object.
+        first_mention = mentions[0] if mentions else {}
+
+        row = {
+            "row_id": row_id,
+            "task_id": task.get("id"),
+            "chunk_id": data.get("chunk_id"),
+            "pdf_name": data.get("pdf_name", ""),
+            "year_pdf": data.get("year_pdf", year_chunk),
+            "contaminant": contaminant,
+            "concern_type": concern_type,
+            "text": text,
+            "pred_mentions_json": serialize_raw_output(raw_output),
+            "error": "",
+        }
+
+        for field in OUTPUT_FIELDS:
+            row[field] = first_mention.get(field, "")
+
+        results.append(row)
+
+        if len(mentions) > 1:
+            print(
+                f"Warning: row {row_id} returned "
+                f"{len(mentions)} objects; using the first."
+            )
+
+    except Exception as exc:
+        error_record = {
+            "row_id": row_id,
+            "task_id": task.get("id"),
+            "chunk_id": data.get("chunk_id"),
+            "contaminant": data.get("contaminant", ""),
+            "concern_type": data.get("concern_type", ""),
+            "error": str(exc),
+        }
+
+        errors.append(error_record)
+
+        results.append(
+            empty_prediction_row(
+                row_id=row_id,
+                task=task,
+                error=str(exc),
+            )
+        )
+
+        print(
+            f"Error on row {row_id}, "
+            f"chunk {data.get('chunk_id')}: {exc}"
+        )
+
+    if row_id % 50 == 0:
+        print(f"Processed row {row_id}/{len(tasks)}")
+
+
+# =========================================================
+# Save results
+# =========================================================
+
+OUTPUT_DIR.mkdir(
+    parents=True,
+    exist_ok=True,
+)
+
+results_csv = OUTPUT_DIR / "pass2_results.csv"
+results_pkl = OUTPUT_DIR / "pass2_results.pkl"
+errors_json = OUTPUT_DIR / "pass2_errors.json"
+
+results_df = pd.DataFrame(results)
+
+ordered_columns = [
+    "row_id",
+    "task_id",
+    "chunk_id",
+    "pdf_name",
+    "year_pdf",
+    "contaminant",
+    "concern_type",
+    "text",
+    *OUTPUT_FIELDS,
+    "pred_mentions_json",
+    "error",
+]
+
+# Ensure every expected column exists.
+for column in ordered_columns:
+    if column not in results_df.columns:
+        results_df[column] = ""
+
+results_df = results_df[ordered_columns]
+
+results_df.to_csv(
+    results_csv,
+    index=False,
+)
+
+with results_pkl.open("wb") as file:
+    pickle.dump(
+        {
+            "results_df": results_df,
+            "errors": errors,
+            "input_json": str(INPUT_JSON),
+            "model": MODEL,
+            "signature": pass2_signature13.__name__,
+            "max_tokens": MAX_TOKENS,
+            "temperature": TEMPERATURE,
+        },
+        file,
+    )
+
+with errors_json.open("w", encoding="utf-8") as file:
+    json.dump(
+        errors,
+        file,
+        indent=2,
+        ensure_ascii=False,
+    )
+
+
+print("\nDone.")
+print(f"Saved CSV: {results_csv}")
+print(f"Saved PKL: {results_pkl}")
+print(f"Saved errors: {errors_json}")
+print(f"Rows in results: {len(results_df)}")
+print(f"Errors: {len(errors)}")
