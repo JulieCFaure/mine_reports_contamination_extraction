@@ -12,10 +12,9 @@ from sklearn.metrics import (
 # Configuration
 # =========================================================
 
+DATA_SPLIT = "dev"
 
-DATA_SPLIT = "train"
-
-# Set to True to print precision, recall, and F1 for every individual label within every field.
+# Print precision, recall, and F1 for each individual class.
 PRINT_PER_CLASS_SCORES = True
 
 
@@ -29,15 +28,16 @@ REPO_DIR = BASE_DIR.parent.parent
 GOLD_JSON = (
     BASE_DIR
     / "split_sets"
-    / "2026_07_03_updated"
+    / "2026_07_13_grouped_clean"
     / f"{DATA_SPLIT}.json"
 )
 
+# Pre-RAG Pass 2 predictions.
 PREDICTIONS_CSV = (
     REPO_DIR
     / "outputs"
     / f"pass2_{DATA_SPLIT}"
-    / "pass2_results_afterRAG.csv"
+    / "pass2_results_afterRAG.csv"    # pass2_results.csv   # pass2_results_afterRAG.csv
 )
 
 
@@ -65,14 +65,10 @@ SCORE_FIELDS = [
 # Normalization
 # =========================================================
 
-UNKNOWN_EQUIVALENTS = {
-    "unknown",
-    "unknown / needs rag",
-}
-
-
 def normalize_text(value) -> str:
-    """Normalize capitalization and whitespace."""
+    """
+    Normalize capitalization and whitespace.
+    """
 
     if value is None:
         return ""
@@ -89,7 +85,9 @@ def normalize_text(value) -> str:
 
 
 def normalize_chunk_id(value) -> str:
-    """Normalize numeric and text chunk IDs."""
+    """
+    Normalize numeric and text chunk IDs.
+    """
 
     value = normalize_text(value)
 
@@ -100,13 +98,41 @@ def normalize_chunk_id(value) -> str:
 
 
 def normalize_label(value, field: str) -> str:
-    """Normalize a gold or predicted label."""
+    """
+    Normalize a gold or predicted label.
+
+    For source_context, map the old detailed taxonomy into
+    the new simplified taxonomy before calculating metrics.
+    """
 
     value = normalize_text(value)
 
-    # Treat seasonality as binary:
-    # freshet-related versus not identified as freshet-related.
+    # -----------------------------------------------------
+    # Simplified source-context taxonomy
+    # -----------------------------------------------------
+
+    if field == "source_context":
+
+        source_context_mapping = {
+            # These categories were removed from the new taxonomy.
+            "downstream of both tailings and waste rock":
+                "downstream of unspecified mine influence",
+
+            "downstream of pit lake":
+                "downstream of unspecified mine influence",
+        }
+
+        value = source_context_mapping.get(
+            value,
+            value,
+        )
+
+    # -----------------------------------------------------
+    # Binary seasonality evaluation
+    # -----------------------------------------------------
+
     if field == "seasonality":
+
         if value in {
             "linked to freshet",
             "freshet",
@@ -117,8 +143,10 @@ def normalize_label(value, field: str) -> str:
 
         return "not_linked_to_freshet"
 
-    # For all other fields, merge blank, unknown,
-    # unknown/needs RAG, and not applicable.
+    # -----------------------------------------------------
+    # Existing unknown/not-applicable grouping
+    # -----------------------------------------------------
+
     if value in {
         "",
         "unknown",
@@ -127,7 +155,12 @@ def normalize_label(value, field: str) -> str:
     }:
         return "unknown_or_not_applicable"
 
+    # -----------------------------------------------------
+    # Year normalization
+    # -----------------------------------------------------
+
     if field == "year_of_concern":
+
         if value == "several years (specify below)":
             return "several years"
 
@@ -144,7 +177,9 @@ def make_key(
     contaminant,
     concern_type,
 ) -> tuple[str, str, str]:
-    """Create the matching key used for gold and predictions."""
+    """
+    Create the matching key used for gold and predictions.
+    """
 
     return (
         normalize_chunk_id(chunk_id),
@@ -158,7 +193,9 @@ def make_key(
 # =========================================================
 
 def get_annotation_fields(task: dict) -> dict:
-    """Extract the scored fields from a Label Studio task."""
+    """
+    Extract the scored fields from a Label Studio task.
+    """
 
     annotations = [
         annotation
@@ -171,11 +208,13 @@ def get_annotation_fields(task: dict) -> dict:
             f"Task {task.get('id')} has no completed annotation."
         )
 
-    # Use the latest annotation if several are present.
+    # Use the latest completed annotation.
     annotation = annotations[-1]
+
     fields = {}
 
     for result in annotation.get("result", []):
+
         field_name = result.get("from_name")
 
         if field_name not in SCORE_FIELDS:
@@ -188,6 +227,7 @@ def get_annotation_fields(task: dict) -> dict:
 
         if choices:
             fields[field_name] = choices[0]
+
         elif text:
             fields[field_name] = text[0]
 
@@ -195,14 +235,20 @@ def get_annotation_fields(task: dict) -> dict:
 
 
 def load_gold(path: Path) -> pd.DataFrame:
-    """Load the gold Label Studio JSON into a DataFrame."""
+    """
+    Load the gold Label Studio JSON into a DataFrame.
+    """
 
-    with path.open("r", encoding="utf-8") as file:
+    with path.open(
+        "r",
+        encoding="utf-8",
+    ) as file:
         tasks = json.load(file)
 
     rows = []
 
     for task in tasks:
+
         data = task.get("data", {})
         labels = get_annotation_fields(task)
 
@@ -213,7 +259,10 @@ def load_gold(path: Path) -> pd.DataFrame:
         }
 
         for field in SCORE_FIELDS:
-            row[field] = labels.get(field, "")
+            row[field] = labels.get(
+                field,
+                "",
+            )
 
         row["_key"] = make_key(
             row["chunk_id"],
@@ -246,7 +295,9 @@ if not PREDICTIONS_CSV.exists():
 # Load data
 # =========================================================
 
-gold = load_gold(GOLD_JSON)
+gold = load_gold(
+    GOLD_JSON
+)
 
 pred = pd.read_csv(
     PREDICTIONS_CSV,
@@ -255,19 +306,35 @@ pred = pd.read_csv(
 
 
 print("\n=== Files being evaluated ===\n")
-print(f"Gold labels: {GOLD_JSON.resolve()}")
-print(f"Predictions: {PREDICTIONS_CSV.resolve()}")
+
+print(
+    f"Gold labels: {GOLD_JSON.resolve()}"
+)
+
+print(
+    f"Predictions: {PREDICTIONS_CSV.resolve()}"
+)
+
 
 print("\n=== Number of rows ===\n")
-print(f"Gold rows:       {len(gold)}")
-print(f"Prediction rows: {len(pred)}")
+
+print(
+    f"Gold rows:       {len(gold)}"
+)
+
+print(
+    f"Prediction rows: {len(pred)}"
+)
 
 
 # =========================================================
 # Validate prediction columns
 # =========================================================
 
-required_prediction_columns = KEY_FIELDS + SCORE_FIELDS
+required_prediction_columns = (
+    KEY_FIELDS
+    + SCORE_FIELDS
+)
 
 missing_columns = [
     column
@@ -301,8 +368,11 @@ pred["_key"] = pred.apply(
 # =========================================================
 
 if gold["_key"].duplicated().any():
+
     duplicates = gold.loc[
-        gold["_key"].duplicated(keep=False),
+        gold["_key"].duplicated(
+            keep=False
+        ),
         "_key",
     ].tolist()
 
@@ -313,8 +383,11 @@ if gold["_key"].duplicated().any():
 
 
 if pred["_key"].duplicated().any():
+
     duplicates = pred.loc[
-        pred["_key"].duplicated(keep=False),
+        pred["_key"].duplicated(
+            keep=False
+        ),
         "_key",
     ].tolist()
 
@@ -329,25 +402,37 @@ if pred["_key"].duplicated().any():
 # =========================================================
 
 merged = gold.merge(
-    pred[["_key"] + SCORE_FIELDS],
+    pred[
+        ["_key"] + SCORE_FIELDS
+    ],
     on="_key",
     how="left",
-    suffixes=("_gold", "_pred"),
+    suffixes=(
+        "_gold",
+        "_pred",
+    ),
     validate="one_to_one",
     indicator=True,
 )
 
 
-missing_prediction_rows = merged["_merge"] == "left_only"
+missing_prediction_rows = (
+    merged["_merge"] == "left_only"
+)
 
 if missing_prediction_rows.any():
-    print("\nGold tasks with no matching prediction:\n")
+
+    print(
+        "\nGold tasks with no matching prediction:\n"
+    )
 
     for key in merged.loc[
         missing_prediction_rows,
         "_key",
     ].tolist():
-        print(f"  {key}")
+        print(
+            f"  {key}"
+        )
 
     raise ValueError(
         f"{int(missing_prediction_rows.sum())} gold tasks "
@@ -355,7 +440,11 @@ if missing_prediction_rows.any():
     )
 
 
-merged = merged.drop(columns="_merge").fillna("")
+merged = (
+    merged
+    .drop(columns="_merge")
+    .fillna("")
+)
 
 
 # =========================================================
@@ -366,16 +455,28 @@ metric_rows = []
 class_metric_rows = []
 field_match_columns = []
 
+
 for field in SCORE_FIELDS:
-    y_true = merged[f"{field}_gold"].apply(
-        lambda value: normalize_label(value, field)
+
+    y_true = merged[
+        f"{field}_gold"
+    ].apply(
+        lambda value: normalize_label(
+            value,
+            field,
+        )
     )
 
-    y_pred = merged[f"{field}_pred"].apply(
-        lambda value: normalize_label(value, field)
+    y_pred = merged[
+        f"{field}_pred"
+    ].apply(
+        lambda value: normalize_label(
+            value,
+            field,
+        )
     )
 
-    # Make blank predictions visibly incorrect.
+    # Make truly missing predictions visibly incorrect.
     y_pred = y_pred.replace(
         "",
         "__missing_prediction__",
@@ -417,14 +518,21 @@ for field in SCORE_FIELDS:
         zero_division=0,
     )
 
-    matched = y_true == y_pred
-    field_match_columns.append(matched.rename(field))
+    matched = (
+        y_true == y_pred
+    )
+
+    field_match_columns.append(
+        matched.rename(field)
+    )
 
     metric_rows.append({
         "field": field,
         "n_samples": len(y_true),
         "n_classes": y_true.nunique(),
-        "n_correct": int(matched.sum()),
+        "n_correct": int(
+            matched.sum()
+        ),
         "accuracy": accuracy,
         "macro_precision": macro_precision,
         "macro_recall": macro_recall,
@@ -445,13 +553,20 @@ for field in SCORE_FIELDS:
         zero_division=0,
     )
 
-    for label, precision, recall, f1, support in zip(
+    for (
+        label,
+        precision,
+        recall,
+        f1,
+        support,
+    ) in zip(
         labels,
         class_precision,
         class_recall,
         class_f1,
         class_support,
     ):
+
         class_metric_rows.append({
             "field": field,
             "label": label,
@@ -462,8 +577,13 @@ for field in SCORE_FIELDS:
         })
 
 
-metrics = pd.DataFrame(metric_rows)
-class_metrics = pd.DataFrame(class_metric_rows)
+metrics = pd.DataFrame(
+    metric_rows
+)
+
+class_metrics = pd.DataFrame(
+    class_metric_rows
+)
 
 
 # =========================================================
@@ -475,17 +595,27 @@ field_matches = pd.concat(
     axis=1,
 )
 
-all_fields_correct = field_matches.all(axis=1)
+all_fields_correct = (
+    field_matches.all(axis=1)
+)
 
-all_fields_exact_match = all_fields_correct.mean()
-number_all_fields_correct = int(all_fields_correct.sum())
+all_fields_exact_match = (
+    all_fields_correct.mean()
+)
+
+number_all_fields_correct = int(
+    all_fields_correct.sum()
+)
 
 
 # =========================================================
-# Print summary scores
+# Print primary scores
 # =========================================================
 
-print("\n=== Pass 2 performance by field ===\n")
+print(
+    "\n=== Pass 2 performance by field "
+    "(simplified source taxonomy) ===\n"
+)
 
 print(
     metrics[
@@ -502,12 +632,17 @@ print(
         ]
     ].to_string(
         index=False,
-        float_format=lambda value: f"{value:.3f}",
+        float_format=(
+            lambda value: f"{value:.3f}"
+        ),
     )
 )
 
 
-print("\n=== Complete-record performance ===\n")
+print(
+    "\n=== Complete-record performance "
+    "(simplified source taxonomy) ===\n"
+)
 
 print(
     "Rows with every field correct: "
@@ -521,14 +656,21 @@ print(
 
 
 # =========================================================
-# Optionally print scores for every individual label
+# Print per-class scores
 # =========================================================
 
 if PRINT_PER_CLASS_SCORES:
-    print("\n=== Per-class performance ===\n")
+
+    print(
+        "\n=== Per-class performance "
+        "(simplified source taxonomy) ===\n"
+    )
 
     for field in SCORE_FIELDS:
-        print(f"\n--- {field} ---\n")
+
+        print(
+            f"\n--- {field} ---\n"
+        )
 
         field_scores = class_metrics[
             class_metrics["field"] == field
@@ -545,19 +687,23 @@ if PRINT_PER_CLASS_SCORES:
         print(
             field_scores.to_string(
                 index=False,
-                float_format=lambda value: f"{value:.3f}",
+                float_format=(
+                    lambda value: f"{value:.3f}"
+                ),
             )
         )
 
 
-############## added on 9.7.2026 to see if RAG could work better with more simplicity in the source categories (downstream vs upstream vs near mine influence)
 # =========================================================
 # Broad source-context evaluation
 # =========================================================
 
 def normalize_broad_source_context(value) -> str:
     """
-    Merge detailed source-context labels into broader classes.
+    Merge all downstream source-context labels into one
+    broad downstream class.
+
+    This accepts both the old and simplified taxonomies.
     """
 
     value = normalize_text(value)
@@ -574,7 +720,9 @@ def normalize_broad_source_context(value) -> str:
     if value in downstream_labels:
         return "downstream of mine influence"
 
-    if value == "upstream of mine influence / reference site":
+    if value == (
+        "upstream of mine influence / reference site"
+    ):
         return "upstream / reference site"
 
     if value == "near mine influence":
@@ -595,23 +743,29 @@ def normalize_broad_source_context(value) -> str:
 
 
 # Create broad gold and prediction labels.
-broad_source_gold = merged["source_context_gold"].apply(
+broad_source_gold = merged[
+    "source_context_gold"
+].apply(
     normalize_broad_source_context
 )
 
-broad_source_pred = merged["source_context_pred"].apply(
+broad_source_pred = merged[
+    "source_context_pred"
+].apply(
     normalize_broad_source_context
 )
 
 
-# All labels appearing in either gold or predictions.
 broad_labels = sorted(
     set(broad_source_gold)
     | set(broad_source_pred)
 )
 
 
-# Overall metrics.
+# =========================================================
+# Broad overall metrics
+# =========================================================
+
 broad_accuracy = accuracy_score(
     broad_source_gold,
     broad_source_pred,
@@ -644,7 +798,9 @@ broad_accuracy = accuracy_score(
 )
 
 
-print("\n=== Broad source-context performance ===\n")
+print(
+    "\n=== Broad source-context performance ===\n"
+)
 
 print(
     f"Accuracy:          {broad_accuracy:.3f}"
@@ -668,7 +824,7 @@ print(
 
 
 # =========================================================
-# Per-class broad source scores
+# Broad per-class scores
 # =========================================================
 
 (
@@ -684,6 +840,7 @@ print(
     zero_division=0,
 )
 
+
 broad_class_metrics = pd.DataFrame({
     "label": broad_labels,
     "precision": broad_class_precision,
@@ -692,35 +849,49 @@ broad_class_metrics = pd.DataFrame({
     "support": broad_class_support.astype(int),
 })
 
-print("\n=== Broad source-context per-class performance ===\n")
+
+print(
+    "\n=== Broad source-context "
+    "per-class performance ===\n"
+)
 
 print(
     broad_class_metrics.to_string(
         index=False,
-        float_format=lambda value: f"{value:.3f}",
+        float_format=(
+            lambda value: f"{value:.3f}"
+        ),
     )
 )
 
 
 # =========================================================
-# Complete-record accuracy using broad source context
+# Complete-record accuracy with broad source context
 # =========================================================
 
-broad_field_matches = field_matches.copy()
-
-broad_field_matches["source_context"] = (
-    broad_source_gold == broad_source_pred
+broad_field_matches = (
+    field_matches.copy()
 )
 
-broad_all_fields_correct = broad_field_matches.all(
-    axis=1
+broad_field_matches[
+    "source_context"
+] = (
+    broad_source_gold
+    == broad_source_pred
 )
 
-broad_exact_match = broad_all_fields_correct.mean()
+broad_all_fields_correct = (
+    broad_field_matches.all(axis=1)
+)
+
+broad_exact_match = (
+    broad_all_fields_correct.mean()
+)
 
 broad_number_correct = int(
     broad_all_fields_correct.sum()
 )
+
 
 print(
     "\n=== Complete-record performance "

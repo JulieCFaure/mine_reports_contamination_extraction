@@ -2396,6 +2396,806 @@ class pass2_signature13(dspy.Signature): # again signature9 as basis, and add th
         )
     )
 
+class pass2_signature14(dspy.Signature): # signature13 as basis, consolidated source context categories, plusask to get the environment first and decide source context accordingy. 
+    """
+    Extract details for one contaminant and concern type from one PDF chunk.
+    Do not combine information from different chunks or unrelated concerns.
+    """
+
+    text: str = dspy.InputField(
+        desc="Chunk text from one PDF. Do not combine chunks."
+    )
+
+    year_chunk: int = dspy.InputField(
+        desc=(
+            "Report year. This is metadata only and should not automatically "
+            "be used as year_of_concern."
+        )
+    )
+
+    contaminant: str = dspy.InputField(
+        desc="Target contaminant identified in the chunk."
+    )
+
+    concern_type: str = dspy.InputField(
+        desc="Target concern type associated with the contaminant."
+    )
+
+    mentions_json: str = dspy.OutputField(
+        desc=(
+            "Return ONLY a valid JSON array containing exactly one object. "
+            "No markdown or commentary. Use double quotes only.\n\n"
+
+            "Extract information only for the requested contaminant and "
+            "concern_type.\n\n"
+
+            "Schema with exact keys:\n"
+            "[{\n"
+            '  "measurement_type": '
+            '"<dissolved; total; total and dissolved; unknown; not applicable>",\n'
+
+            '  "sample_medium": '
+            '"<sediment; animal tissue; vegetation / plant tissue; water; '
+            'soil / dust; unknown; not applicable>",\n'
+
+            '  "environment_or_facility_location": '
+            '"<tailings pond; waste rock / waste dumps; '
+            'creek or river or lake; seepage; pond inlet; '
+            'groundwater / monitoring well; permitted discharge site; '
+            'pit lake; broad plant site / pit site; '
+            'unknown / needs RAG; not applicable>",\n'
+
+            '  "source_context": '
+            '"<downstream of tailings; downstream of waste rock; '
+            'downstream of unspecified mine influence; '
+            'upstream of mine influence / reference site; '
+            'near mine influence; away from mine influence; '
+            'unknown / needs RAG; not applicable>",\n'
+
+            '  "seasonality": '
+            '"<linked to freshet; other seasonality; unknown; not applicable>",\n'
+
+            '  "other_seasonality": '
+            '"<describe an explicit recurring seasonal pattern in one sentence; '
+            'otherwise empty>",\n'
+
+            '  "seepage_concentration": '
+            '"<target contaminant seepage concentration with unit; otherwise empty>",\n'
+
+            '  "other_concentration": '
+            '"<target contaminant concentration with unit and location; '
+            'otherwise empty>",\n'
+
+            '  "concern_location_name": '
+            '"<exact location or site name associated with the concern; '
+            'otherwise empty>",\n'
+
+            '  "rag_query_location": '
+            '"<short location-only RAG query using explicit site names, site '
+            'codes, area names, or location descriptors; otherwise empty>",\n'
+
+            '  "year_of_concern": '
+            '"<integer from 1950 to 2026; several years; unknown>",\n'  
+
+            '  "month_of_concern": '
+            '"<one or more months separated by semicolons; unknown>",\n'
+
+            '  "date_details": '
+            '"<date range or temporal explanation; otherwise empty>",\n'
+
+            '  "confidence": <number between 0 and 1>,\n'
+
+            '  "context": "<one short sentence describing the evidence>"\n'
+            "}]\n\n"
+
+            "Important rules:\n"
+
+            "- Do not transfer dates, locations, concentrations, or modifiers "
+            "from another contaminant, concern, site, or event.\n"
+
+            "- Do not use a nearby site heading unless the target contaminant "
+            "and concern clearly belong under that heading. If only a broad "
+            "area or mixed group of sites is given, use "
+            "'unknown / needs RAG' for location and source_context.\n"
+
+            "- For measurement_type, do not assume total or dissolved when "
+            "neither is stated. If the target contaminant is explicitly "
+            "reported as both, use 'total and dissolved'. A modifier such as "
+            "'dissolved' may apply across a contaminant list only when the "
+            "grammar clearly supports it. Do not transfer 'total' or 'dissolved' across punctuation, separate "
+            "sentences, or a new grammatical group of contaminants. Commas "
+            "within one coordinated list do not automatically end the modifier's scope. "
+            "In a coordinated list such as 'total arsenic, chromium, copper, "
+            "manganese, molybdenum, selenium, and uranium, and dissolved aluminum "
+            "and iron', propagate 'total' through the first list until the explicit "
+            "'dissolved' modifier begins the next group.\n"
+            "Use 'unknown' when total versus dissolved would be meaningful for the "
+            "target analyte but the analytical form is not stated. Use 'not applicable' "
+            "only when the distinction is not meaningful for that analyte or sample medium. "
+            "Use 'not applicable' when the parameter name includes TKN, TSS, total coliform, dissolved oxygen, BOD, nitrate, "
+            "nitrite, ammonia, and sulphate.\n"
+
+            "- For sample_medium, usually use 'water' for water-quality "
+            "monitoring, concentrations in mg/L, wells, seepage, ponds, creeks, "
+            "rivers, lakes, or comparison with aquatic-life or drinking-water "
+            "guidelines. Explicit evidence for another medium overrides this.\n"
+
+            "- environment_or_facility_location is where the concern was measured, "
+            "not the suspected source.\n"
+
+            "- Map explicit rivers, creeks, brooks, lakes, and reservoirs to "
+            "'creek or river or lake'; wells or groundwater to "
+            "'groundwater / monitoring well'; seepage or seepage ponds to 'seepage'; "
+            "tailings ponds to 'tailings pond'; waste dumps to "
+            "'waste rock / waste dumps'; and pit lakes to 'pit lake'.\n"
+
+            "- Determine environment_or_facility_location before assigning "
+            "source_context. Classify where the target concern was measured, not the "
+            "suspected source.\n"
+
+            "- Use 'downstream of tailings' only when the exact target location is "
+            "explicitly linked to seepage, drainage, discharge, or water from a "
+            "tailings pond, tailings dam, tailings storage facility, or TSF.\n"
+
+            "- Use 'downstream of waste rock' only when the exact target location is "
+            "explicitly linked to seepage, drainage, or runoff from a waste-rock dump "
+            "or waste-rock facility.\n"
+
+            "- Use 'downstream of unspecified mine influence' when the target location "
+            "is explicitly downstream of or affected by mining, but tailings or waste "
+            "rock is not clearly identified as the source. Also use it when several "
+            "mine sources may contribute.\n"
+
+            "- Use 'upstream of mine influence / reference site' for explicit upstream, "
+            "background, control, or reference sites.\n"
+
+            "- Use 'near mine influence' mainly for an explicitly on-site broad plant "
+            "or pit location where no upstream or downstream relationship applies.\n"
+
+            "- Use 'not applicable' for measurements inside the source facility itself "
+            "or for QA/QC and data-quality concerns. If the relationship is merely "
+            "unclear, use 'unknown / needs RAG'.\n"
+
+            "- A month or one-time observation does not establish seasonality. "
+            "Use 'linked to freshet' only when freshet or snowmelt is explicit.\n"
+
+            "- Use a specific year only when it is explicitly linked to the "
+            "target concern. year_chunk alone is not evidence and must not be "
+            "copied by default. Use 'several years' for an explicitly multi-year "
+            "concern such as a trend; otherwise use 'unknown'.\n"
+
+            "- If year_chunk is explicitly written in the chunk and 'the monitoring "
+            "period' clearly refers to that current report year, that year may be used. "
+            "Do not do this for historical, cumulative, or explicitly multi-year trends.\n"
+
+            "- Use exactly the schema keys and exactly one allowed value for "
+            "each categorical field. Return exactly one object.\n"
+
+            "Specific cases:"
+
+            "- For mine dust-source sampling, use sample_medium = 'soil / dust', "
+            "environment_or_facility_location = 'broad plant site / pit site', "
+            "and source_context = 'near mine influence'. Do not use the broad plant "
+            "location merely because another type of sample is near the mine.\n"
+
+            "- For QA/QC problems, detection-limit problems, suspected sample "
+            "contamination, or other data-quality limitations, use "
+            "source_context = 'not applicable'.\n"
+
+            "- If the same concern collectively applies to both receiving-environment "
+            "and reference sites, use source_context = 'not applicable' rather than "
+            "choosing one mine-influence relationship.\n"
+        )
+    )
+
+class pass2_signature15(dspy.Signature): # signature14 as basis, edit environment check more strictly. 
+    """
+    Extract details for one contaminant and concern type from one PDF chunk.
+    Do not combine information from different chunks or unrelated concerns.
+    """
+
+    text: str = dspy.InputField(
+        desc="Chunk text from one PDF. Do not combine chunks."
+    )
+
+    year_chunk: int = dspy.InputField(
+        desc=(
+            "Report year. This is metadata only and should not automatically "
+            "be used as year_of_concern."
+        )
+    )
+
+    contaminant: str = dspy.InputField(
+        desc="Target contaminant identified in the chunk."
+    )
+
+    concern_type: str = dspy.InputField(
+        desc="Target concern type associated with the contaminant."
+    )
+
+    mentions_json: str = dspy.OutputField(
+        desc=(
+            "Return ONLY a valid JSON array containing exactly one object. "
+            "No markdown or commentary. Use double quotes only.\n\n"
+
+            "Extract information only for the requested contaminant and "
+            "concern_type.\n\n"
+
+            "Schema with exact keys:\n"
+            "[{\n"
+            '  "measurement_type": '
+            '"<dissolved; total; total and dissolved; unknown; not applicable>",\n'
+
+            '  "sample_medium": '
+            '"<sediment; animal tissue; vegetation / plant tissue; water; '
+            'soil / dust; unknown; not applicable>",\n'
+
+            '  "environment_or_facility_location": '
+            '"<tailings pond; waste rock / waste dumps; '
+            'creek or river or lake; seepage; pond inlet; '
+            'groundwater / monitoring well; permitted discharge site; '
+            'pit lake; broad plant site / pit site; '
+            'unknown / needs RAG; not applicable>",\n'
+
+            '  "source_context": '
+            '"<downstream of tailings; downstream of waste rock; '
+            'downstream of unspecified mine influence; '
+            'upstream of mine influence / reference site; '
+            'near mine influence; away from mine influence; '
+            'unknown / needs RAG; not applicable>",\n'
+
+            '  "seasonality": '
+            '"<linked to freshet; other seasonality; unknown; not applicable>",\n'
+
+            '  "other_seasonality": '
+            '"<describe an explicit recurring seasonal pattern in one sentence; '
+            'otherwise empty>",\n'
+
+            '  "seepage_concentration": '
+            '"<target contaminant seepage concentration with unit; otherwise empty>",\n'
+
+            '  "other_concentration": '
+            '"<target contaminant concentration with unit and location; '
+            'otherwise empty>",\n'
+
+            '  "concern_location_name": '
+            '"<exact location or site name associated with the concern; '
+            'otherwise empty>",\n'
+
+            '  "rag_query_location": '
+            '"<short location-only RAG query using explicit site names, site '
+            'codes, area names, or location descriptors; otherwise empty>",\n'
+
+            '  "year_of_concern": '
+            '"<integer from 1950 to 2026; several years; unknown>",\n'  
+
+            '  "month_of_concern": '
+            '"<one or more months separated by semicolons; unknown>",\n'
+
+            '  "date_details": '
+            '"<date range or temporal explanation; otherwise empty>",\n'
+
+            '  "confidence": <number between 0 and 1>,\n'
+
+            '  "context": "<one short sentence describing the evidence>"\n'
+            "}]\n\n"
+
+            "Important rules:\n"
+
+            "- Do not transfer dates, locations, concentrations, or modifiers "
+            "from another contaminant, concern, site, or event.\n"
+
+            "- Do not use a nearby site heading unless the target contaminant "
+            "and concern clearly belong under that heading. If only a broad "
+            "area or mixed group of sites is given, use "
+            "'unknown / needs RAG' for location and source_context.\n"
+
+            "- For measurement_type, do not assume total or dissolved when "
+            "neither is stated. If the target contaminant is explicitly "
+            "reported as both, use 'total and dissolved'. A modifier such as "
+            "'dissolved' may apply across a contaminant list only when the "
+            "grammar clearly supports it. Do not transfer 'total' or 'dissolved' across punctuation, separate "
+            "sentences, or a new grammatical group of contaminants. Commas "
+            "within one coordinated list do not automatically end the modifier's scope. "
+            "In a coordinated list such as 'total arsenic, chromium, copper, "
+            "manganese, molybdenum, selenium, and uranium, and dissolved aluminum "
+            "and iron', propagate 'total' through the first list until the explicit "
+            "'dissolved' modifier begins the next group.\n"
+            "Use 'unknown' when total versus dissolved would be meaningful for the "
+            "target analyte but the analytical form is not stated. Use 'not applicable' "
+            "only when the distinction is not meaningful for that analyte or sample medium. "
+            "Use 'not applicable' when the parameter name includes TKN, TSS, total coliform, dissolved oxygen, BOD, nitrate, "
+            "nitrite, ammonia, and sulphate.\n"
+
+            "- For sample_medium, usually use 'water' for water-quality "
+            "monitoring, concentrations in mg/L, wells, seepage, ponds, creeks, "
+            "rivers, lakes, or comparison with aquatic-life or drinking-water "
+            "guidelines. Explicit evidence for another medium overrides this.\n"
+
+            "- environment_or_facility_location is where the concern was measured, "
+            "not the suspected source.\n"
+
+            "- Map explicit rivers, creeks, brooks, lakes, and reservoirs to "
+            "'creek or river or lake'; wells or groundwater to "
+            "'groundwater / monitoring well'; seepage or seepage ponds to 'seepage'; "
+            "tailings ponds to 'tailings pond'; waste dumps to "
+            "'waste rock / waste dumps'; and pit lakes to 'pit lake'.\n"
+
+            "- First determine environment_or_facility_location: classify where "
+            "the exact target concern was measured, not the suspected source. "
+            "Then assign source_context based on that environment and its explicit "
+            "relationship to mine influence.\n"
+
+            "- For a creek, river, lake, groundwater or monitoring well, seepage, "
+            "pond inlet, or permitted discharge site, assign a downstream label "
+            "only when the exact target location is explicitly linked to the "
+            "relevant mine source or to mine influence.\n"
+
+            "- Use 'downstream of tailings' only when the exact target location is "
+            "explicitly linked to seepage, drainage, discharge, or water from a "
+            "tailings pond, tailings dam, tailings storage facility, or TSF.\n"
+
+            "- Use 'downstream of waste rock' only when the exact target location is "
+            "explicitly linked to seepage, drainage, or runoff from a waste-rock dump "
+            "or waste-rock facility.\n"
+
+            "- Use 'downstream of unspecified mine influence' only when the exact "
+            "target location is explicitly downstream of or affected by mining, but "
+            "tailings or waste rock is not clearly identified as the source. Also use "
+            "it when several mine sources may contribute. A contaminant trend, "
+            "exceedance, or location within the mine area does not by itself establish "
+            "downstream mine influence.\n"
+
+            "- Use 'upstream of mine influence / reference site' for explicit upstream, "
+            "background, control, or reference sites.\n"
+
+            "- Use 'near mine influence' mainly for an explicitly on-site broad plant "
+            "or pit location where no upstream or downstream relationship applies.\n"
+
+            "- Use 'not applicable' for measurements inside the source facility itself "
+            "or for QA/QC and data-quality concerns. If the relationship is merely "
+            "unclear, use 'unknown / needs RAG'.\n"
+
+            "- A month or one-time observation does not establish seasonality. "
+            "Use 'linked to freshet' only when freshet or snowmelt is explicit.\n"
+
+            "- Use a specific year only when it is explicitly linked to the "
+            "target concern. year_chunk alone is not evidence and must not be "
+            "copied by default. Use 'several years' for an explicitly multi-year "
+            "concern such as a trend; otherwise use 'unknown'.\n"
+
+            "- If year_chunk is explicitly written in the chunk and 'the monitoring "
+            "period' clearly refers to that current report year, that year may be used. "
+            "Do not do this for historical, cumulative, or explicitly multi-year trends.\n"
+
+            "- Use exactly the schema keys and exactly one allowed value for "
+            "each categorical field. Return exactly one object.\n"
+
+            "Specific cases:"
+
+            "- For mine dust-source sampling, use sample_medium = 'soil / dust', "
+            "environment_or_facility_location = 'broad plant site / pit site', "
+            "and source_context = 'near mine influence'. Do not use the broad plant "
+            "location merely because another type of sample is near the mine.\n"
+
+            "- For QA/QC problems, detection-limit problems, suspected sample "
+            "contamination, or other data-quality limitations, use "
+            "source_context = 'not applicable'.\n"
+
+            "- If the same concern collectively applies to both receiving-environment "
+            "and reference sites and the exact target relationship cannot be separated, "
+            "use source_context = 'unknown / needs RAG' rather than choosing one "
+            "mine-influence relationship.\n"
+        )
+    )
+
+class pass2_signature16(dspy.Signature): # signature14 as basis again as signature15 made the perf worse, edit only a few lines for environment check more strictly. 
+    """
+    Extract details for one contaminant and concern type from one PDF chunk.
+    Do not combine information from different chunks or unrelated concerns.
+    """
+
+    text: str = dspy.InputField(
+        desc="Chunk text from one PDF. Do not combine chunks."
+    )
+
+    year_chunk: int = dspy.InputField(
+        desc=(
+            "Report year. This is metadata only and should not automatically "
+            "be used as year_of_concern."
+        )
+    )
+
+    contaminant: str = dspy.InputField(
+        desc="Target contaminant identified in the chunk."
+    )
+
+    concern_type: str = dspy.InputField(
+        desc="Target concern type associated with the contaminant."
+    )
+
+    mentions_json: str = dspy.OutputField(
+        desc=(
+            "Return ONLY a valid JSON array containing exactly one object. "
+            "No markdown or commentary. Use double quotes only.\n\n"
+
+            "Extract information only for the requested contaminant and "
+            "concern_type.\n\n"
+
+            "Schema with exact keys:\n"
+            "[{\n"
+            '  "measurement_type": '
+            '"<dissolved; total; total and dissolved; unknown; not applicable>",\n'
+
+            '  "sample_medium": '
+            '"<sediment; animal tissue; vegetation / plant tissue; water; '
+            'soil / dust; unknown; not applicable>",\n'
+
+            '  "environment_or_facility_location": '
+            '"<tailings pond; waste rock / waste dumps; '
+            'creek or river or lake; seepage; pond inlet; '
+            'groundwater / monitoring well; permitted discharge site; '
+            'pit lake; broad plant site / pit site; '
+            'unknown / needs RAG; not applicable>",\n'
+
+            '  "source_context": '
+            '"<downstream of tailings; downstream of waste rock; '
+            'downstream of unspecified mine influence; '
+            'upstream of mine influence / reference site; '
+            'near mine influence; away from mine influence; '
+            'unknown / needs RAG; not applicable>",\n'
+
+            '  "seasonality": '
+            '"<linked to freshet; other seasonality; unknown; not applicable>",\n'
+
+            '  "other_seasonality": '
+            '"<describe an explicit recurring seasonal pattern in one sentence; '
+            'otherwise empty>",\n'
+
+            '  "seepage_concentration": '
+            '"<target contaminant seepage concentration with unit; otherwise empty>",\n'
+
+            '  "other_concentration": '
+            '"<target contaminant concentration with unit and location; '
+            'otherwise empty>",\n'
+
+            '  "concern_location_name": '
+            '"<exact location or site name associated with the concern; '
+            'otherwise empty>",\n'
+
+            '  "rag_query_location": '
+            '"<short location-only RAG query using explicit site names, site '
+            'codes, area names, or location descriptors; otherwise empty>",\n'
+
+            '  "year_of_concern": '
+            '"<integer from 1950 to 2026; several years; unknown>",\n'  
+
+            '  "month_of_concern": '
+            '"<one or more months separated by semicolons; unknown>",\n'
+
+            '  "date_details": '
+            '"<date range or temporal explanation; otherwise empty>",\n'
+
+            '  "confidence": <number between 0 and 1>,\n'
+
+            '  "context": "<one short sentence describing the evidence>"\n'
+            "}]\n\n"
+
+            "Important rules:\n"
+
+            "- Do not transfer dates, locations, concentrations, or modifiers "
+            "from another contaminant, concern, site, or event.\n"
+
+            "- Do not use a nearby site heading unless the target contaminant "
+            "and concern clearly belong under that heading. If only a broad "
+            "area or mixed group of sites is given, use "
+            "'unknown / needs RAG' for location and source_context.\n"
+
+            "- For measurement_type, do not assume total or dissolved when "
+            "neither is stated. If the target contaminant is explicitly "
+            "reported as both, use 'total and dissolved'. A modifier such as "
+            "'dissolved' may apply across a contaminant list only when the "
+            "grammar clearly supports it. Do not transfer 'total' or 'dissolved' across punctuation, separate "
+            "sentences, or a new grammatical group of contaminants. Commas "
+            "within one coordinated list do not automatically end the modifier's scope. "
+            "In a coordinated list such as 'total arsenic, chromium, copper, "
+            "manganese, molybdenum, selenium, and uranium, and dissolved aluminum "
+            "and iron', propagate 'total' through the first list until the explicit "
+            "'dissolved' modifier begins the next group.\n"
+            "Use 'unknown' when total versus dissolved would be meaningful for the "
+            "target analyte but the analytical form is not stated. Use 'not applicable' "
+            "only when the distinction is not meaningful for that analyte or sample medium. "
+            "Use 'not applicable' when the parameter name includes TKN, TSS, total coliform, dissolved oxygen, BOD, nitrate, "
+            "nitrite, ammonia, and sulphate.\n"
+
+            "- For sample_medium, usually use 'water' for water-quality "
+            "monitoring, concentrations in mg/L, wells, seepage, ponds, creeks, "
+            "rivers, lakes, or comparison with aquatic-life or drinking-water "
+            "guidelines. Explicit evidence for another medium overrides this.\n"
+
+            "- environment_or_facility_location is where the concern was measured, "
+            "not the suspected source.\n"
+
+            "- Map explicit rivers, creeks, brooks, lakes, and reservoirs to "
+            "'creek or river or lake'; wells or groundwater to "
+            "'groundwater / monitoring well'; seepage or seepage ponds to 'seepage'; "
+            "tailings ponds to 'tailings pond'; waste dumps to "
+            "'waste rock / waste dumps'; and pit lakes to 'pit lake'.\n"
+
+            "- First determine environment_or_facility_location: classify where "
+            "the exact target concern was measured, not the suspected source. "
+            "Then assign source_context based on that environment and its explicit "
+            "relationship to mine influence.\n"
+
+            "- For a creek, river, lake, groundwater or monitoring well, seepage, "
+            "pond inlet, or permitted discharge site, assign a downstream label "
+            "only when the exact target location is explicitly linked to the "
+            "relevant mine source or to mine influence.\n"
+
+            "- Use 'downstream of tailings' only when the exact target location is "
+            "explicitly linked to seepage, drainage, discharge, or water from a "
+            "tailings pond, tailings dam, tailings storage facility, or TSF.\n"
+
+            "- Use 'downstream of waste rock' only when the exact target location is "
+            "explicitly linked to seepage, drainage, or runoff from a waste-rock dump "
+            "or waste-rock facility.\n"
+
+            "- Use 'downstream of unspecified mine influence' only when the exact "
+            "target location is explicitly downstream of or affected by mining, but "
+            "tailings or waste rock is not clearly identified as the source. Also use "
+            "it when several mine sources may contribute. A contaminant trend, "
+            "exceedance, or location within the mine area does not by itself establish "
+            "downstream mine influence.\n"
+
+            "- Use 'upstream of mine influence / reference site' for explicit upstream, "
+            "background, control, or reference sites.\n"
+
+            "- Use 'near mine influence' mainly for an explicitly on-site broad plant "
+            "or pit location where no upstream or downstream relationship applies.\n"
+
+            "- For measurements taken directly inside a tailings pond, waste-rock "
+            "facility, or pit lake, use source_context = 'not applicable' unless the "
+            "concern refers to a separate receiving-environment location. Also use "
+            "'not applicable' for QA/QC and data-quality concerns. If the relationship "
+            "is merely unclear, use 'unknown / needs RAG'.\n"
+
+            "- A month or one-time observation does not establish seasonality. "
+            "Use 'linked to freshet' only when freshet or snowmelt is explicit.\n"
+
+            "- Use a specific year only when it is explicitly linked to the "
+            "target concern. year_chunk alone is not evidence and must not be "
+            "copied by default. Use 'several years' for an explicitly multi-year "
+            "concern such as a trend; otherwise use 'unknown'.\n"
+
+            "- If year_chunk is explicitly written in the chunk and 'the monitoring "
+            "period' clearly refers to that current report year, that year may be used. "
+            "Do not do this for historical, cumulative, or explicitly multi-year trends.\n"
+
+            "- Use exactly the schema keys and exactly one allowed value for "
+            "each categorical field. Return exactly one object.\n"
+
+            "Specific cases: \n"
+
+            "- For mine dust-source sampling, use sample_medium = 'soil / dust', "
+            "environment_or_facility_location = 'broad plant site / pit site', "
+            "and source_context = 'near mine influence'. Do not use the broad plant "
+            "location merely because another type of sample is near the mine.\n"
+
+            "- For QA/QC problems, detection-limit problems, suspected sample "
+            "contamination, or other data-quality limitations, use "
+            "source_context = 'not applicable'.\n"
+
+            "- If the same concern collectively applies to both receiving-environment "
+            "and reference sites and the exact target relationship cannot be separated, "
+            "use source_context = 'unknown / needs RAG' rather than choosing one "
+            "mine-influence relationship.\n"
+        )
+    )
+
+class pass2_signature17(dspy.Signature): # signature14 as basis again as signature15 made the perf worse, edit only a few lines for environment check more strictly. 
+    """
+    Extract details for one contaminant and concern type from one PDF chunk.
+    Do not combine information from different chunks or unrelated concerns.
+    """
+
+    text: str = dspy.InputField(
+        desc="Chunk text from one PDF. Do not combine chunks."
+    )
+
+    year_chunk: int = dspy.InputField(
+        desc=(
+            "Report year. This is metadata only and should not automatically "
+            "be used as year_of_concern."
+        )
+    )
+
+    contaminant: str = dspy.InputField(
+        desc="Target contaminant identified in the chunk."
+    )
+
+    concern_type: str = dspy.InputField(
+        desc="Target concern type associated with the contaminant."
+    )
+
+    mentions_json: str = dspy.OutputField(
+        desc=(
+            "Return ONLY a valid JSON array containing exactly one object. "
+            "No markdown or commentary. Use double quotes only.\n\n"
+
+            "Extract information only for the requested contaminant and "
+            "concern_type.\n\n"
+
+            "Schema with exact keys:\n"
+            "[{\n"
+            '  "measurement_type": '
+            '"<dissolved; total; total and dissolved; unknown; not applicable>",\n'
+
+            '  "sample_medium": '
+            '"<sediment; animal tissue; vegetation / plant tissue; water; '
+            'soil / dust; unknown; not applicable>",\n'
+
+            '  "environment_or_facility_location": '
+            '"<tailings pond; waste rock / waste dumps; '
+            'creek or river or lake; seepage; pond inlet; '
+            'groundwater / monitoring well; permitted discharge site; '
+            'pit lake; broad plant site / pit site; '
+            'unknown / needs RAG; not applicable>",\n'
+
+            '  "source_context": '
+            '"<downstream of tailings; downstream of waste rock; '
+            'downstream of unspecified mine influence; '
+            'upstream of mine influence / reference site; '
+            'near mine influence; away from mine influence; '
+            'unknown / needs RAG; not applicable>",\n'
+
+            '  "seasonality": '
+            '"<linked to freshet; other seasonality; unknown; not applicable>",\n'
+
+            '  "other_seasonality": '
+            '"<describe an explicit recurring seasonal pattern in one sentence; '
+            'otherwise empty>",\n'
+
+            '  "seepage_concentration": '
+            '"<target contaminant seepage concentration with unit; otherwise empty>",\n'
+
+            '  "other_concentration": '
+            '"<target contaminant concentration with unit and location; '
+            'otherwise empty>",\n'
+
+            '  "concern_location_name": '
+            '"<exact location or site name associated with the concern; '
+            'otherwise empty>",\n'
+
+            '  "rag_query_location": '
+            '"<short location-only RAG query using explicit site names, site '
+            'codes, area names, or location descriptors; otherwise empty>",\n'
+
+            '  "year_of_concern": '
+            '"<integer from 1950 to 2026; several years; unknown>",\n'  
+
+            '  "month_of_concern": '
+            '"<one or more months separated by semicolons; unknown>",\n'
+
+            '  "date_details": '
+            '"<date range or temporal explanation; otherwise empty>",\n'
+
+            '  "confidence": <number between 0 and 1>,\n'
+
+            '  "context": "<one short sentence describing the evidence>"\n'
+            "}]\n\n"
+
+            "Important rules:\n"
+
+            "- Do not transfer dates, locations, concentrations, or modifiers "
+            "from another contaminant, concern, site, or event.\n"
+
+            "- Do not use a nearby site heading unless the target contaminant "
+            "and concern clearly belong under that heading. If only a broad "
+            "area or mixed group of sites is given, use "
+            "'unknown / needs RAG' for location and source_context.\n"
+
+            "- For measurement_type, do not assume total or dissolved when "
+            "neither is stated. If the target contaminant is explicitly "
+            "reported as both, use 'total and dissolved'. A modifier such as "
+            "'dissolved' may apply across a contaminant list only when the "
+            "grammar clearly supports it. Do not transfer 'total' or 'dissolved' across punctuation, separate "
+            "sentences, or a new grammatical group of contaminants. Commas "
+            "within one coordinated list do not automatically end the modifier's scope. "
+            "In a coordinated list such as 'total arsenic, chromium, copper, "
+            "manganese, molybdenum, selenium, and uranium, and dissolved aluminum "
+            "and iron', propagate 'total' through the first list until the explicit "
+            "'dissolved' modifier begins the next group.\n"
+            "Use 'unknown' when total versus dissolved would be meaningful for the "
+            "target analyte but the analytical form is not stated. Use 'not applicable' "
+            "only when the distinction is not meaningful for that analyte or sample medium. "
+            "Use 'not applicable' when the parameter name includes sediments, TKN, TSS, total coliform, dissolved oxygen, BOD, nitrate, "
+            "nitrite, ammonia, and sulphate.\n"
+
+            "- For sample_medium, usually use 'water' for water-quality "
+            "monitoring, concentrations in mg/L, wells, seepage, ponds, creeks, "
+            "rivers, lakes, or comparison with aquatic-life or drinking-water "
+            "guidelines. Explicit evidence for another medium overrides this.\n"
+
+            "- environment_or_facility_location is where the concern was measured, "
+            "not the suspected source.\n"
+
+            "- Map explicit rivers, creeks, brooks, lakes, and reservoirs to "
+            "'creek or river or lake'; wells or groundwater to "
+            "'groundwater / monitoring well'; seepage or seepage ponds to 'seepage'; "
+            "tailings ponds to 'tailings pond'; waste dumps to "
+            "'waste rock / waste dumps'; and pit lakes to 'pit lake'.\n"
+
+            "- First determine environment_or_facility_location: classify where "
+            "the exact target concern was measured, not the suspected source. "
+            "Then assign source_context based on that environment and its explicit "
+            "relationship to mine influence.\n"
+
+            "- For a creek, river, lake, groundwater or monitoring well, seepage, "
+            "pond inlet, or permitted discharge site, assign a downstream label "
+            "only when the exact target location is explicitly linked to the "
+            "relevant mine source or to mine influence.\n"
+
+            "- Use 'downstream of tailings' only when the exact target location is "
+            "explicitly linked to seepage, drainage, discharge, or water from a "
+            "tailings pond, tailings dam, tailings storage facility, or TSF.\n"
+
+            "- Use 'downstream of waste rock' only when the exact target location is "
+            "explicitly linked to seepage, drainage, or runoff from a waste-rock dump "
+            "or waste-rock facility.\n"
+
+            "- Use 'downstream of unspecified mine influence' only when the exact "
+            "target location is explicitly downstream of or affected by mining, but "
+            "tailings or waste rock is not clearly identified as the source. Also use "
+            "it when several mine sources may contribute. A contaminant trend, "
+            "exceedance, or location within the mine area does not by itself establish "
+            "downstream mine influence. Use if measurement location is described as 'receiving environment' with no futrher details linking the location to tailings or waste rock as dicussed above.\n"
+
+            "- Use 'upstream of mine influence / reference site' for explicit upstream, "
+            "background, control, or reference sites.\n"
+
+            "- Use 'near mine influence' mainly for an explicitly on-site broad plant "
+            "or pit location where no upstream or downstream relationship applies.\n"
+
+            "- For measurements taken directly inside a tailings pond, waste-rock "
+            "facility, or pit lake, use source_context = 'not applicable' unless the "
+            "concern refers to a separate receiving-environment location. Also use "
+            "'not applicable' for QA/QC and data-quality concerns. If the relationship "
+            "is merely unclear, use 'unknown / needs RAG'.\n"
+
+            "- A month or one-time observation does not establish seasonality. "
+            "Use 'linked to freshet' only when freshet or snowmelt is explicit.\n"
+
+            "- Use a specific year only when it is explicitly linked to the "
+            "target concern. year_chunk alone is not evidence and must not be "
+            "copied by default. Use 'several years' for an explicitly multi-year "
+            "concern such as a trend; otherwise use 'unknown'.\n"
+
+            "- If year_chunk is explicitly written in the chunk and 'the monitoring "
+            "period' clearly refers to that current report year, that year may be used. "
+            "Do not do this for historical, cumulative, or explicitly multi-year trends.\n"
+
+            "- Use exactly the schema keys and exactly one allowed value for "
+            "each categorical field. Return exactly one object.\n"
+
+            "Specific cases: \n"
+
+            "- For mine dust-source sampling, use sample_medium = 'soil / dust', "
+            "environment_or_facility_location = 'broad plant site / pit site', "
+            "and source_context = 'near mine influence'. Do not use the broad plant "
+            "location merely because another type of sample is near the mine.\n"
+
+            "- For QA/QC problems, detection-limit problems, suspected sample "
+            "contamination, or other data-quality limitations, use "
+            "source_context = 'not applicable'.\n"
+
+            "- If the same concern collectively applies to both receiving-environment "
+            "and reference sites and the exact target relationship cannot be separated, "
+            "use source_context = 'unknown / needs RAG' rather than choosing one "
+            "mine-influence relationship.\n"
+        )
+    )
+
+
 ############################ PASS 2 RAG #######################################
 
 class UpdateLocationWithRAG1(dspy.Signature):
@@ -2877,6 +3677,545 @@ class UpdateLocationWithRAG5(dspy.Signature):
         )
     )
 
+class UpdateLocationWithRAG6(dspy.Signature):
+    """
+    Review the measurement environment and its relationship to mine influence.
+
+    Use the original chunk to identify the exact target concern and location.
+    Use retrieved context only to clarify that same location. Do not transfer
+    information from nearby or unrelated sites.
+
+    Determine the measurement environment first.
+
+    Source-context rules:
+    - Use "downstream of tailings" only when the exact target location is
+      explicitly linked to water, seepage, drainage, or discharge from a
+      tailings pond, tailings dam, tailings storage facility, or TSF.
+    - Use "downstream of waste rock" only when the exact target location is
+      explicitly linked to seepage, drainage, or runoff from waste rock.
+    - Use "downstream of unspecified mine influence" when the target location
+      is downstream of or affected by mining, but tailings or waste rock is
+      not clearly established as the source.
+    - Also use "downstream of unspecified mine influence" when several mine
+      sources may contribute.
+    - Use "upstream of mine influence / reference site" only for an explicit
+      upstream, background, control, or reference location.
+    - Use "near mine influence" mainly for an explicitly on-site plant or pit
+      location where no upstream or downstream relationship applies.
+    - Use "not applicable" when the concern is measured inside the source
+      facility itself, or when source context genuinely does not apply.
+    - If evidence is insufficient, conflicting, or refers to mixed locations,
+      use "unknown / needs RAG".
+    """
+
+    contaminant: str = dspy.InputField(
+        desc="Target contaminant."
+    )
+
+    concern_type: str = dspy.InputField(
+        desc="Target concern type."
+    )
+
+    original_chunk: str = dspy.InputField(
+        desc=(
+            "Original text containing the target concern. Use it to identify "
+            "the exact concern and location being classified."
+        )
+    )
+
+    location_query: str = dspy.InputField(
+        desc=(
+            "Exact target location name, area name, or monitoring-site code."
+        )
+    )
+
+    retrieved_context: str = dspy.InputField(
+        desc=(
+            "Retrieved text that may clarify the target location. Use only "
+            "evidence clearly referring to the same target location. Ignore "
+            "nearby or unrelated locations."
+        )
+    )
+
+    current_environment: str = dspy.InputField(
+        desc=(
+            "Current Pass 2 environment classification. Review it using the "
+            "original chunk and retrieved context."
+        )
+    )
+
+    current_source_context: str = dspy.InputField(
+        desc=(
+            "Current Pass 2 source-context classification. Review it using "
+            "the original chunk and retrieved context."
+        )
+    )
+
+    environment_or_facility_location: str = dspy.OutputField(
+        desc=(
+            "Return exactly one: tailings pond; "
+            "waste rock / waste dumps; "
+            "creek or river or lake; "
+            "seepage; "
+            "pond inlet; "
+            "groundwater / monitoring well; "
+            "permitted discharge site; "
+            "pit lake; "
+            "broad plant site / pit site; "
+            "unknown / needs RAG; "
+            "not applicable"
+        )
+    )
+
+    source_context: str = dspy.OutputField(
+        desc=(
+            "Return exactly one: downstream of tailings; "
+            "downstream of waste rock; "
+            "downstream of unspecified mine influence; "
+            "upstream of mine influence / reference site; "
+            "near mine influence; "
+            "away from mine influence; "
+            "unknown / needs RAG; "
+            "not applicable"
+        )
+    )
+
+    reasoning: str = dspy.OutputField(
+        desc=(
+            "In one or two short sentences, explain why the selected "
+            "environment and source context were chosen. Refer only to "
+            "evidence for the exact target location. State whether the "
+            "location is explicitly linked to tailings, waste rock, general "
+            "mine influence, or no clearly identified source."
+        )
+    )
+
+class UpdateLocationWithRAG7(dspy.Signature):
+    """
+    Review the measurement environment and its relationship to mine influence.
+
+    Use the original chunk to identify the exact target concern and location.
+    Use retrieved context only when it clearly refers to the exact same target
+    location. Do not transfer information from nearby, similarly named, mixed,
+    or unrelated locations.
+
+    Source-context rules:
+
+    - First determine environment_or_facility_location: classify where the
+      exact target concern was measured, not the suspected source. Then assign
+      source_context based on that environment and its explicit relationship
+      to mine influence.
+
+    - For a creek, river, lake, groundwater or monitoring well, seepage,
+      pond inlet, or permitted discharge site, assign a downstream label
+      only when the exact target location is explicitly linked to the
+      relevant mine source or to mine influence.
+
+    - Use "downstream of tailings" only when the exact target location is
+      explicitly linked to seepage, drainage, discharge, or water from a
+      tailings pond, tailings dam, tailings storage facility, or TSF.
+
+    - Use "downstream of waste rock" only when the exact target location is
+      explicitly linked to seepage, drainage, or runoff from a waste-rock
+      dump or waste-rock facility.
+
+    - Use "downstream of unspecified mine influence" only when the exact
+      target location is explicitly downstream of or affected by mining, but
+      tailings or waste rock is not clearly identified as the source. Also use
+      it when several mine sources may contribute. A contaminant trend,
+      exceedance, or location within the mine area does not by itself establish
+      downstream mine influence.
+
+    - Use "upstream of mine influence / reference site" for explicit upstream,
+      background, control, or reference sites.
+
+    - Use "near mine influence" mainly for an explicitly on-site broad plant
+      or pit location where no upstream or downstream relationship applies.
+
+    - For measurements taken directly inside a tailings pond, waste-rock
+      facility, or pit lake, use source_context = "not applicable" unless the
+      concern refers to a separate receiving-environment location. Also use
+      "not applicable" for QA/QC and data-quality concerns. If the relationship
+      is merely unclear, use "unknown / needs RAG".
+    """
+
+    contaminant: str = dspy.InputField(
+        desc="Target contaminant."
+    )
+
+    concern_type: str = dspy.InputField(
+        desc="Target concern type."
+    )
+
+    original_chunk: str = dspy.InputField(
+        desc=(
+            "Original text containing the target concern. Use it to identify "
+            "the exact concern and exact target location being classified."
+        )
+    )
+
+    location_query: str = dspy.InputField(
+        desc=(
+            "Exact target location name, area name, or monitoring-site code."
+        )
+    )
+
+    retrieved_context: str = dspy.InputField(
+        desc=(
+            "Retrieved text that may clarify the exact target location. Use "
+            "only evidence clearly referring to that same location. Ignore "
+            "nearby, similarly named, mixed, or unrelated locations."
+        )
+    )
+
+    current_environment: str = dspy.InputField(
+        desc=(
+            "Current Pass 2 environment classification. Review it using the "
+            "original chunk and retrieved context."
+        )
+    )
+
+    current_source_context: str = dspy.InputField(
+        desc=(
+            "Current Pass 2 source-context classification. Review it only "
+            "after determining the environment of the exact target location."
+        )
+    )
+
+    environment_or_facility_location: str = dspy.OutputField(
+        desc=(
+            "First classify where the exact target concern was measured. "
+            "Return exactly one: tailings pond; "
+            "waste rock / waste dumps; "
+            "creek or river or lake; "
+            "seepage; "
+            "pond inlet; "
+            "groundwater / monitoring well; "
+            "permitted discharge site; "
+            "pit lake; "
+            "broad plant site / pit site; "
+            "unknown / needs RAG; "
+            "not applicable"
+        )
+    )
+
+    source_context: str = dspy.OutputField(
+        desc=(
+            "After determining environment_or_facility_location, classify the "
+            "explicit relationship between that exact measurement location "
+            "and mine influence. Return exactly one: "
+            "downstream of tailings; "
+            "downstream of waste rock; "
+            "downstream of unspecified mine influence; "
+            "upstream of mine influence / reference site; "
+            "near mine influence; "
+            "away from mine influence; "
+            "unknown / needs RAG; "
+            "not applicable"
+        )
+    )
+
+    reasoning: str = dspy.OutputField(
+        desc=(
+            "In one or two short sentences, first identify the environment "
+            "of the exact target location, then explain the explicit evidence "
+            "for source_context. State whether the location is linked to "
+            "tailings, waste rock, unspecified mine influence, an upstream or "
+            "reference relationship, or no clearly established relationship."
+        )
+    )
+
+class UpdateLocationWithRAG8(dspy.Signature):
+    """
+    Review the measurement environment and its relationship to mine influence.
+
+    Use the original chunk to identify the exact target concern and location.
+    Use retrieved context only when it clearly refers to the exact same target
+    location. Do not transfer information from nearby, similarly named, mixed,
+    or unrelated locations.
+
+    Environment and source-context rules:
+
+    - environment_or_facility_location is where the concern was measured,
+      not the suspected source.
+
+    - Map explicit rivers, creeks, brooks, lakes, and reservoirs to
+      'creek or river or lake'; wells or groundwater to
+      'groundwater / monitoring well'; seepage or seepage ponds to 'seepage';
+      tailings ponds to 'tailings pond'; waste dumps to
+      'waste rock / waste dumps'; and pit lakes to 'pit lake'.
+
+    - First determine environment_or_facility_location: classify where
+      the exact target concern was measured, not the suspected source.
+      Then assign source_context based on that environment and its explicit
+      relationship to mine influence.
+
+    - For a creek, river, lake, groundwater or monitoring well, seepage,
+      pond inlet, or permitted discharge site, assign a downstream label
+      only when the exact target location is explicitly linked to the
+      relevant mine source or to mine influence.
+
+    - Use 'downstream of tailings' only when the exact target location is
+      explicitly linked to seepage, drainage, discharge, or water from a
+      tailings pond, tailings dam, tailings storage facility, or TSF.
+
+    - Use 'downstream of waste rock' only when the exact target location is
+      explicitly linked to seepage, drainage, or runoff from a waste-rock dump
+      or waste-rock facility.
+
+    - Use 'downstream of unspecified mine influence' only when the exact
+      target location is explicitly downstream of or affected by mining, but
+      tailings or waste rock is not clearly identified as the source. Also use
+      it when several mine sources may contribute. A contaminant trend,
+      exceedance, or location within the mine area does not by itself establish
+      downstream mine influence. downstream mine influence.
+
+    - Use 'upstream of mine influence / reference site' for explicit upstream,
+      background, control, or reference sites.
+
+    - Use 'near mine influence' mainly for an explicitly on-site broad plant
+      or pit location where no upstream or downstream relationship applies.
+
+    - Use 'not applicable' for measurements inside the source facility itself
+      or for QA/QC and data-quality concerns. If the relationship is merely
+      unclear, use 'unknown / needs RAG'.
+
+    - For QA/QC problems, detection-limit problems, suspected sample
+      contamination, or other data-quality limitations, use
+      source_context = 'not applicable'.
+
+    - If the same concern collectively applies to both receiving-environment
+      and reference sites and the exact target relationship cannot be separated,
+      use source_context = 'unknown / needs RAG' rather than choosing one
+      mine-influence relationship.
+    """
+
+    contaminant: str = dspy.InputField(
+        desc="Target contaminant."
+    )
+
+    concern_type: str = dspy.InputField(
+        desc="Target concern type."
+    )
+
+    original_chunk: str = dspy.InputField(
+        desc=(
+            "Original text containing the target concern. Use it to identify "
+            "the exact concern and exact target location being classified."
+        )
+    )
+
+    location_query: str = dspy.InputField(
+        desc=(
+            "Exact target location name, area name, or monitoring-site code."
+        )
+    )
+
+    retrieved_context: str = dspy.InputField(
+        desc=(
+            "Retrieved text that may clarify the exact target location. Use "
+            "only evidence clearly referring to that same location. Ignore "
+            "nearby, similarly named, mixed, or unrelated locations."
+        )
+    )
+
+    current_environment: str = dspy.InputField(
+        desc=(
+            "Current Pass 2 environment_or_facility_location classification. "
+            "Review it using the original chunk and retrieved context."
+        )
+    )
+
+    current_source_context: str = dspy.InputField(
+        desc=(
+            "Current Pass 2 source_context classification. Review it only "
+            "after determining environment_or_facility_location."
+        )
+    )
+
+    environment_or_facility_location: str = dspy.OutputField(
+        desc=(
+            "Return exactly one: tailings pond; "
+            "waste rock / waste dumps; "
+            "creek or river or lake; "
+            "seepage; "
+            "pond inlet; "
+            "groundwater / monitoring well; "
+            "permitted discharge site; "
+            "pit lake; "
+            "broad plant site / pit site; "
+            "unknown / needs RAG; "
+            "not applicable"
+        )
+    )
+
+    source_context: str = dspy.OutputField(
+        desc=(
+            "Return exactly one: downstream of tailings; "
+            "downstream of waste rock; "
+            "downstream of unspecified mine influence; "
+            "upstream of mine influence / reference site; "
+            "near mine influence; "
+            "away from mine influence; "
+            "unknown / needs RAG; "
+            "not applicable"
+        )
+    )
+
+    reasoning: str = dspy.OutputField(
+        desc=(
+            "In one or two short sentences, first identify where the exact "
+            "target concern was measured. Then explain the explicit evidence "
+            "supporting source_context. Do not infer downstream mine influence "
+            "from a contaminant trend, exceedance, or mine-area location alone."
+        )
+    )
+
+class UpdateLocationWithRAG9(dspy.Signature):
+    """
+    Review the measurement environment and its relationship to mine influence.
+
+    Use the original chunk to identify the exact target concern and location.
+    Use retrieved context only when it clearly refers to the exact same target
+    location. Do not transfer information from nearby, similarly named, mixed,
+    or unrelated locations.
+
+    Environment and source-context rules:
+
+    - environment_or_facility_location is where the concern was measured,
+      not the suspected source.
+
+    - Map explicit rivers, creeks, brooks, lakes, and reservoirs to
+      'creek or river or lake'; wells or groundwater to
+      'groundwater / monitoring well'; seepage or seepage ponds to 'seepage';
+      tailings ponds to 'tailings pond'; waste dumps to
+      'waste rock / waste dumps'; and pit lakes to 'pit lake'.
+
+    - First determine environment_or_facility_location: classify where
+      the exact target concern was measured, not the suspected source.
+      Then assign source_context based on that environment and its explicit
+      relationship to mine influence.
+
+    - For a creek, river, lake, groundwater or monitoring well, seepage,
+      pond inlet, or permitted discharge site, assign a downstream label
+      only when the exact target location is explicitly linked to the
+      relevant mine source or to mine influence.
+
+    - Use 'downstream of tailings' only when the exact target location is
+      explicitly linked to seepage, drainage, discharge, or water from a
+      tailings pond, tailings dam, tailings storage facility, or TSF.
+
+    - Use 'downstream of waste rock' only when the exact target location is
+      explicitly linked to seepage, drainage, or runoff from a waste-rock dump
+      or waste-rock facility.
+
+    - Use 'downstream of unspecified mine influence' only when the exact
+      target location is explicitly downstream of or affected by mining, but
+      tailings or waste rock is not clearly identified as the source. Also use
+      it when several mine sources may contribute. A contaminant trend,
+      exceedance, or location within the mine area does not by itself establish
+      downstream mine influence. downstream mine influence. Use if measurement location is described as 'receiving environment' with no futrher details linking the location to tailings or waste rock as dicussed above.
+
+    - Use 'upstream of mine influence / reference site' for explicit upstream,
+      background, control, or reference sites.
+
+    - Use 'near mine influence' mainly for an explicitly on-site broad plant
+      or pit location where no upstream or downstream relationship applies.
+
+    - Use 'not applicable' for measurements inside the source facility itself
+      or for QA/QC and data-quality concerns. If the relationship is merely
+      unclear, use 'unknown / needs RAG'.
+
+    - For QA/QC problems, detection-limit problems, suspected sample
+      contamination, or other data-quality limitations, use
+      source_context = 'not applicable'.
+
+    - If the same concern collectively applies to both receiving-environment
+      and reference sites and the exact target relationship cannot be separated,
+      use source_context = 'unknown / needs RAG' rather than choosing one
+      mine-influence relationship.
+    """
+
+    contaminant: str = dspy.InputField(
+        desc="Target contaminant."
+    )
+
+    concern_type: str = dspy.InputField(
+        desc="Target concern type."
+    )
+
+    original_chunk: str = dspy.InputField(
+        desc=(
+            "Original text containing the target concern. Use it to identify "
+            "the exact concern and exact target location being classified."
+        )
+    )
+
+    location_query: str = dspy.InputField(
+        desc=(
+            "Exact target location name, area name, or monitoring-site code."
+        )
+    )
+
+    retrieved_context: str = dspy.InputField(
+        desc=(
+            "Retrieved text that may clarify the exact target location. Use "
+            "only evidence clearly referring to that same location. Ignore "
+            "nearby, similarly named, mixed, or unrelated locations."
+        )
+    )
+
+    current_environment: str = dspy.InputField(
+        desc=(
+            "Current Pass 2 environment_or_facility_location classification. "
+            "Review it using the original chunk and retrieved context."
+        )
+    )
+
+    current_source_context: str = dspy.InputField(
+        desc=(
+            "Current Pass 2 source_context classification. Review it only "
+            "after determining environment_or_facility_location."
+        )
+    )
+
+    environment_or_facility_location: str = dspy.OutputField(
+        desc=(
+            "Return exactly one: tailings pond; "
+            "waste rock / waste dumps; "
+            "creek or river or lake; "
+            "seepage; "
+            "pond inlet; "
+            "groundwater / monitoring well; "
+            "permitted discharge site; "
+            "pit lake; "
+            "broad plant site / pit site; "
+            "unknown / needs RAG; "
+            "not applicable"
+        )
+    )
+
+    source_context: str = dspy.OutputField(
+        desc=(
+            "Return exactly one: downstream of tailings; "
+            "downstream of waste rock; "
+            "downstream of unspecified mine influence; "
+            "upstream of mine influence / reference site; "
+            "near mine influence; "
+            "away from mine influence; "
+            "unknown / needs RAG; "
+            "not applicable"
+        )
+    )
+
+    reasoning: str = dspy.OutputField(
+        desc=(
+            "In one or two short sentences, first identify where the exact "
+            "target concern was measured. Then explain the explicit evidence "
+            "supporting source_context. Do not infer downstream mine influence "
+            "from a contaminant trend, exceedance, or mine-area location alone."
+        )
+    )
 
 ######################### PASS 3 #########################
 

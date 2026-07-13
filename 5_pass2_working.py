@@ -9,7 +9,7 @@ import dspy
 import pandas as pd
 from dotenv import load_dotenv
 
-from DSPySignaturesOptimal_Adapted import pass2_signature13
+from DSPySignaturesOptimal_Adapted import pass2_signature17
 from Small_helper_functions import loads_array_robust
 
 
@@ -19,16 +19,27 @@ from Small_helper_functions import loads_array_robust
 
 REPO_DIR = Path(__file__).resolve().parent
 
+# INPUT_JSON = (
+#     REPO_DIR
+#     / "Model_dev_eval"
+#     / "Pass_2"
+#     / "split_sets"
+#     / "2026_07_13_updated"
+#     / "train.json"
+# )
+
+# OUTPUT_DIR = REPO_DIR / "outputs" / "pass2_train"
+
 INPUT_JSON = (
     REPO_DIR
     / "Model_dev_eval"
     / "Pass_2"
     / "split_sets"
-    / "2026_07_03_updated"
-    / "train.json"
+    / "2026_07_13_grouped_clean"
+    / "dev.json"
 )
 
-OUTPUT_DIR = REPO_DIR / "outputs" / "pass2_train"
+OUTPUT_DIR = REPO_DIR / "outputs" / "pass2_dev"
 
 MODEL = "openai/openai/gpt-oss-120b:together"
 MAX_TOKENS = 4000
@@ -200,7 +211,7 @@ dspy.configure(
     cache=False,
 )
 
-predictor = dspy.Predict(pass2_signature13)
+predictor = dspy.Predict(pass2_signature17)
 
 
 # =========================================================
@@ -352,7 +363,7 @@ with results_pkl.open("wb") as file:
             "errors": errors,
             "input_json": str(INPUT_JSON),
             "model": MODEL,
-            "signature": pass2_signature13.__name__,
+            "signature": pass2_signature17.__name__,
             "max_tokens": MAX_TOKENS,
             "temperature": TEMPERATURE,
         },
