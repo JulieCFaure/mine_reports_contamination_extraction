@@ -1,4 +1,6 @@
 import dspy
+from typing import Optional
+from pydantic import BaseModel, Field
 
 # identified optimal signatures, adapted for final concern type catergories list
 
@@ -4255,3 +4257,338 @@ class TailingsProduction(dspy.Signature):
     evidence: str = dspy.OutputField(desc="ONE full sentence or table entry copied verbatim that contains the tailings ratio, production factor, or tailings production value. Empty string if none.")
     confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
     reasoning: str = dspy.OutputField(desc="One short sentence explaining the decision.")
+
+
+######################### PASS 3 MORE SIMPLE AND MORE PRECISE #########################
+
+# pass 3a
+class OreThroughput2(dspy.Signature):
+    """Detect and extract ore throughput estimate value if explicitly stated in the chunk as measure of weight per measure of time (e.g., kton/year).    Ore throughput means the rate of ore processed, milled, treated, or fed
+    to the processing plant."""
+    text: str = dspy.InputField(desc="Chunk text from ONE PDF. Do NOT combine chunks.")
+
+    value_verbatim: str = dspy.OutputField(desc="Ore throughput value exactly as written (include number + units). Return empty string if not explicitly stated.")
+    number_only: Optional[float] = dspy.OutputField(desc="Ore throughput number only. Do not include any unit, and dcoument the corresponding unit in the field unit_only. Return null if not explicitly stated.")
+    unit_only: str = dspy.OutputField(desc="Ore throughput unit. Return empty string if not explicitly stated.")
+    year: Optional[int] = dspy.OutputField(desc="Year of measurement, if explicitely mentioned in the chunk. Return null if not explicitly stated.")
+    #value_ktons_yr: str = dspy.OutputField(desc="Ore throughput value in ktonnes/year, or thousand metric tonnes per year. Convert the value if needed.")
+    evidence: str = dspy.OutputField(desc="ONE full sentence or table entry copied verbatim that contains the throughput value. Empty string if none.")
+    confidence: float = dspy.OutputField(desc="Confidence in [0,1].")
+    reasoning: str = dspy.OutputField(desc="One short sentence explaining the decision.")
+
+############ pass 3a, adding option for several years ##################
+class OreThroughputRecord(BaseModel):
+
+    area: str = Field(
+        description=(
+            "Mine, pit, or area associated with the ore throughput value. "
+            "Return empty string if not explicitly stated."
+        )
+    )
+
+    material: str = Field(
+        description=(
+            "Material or throughput category exactly as written, such as "
+            "'Ore to Mill' or 'Stockpile Ore to Mill'."
+        )
+    )
+
+    planned_vs_actual: bool = Field(
+        description=(
+            "Return true if the value is most likely planned or forecasted, false if most likely actual or reported production. " \
+            "Use table titles, headings, surrounding text, and comparison between the value year and report year provided as input."
+        )
+    )
+
+    value_verbatim: str = Field(
+        description=(
+            "Ore throughput value exactly as written (include number + units). "
+            "Return empty string if not explicitly stated."
+        )
+    )
+
+    number_only: float = Field(
+        description=(
+            "Ore throughput number only. Do not include any unit, and document "
+            "the corresponding unit in the field unit_only."
+        )
+    )
+
+    unit_only: str = Field(
+        description="Ore throughput unit."
+    )
+
+    year: int = Field(
+        description=(
+            "Year of measurement, if explicitly mentioned in the chunk."
+        )
+    )
+
+    evidence: str = Field(
+        description=(
+            "ONE full sentence or table entry copied verbatim that contains "
+            "the throughput value. Empty string if none."
+        )
+    )
+
+    confidence: float = Field(
+        description="Confidence in [0,1]."
+    )
+
+    reasoning: str = Field(
+        description="One short sentence explaining the decision."
+    )
+
+
+class OreThroughput2(dspy.Signature):
+    """
+    Detect and extract ore throughput estimate value if explicitly stated
+    in the chunk as measure of weight per year (e.g., kton/year).
+
+    Ore throughput means the rate of ore processed, milled, treated, or fed
+    to the processing plant.
+
+    Return one record for each explicitly stated annual ore throughput value.
+    Do not return multi-year totals or cells containing no value.
+    """
+    report_year: int = dspy.InputField(
+        desc="Year of the technical report. Use it to help infer whether values are planned or actual."
+    )
+
+    text: str = dspy.InputField(
+        desc="Chunk text from ONE PDF. Do NOT combine chunks."
+    )
+
+    records: list[OreThroughputRecord] = dspy.OutputField(
+        desc=(
+            "All ore throughput values explicitly stated in the chunk. "
+            "Return one record per value and year. Return [] if none."
+        )
+    )
+
+################## PASS 3b waste rock production #################
+
+class WasteRockProdRecord(BaseModel):
+
+    area: str = Field(
+        description=(
+            "Waste rock disposal location, or general area associated with the location of the waste rock disposal value. "
+            "Return empty string if not explicitly stated."
+        )
+    )
+
+    # material: str = Field(
+    #     description=(
+    #         "Material or throughput category exactly as written, such as "
+    #         "'Ore to Mill' or 'Stockpile Ore to Mill'."
+    #     )
+    # )
+
+    planned_vs_actual: bool = Field(
+        description=(
+            "Return true if the value is most likely planned or forecasted, false if most likely actual or reported production. " \
+            "Use table titles, headings, surrounding text, and comparison between the value year and report year provided as input."
+        )
+    )
+
+    value_verbatim: str = Field(
+        description=(
+            "Waste rock production value exactly as written (include number + units). "
+            "Return empty string if not explicitly stated."
+        )
+    )
+
+    number_only: float = Field(
+        description=(
+            "Waste rock production or disposal number only. Do not include any unit, and document "
+            "the corresponding unit in the field unit_only."
+        )
+    )
+
+    unit_only: str = Field(
+        description="Waste rock production or disposal unit."
+    )
+
+    year: int = Field(
+        description=(
+            "Year of measurement, if explicitly mentioned in the chunk."
+        )
+    )
+
+    evidence: str = Field(
+        description=(
+            "ONE full sentence or table entry copied verbatim that contains "
+            "the waste rock production value. Empty string if none."
+        )
+    )
+
+    confidence: float = Field(
+        description="Confidence in [0,1]."
+    )
+
+    reasoning: str = Field(
+        description="One short sentence explaining the decision."
+    )
+
+
+class WRProduction(dspy.Signature):
+    """
+    Detect and extract waste rock production values if explicitly stated
+    in the chunk as a measure of weight over a year
+    (e.g., tonnes/year or kt reported by year).
+
+    Waste rock production or disposal means the quantity of waste rock
+    generated, mined, removed, or sent to waste rock dumps at the mine.
+
+    Return one record for each explicitly stated annual waste rock production value.
+    Do not return multi-year totals or cells containing no value.
+    """
+    report_year: int = dspy.InputField(
+        desc="Year of the technical report. Use it to help infer whether values are planned or actual."
+    )
+
+    text: str = dspy.InputField(
+        desc="Chunk text from ONE PDF. Do NOT combine chunks."
+    )
+
+    records: list[WasteRockProdRecord] = dspy.OutputField(
+        desc=(
+            "All waste rock production values explicitly stated in the chunk. "
+            "Return one record per value and year. Return [] if none."
+        )
+    )
+
+
+#################### PASS 3b again: being more strict, looking for total only 
+
+class WRProduction2(dspy.Signature):
+    """
+    Detect and extract waste rock production values if explicitly stated
+    in the chunk as a measure of weight over a year
+    (e.g., tonnes/year or kt reported by year).
+
+    Waste rock production or disposal means the quantity of waste rock
+    generated, mined, removed, or sent to waste rock dumps at the mine.
+
+    Return one record for each explicitly stated annual waste rock production value.
+    Do not return multi-year totals or cells containing no value.
+
+    Important rule: only report total value at the specific mine, and omit any values of disposal to a specific area.
+    """
+    report_year: int = dspy.InputField(
+        desc="Year of the technical report. Use it to help infer whether values are planned or actual."
+    )
+
+    text: str = dspy.InputField(
+        desc="Chunk text from ONE PDF. Do NOT combine chunks."
+    )
+
+    records: list[WasteRockProdRecord] = dspy.OutputField(
+        desc=(
+            "All waste rock production values explicitly stated in the chunk. "
+            "Return one record per value and year. Return [] if none."
+        )
+    )
+
+
+
+
+
+
+
+
+
+
+################## PASS 3? tailings production #################
+
+class TailingsProdRecord(BaseModel):
+
+    area: str = Field(
+        description=(
+            "Tailings disposal location, or general area associated with the location of the tailings disposal value. "
+            "Return empty string if not explicitly stated."
+        )
+    )
+
+    # material: str = Field(
+    #     description=(
+    #         "Material or throughput category exactly as written, such as "
+    #         "'Ore to Mill' or 'Stockpile Ore to Mill'."
+    #     )
+    # )
+
+    planned_vs_actual: bool = Field(
+        description=(
+            "Return true if the value is most likely planned or forecasted, false if most likely actual or reported production. " \
+            "Use table titles, headings, surrounding text, and comparison between the value year and report year provided as input."
+        )
+    )
+
+    value_verbatim: str = Field(
+        description=(
+            "Tailings production value exactly as written (include number + units). "
+            "Return empty string if not explicitly stated."
+        )
+    )
+
+    number_only: float = Field(
+        description=(
+            "Tailings production or disposal number only. Do not include any unit, and document "
+            "the corresponding unit in the field unit_only."
+        )
+    )
+
+    unit_only: str = Field(
+        description="Tailings production or disposal unit."
+    )
+
+    year: int = Field(
+        description=(
+            "Year of measurement, if explicitly mentioned in the chunk."
+        )
+    )
+
+    evidence: str = Field(
+        description=(
+            "ONE full sentence or table entry copied verbatim that contains "
+            "the tailings production value. Empty string if none."
+        )
+    )
+
+    confidence: float = Field(
+        description="Confidence in [0,1]."
+    )
+
+    reasoning: str = Field(
+        description="One short sentence explaining the decision."
+    )
+
+
+class TailingsProduction2(dspy.Signature):
+    """
+    Detect and extract tailings production values if explicitly stated
+    in the chunk as a measure of weight over a year
+    (e.g., tonnes/year or kt reported by year).
+
+    Tailings production or disposal means the quantity of tailings
+    generated, mined, removed, or sent to tailings storage facilities at the mine.
+
+    Return one record for each explicitly stated annual tailings production value.
+    Do not return multi-year totals or cells containing no value.
+
+    Important rule: only report total value at the specific mine, and omit any values of disposal to a specific area.
+    """
+    report_year: int = dspy.InputField(
+        desc="Year of the technical report. Use it to help infer whether values are planned or actual."
+    )
+
+    text: str = dspy.InputField(
+        desc="Chunk text from ONE PDF. Do NOT combine chunks."
+    )
+
+    records: list[TailingsProdRecord] = dspy.OutputField(
+        desc=(
+            "All tailings production values explicitly stated in the chunk. "
+            "Return one record per value and year. Return [] if none."
+        )
+    )
