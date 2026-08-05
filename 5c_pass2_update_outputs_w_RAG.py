@@ -14,26 +14,66 @@ from DSPySignaturesOptimal_Adapted import UpdateLocationWithRAG9
 # Paths and settings
 # =========================================================
 
+# REPO_DIR = Path(__file__).resolve().parent
+
+# INPUT_CSV = (
+#     REPO_DIR
+#     / "outputs"
+#     / "pass2_dev"
+#     / "pass2_results.csv"
+# )
+
+# OUTPUT_CSV = (
+#     REPO_DIR
+#     / "outputs"
+#     / "pass2_dev"
+#     / "pass2_results_afterRAG.csv"
+# )
+
+# INDEX_DIR = REPO_DIR / "faiss_hvc_all_index"
+
 REPO_DIR = Path(__file__).resolve().parent
 
-INPUT_CSV = (
-    REPO_DIR
-    / "outputs"
-    / "pass2_dev"
-    / "pass2_results.csv"
+INPUT_CSV = Path(
+    os.environ.get(
+        "RAG_INPUT_CSV",
+        REPO_DIR
+        / "outputs"
+        / "pass2_batch"
+        / "hvc_all"
+        / "pass2_results.csv",
+    )
 )
 
-OUTPUT_CSV = (
-    REPO_DIR
-    / "outputs"
-    / "pass2_dev"
-    / "pass2_results_afterRAG.csv"
+OUTPUT_CSV = Path(
+    os.environ.get(
+        "RAG_OUTPUT_CSV",
+        REPO_DIR
+        / "outputs"
+        / "pass2_batch"
+        / "hvc_all"
+        / "pass2_results_afterRAG.csv",
+    )
 )
 
-INDEX_DIR = REPO_DIR / "faiss_hvc_all_index"
+INDEX_DIR = Path(
+    os.environ.get(
+        "RAG_INDEX_DIR",
+        REPO_DIR
+        / "faiss_indexes"
+        / "faiss_hvc_all_index",
+    )
+)
+
+K = int(
+    os.environ.get(
+        "RAG_K",
+        "50",
+    )
+)
 
 # Keep this unchanged while comparing prompt/taxonomy changes.
-K = 20
+# K = 50
 
 
 # =========================================================

@@ -30,16 +30,38 @@ REPO_DIR = Path(__file__).resolve().parent
 
 # OUTPUT_DIR = REPO_DIR / "outputs" / "pass2_train"
 
-INPUT_JSON = (
-    REPO_DIR
-    / "Model_dev_eval"
-    / "Pass_2"
-    / "split_sets"
-    / "2026_07_13_grouped_clean"
-    / "dev.json"
+# INPUT_JSON = (
+#     REPO_DIR
+#     / "Model_dev_eval"
+#     / "Pass_2"
+#     / "split_sets"
+#     / "2026_07_13_grouped_clean"
+#     / "dev.json"
+# )
+
+# OUTPUT_DIR = REPO_DIR / "outputs" / "pass2_dev"
+
+INPUT_FILE = Path(
+    os.environ.get(
+        "PASS2_INPUT_FILE",
+        REPO_DIR
+        / "outputs"
+        / "pass1_batch"
+        / "hvc_all"
+        / "pass1_gptoss6"
+        / "pass1_consolidated_results.csv",
+    )
 )
 
-OUTPUT_DIR = REPO_DIR / "outputs" / "pass2_dev"
+OUTPUT_DIR = Path(
+    os.environ.get(
+        "PASS2_OUTPUT_DIR",
+        REPO_DIR
+        / "outputs"
+        / "pass2_batch"
+        / "hvc_all",
+    )
+)
 
 MODEL = "openai/openai/gpt-oss-120b:together"
 MAX_TOKENS = 4000
@@ -80,6 +102,49 @@ def load_json(path: Path) -> list[dict[str, Any]]:
 
     return data
 
+def load_tasks(path: Path) -> list[dict[str, Any]]:
+    """
+    Load either a Label Studio JSON file or a Pass 1 results CSV.
+    """
+
+    if not path.exists():
+        raise FileNotFoundError(f"Input file not found: {path}")
+
+    if path.suffix.casefold() == ".json":
+        return load_json(path)
+
+    if path.suffix.casefold() == ".csv":
+        df = pd.read_csv(path).fillna("")
+
+        required_columns = {
+            "chunk_id",
+            "pdf_name",
+            "text",
+            "contaminant",
+            "concern_type",
+        }
+
+        missing_columns = required_columns - set(df.columns)
+
+        if missing_columns:
+            raise ValueError(
+                "Pass 1 CSV is missing required columns: "
+                + ", ".join(sorted(missing_columns))
+            )
+
+        tasks = []
+
+        for row_id, row in df.iterrows():
+            tasks.append({
+                "id": row_id,
+                "data": row.to_dict(),
+            })
+
+        return tasks
+
+    raise ValueError(
+        f"Unsupported input type: {path.suffix}"
+    )
 
 def get_report_year(data: dict[str, Any]) -> int:
     """
@@ -218,13 +283,13 @@ predictor = dspy.Predict(pass2_signature17)
 # Run Pass 2
 # =========================================================
 
-tasks = load_json(INPUT_JSON)
+tasks = load_tasks(INPUT_FILE)
 
 results = []
 errors = []
 
 print(f"Loaded {len(tasks)} tasks from:")
-print(INPUT_JSON)
+print(INPUT_FILE)
 
 for row_id, task in enumerate(tasks):
     data = task.get("data", {})
@@ -361,7 +426,7 @@ with results_pkl.open("wb") as file:
         {
             "results_df": results_df,
             "errors": errors,
-            "input_json": str(INPUT_JSON),
+            "input_file": str(INPUT_FILE),
             "model": MODEL,
             "signature": pass2_signature17.__name__,
             "max_tokens": MAX_TOKENS,
