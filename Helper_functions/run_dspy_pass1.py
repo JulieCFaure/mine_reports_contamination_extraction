@@ -9,6 +9,7 @@ import random
 import importlib
 import numpy as np
 import pandas as pd
+import csv
 
 from dotenv import load_dotenv
 import dspy
@@ -134,6 +135,11 @@ def run_pass1_from_saved_faiss(
     results_pkl = os.path.join(output_dir, "pass1_results.pkl")
     errors_json = os.path.join(output_dir, "pass1_errors.json")
 
+    chunk_audit_jsonl = os.path.join(
+        output_dir,
+        "pass1_chunk_audit.jsonl"
+    )
+
     # =========================
     # 4. Load saved FAISS retriever
     # =========================
@@ -180,6 +186,7 @@ def run_pass1_from_saved_faiss(
 
     dfs_p1 = []
     errors = []
+    chunk_audit = []
 
     for chunk_id, doc in enumerate(docs_dedup):
         try:
@@ -195,12 +202,39 @@ def run_pass1_from_saved_faiss(
             except TypeError:
                 res = prog(text=txt)
 
+            # NEW: preserve the original model output
+            raw_mentions = getattr(res, "mentions_json", None)
+
             mentions = loads_array_robust(
-                getattr(res, "mentions_json", None),
+                raw_mentions,
                 default=[]
             )
 
             df = pd.DataFrame(mentions)
+
+            # NEW: save an audit record for every successfully processed chunk
+            chunk_audit.append(
+                {
+                    "chunk_id": chunk_id,
+                    "pdf_name": pdf_name,
+                    "year_pdf": year_pdf,
+                    "status": (
+                        "records_found"
+                        if not df.empty and "contaminant" in df.columns
+                        else "no_records"
+                    ),
+                    "n_mentions": len(mentions),
+                    "raw_model_output": (
+                        None if raw_mentions is None else str(raw_mentions)
+                    ),
+                    "text_preview": txt[:500],
+                    "error": None,
+                }
+            )
+
+            
+            if chunk_id % 100 == 0:
+                print(f"Processed chunk {chunk_id}/{len(docs_dedup)}")
 
             if df.empty or "contaminant" not in df.columns:
                 continue
@@ -230,14 +264,38 @@ def run_pass1_from_saved_faiss(
 
             dfs_p1.append(df)
 
-            if chunk_id % 100 == 0:
-                print(f"Processed chunk {chunk_id}/{len(docs_dedup)}")
 
         except Exception as e:
+            # NEW: also record failed chunks in the audit
+            chunk_audit.append(
+                {
+                    "chunk_id": chunk_id,
+                    "pdf_name": os.path.basename(
+                        (getattr(doc, "metadata", {}) or {}).get(
+                            "source", "unknown.pdf"
+                        )
+                    ),
+                    "year_pdf": (
+                        getattr(doc, "metadata", {}) or {}
+                    ).get("year", None),
+                    "status": "error",
+                    "n_mentions": 0,
+                    "raw_model_output": None,
+                    "text_preview": (
+                        getattr(doc, "page_content", "") or ""
+                    )[:500],
+                    "error": str(e),
+                }
+            )
+
             errors.append(
                 {
                     "chunk_id": chunk_id,
-                    "pdf_name": os.path.basename((getattr(doc, "metadata", {}) or {}).get("source", "unknown.pdf")),
+                    "pdf_name": os.path.basename(
+                        (getattr(doc, "metadata", {}) or {}).get(
+                            "source", "unknown.pdf"
+                        )
+                    ),
                     "error": str(e),
                 }
             )
@@ -250,6 +308,7 @@ def run_pass1_from_saved_faiss(
             "pdf_name",
             "year_pdf",
             "chunk_id",
+            "text",
             "contaminant",
             "concern_type",
             "evidence",
@@ -257,8 +316,6 @@ def run_pass1_from_saved_faiss(
             "confidence",
         ]
     )
-
-    df_all.to_csv(results_csv, index=False)
 
     with open(results_pkl, "wb") as f:
         pickle.dump(
@@ -278,14 +335,28 @@ def run_pass1_from_saved_faiss(
             f,
         )
 
+
+    df_all.to_csv(
+        results_csv,
+        index=False,
+        quoting=csv.QUOTE_MINIMAL,
+        doublequote=True,
+        escapechar="\\",
+    )
+
     with open(errors_json, "w", encoding="utf-8") as f:
         json.dump(errors, f, ensure_ascii=False, indent=2)
+
+    with open(chunk_audit_jsonl, "w", encoding="utf-8") as f:
+        for record in chunk_audit:
+            f.write(json.dumps(record, ensure_ascii=False) + "\n")
 
     print("\nDone.")
     print("Saved CSV:", results_csv)
     print("Saved PKL:", results_pkl)
     print("Rows in results:", len(df_all))
     print("Errors:", len(errors))
+    print("Saved chunk audit:", chunk_audit_jsonl)
 
     return {
         "results_df": df_all,
