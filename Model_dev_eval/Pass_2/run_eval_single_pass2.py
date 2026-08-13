@@ -12,7 +12,7 @@ from sklearn.metrics import (
 # Configuration
 # =========================================================
 
-DATA_SPLIT = "dev"
+DATA_SPLIT = "test"
 
 # Print precision, recall, and F1 for each individual class.
 PRINT_PER_CLASS_SCORES = True
@@ -37,7 +37,7 @@ PREDICTIONS_CSV = (
     REPO_DIR
     / "outputs"
     / f"pass2_{DATA_SPLIT}"
-    / "pass2_results_afterRAG.csv"    # pass2_results.csv   # pass2_results_afterRAG.csv
+    / "pass2_results.csv"    # pass2_results.csv   # pass2_results_afterRAG.csv
 )
 
 
