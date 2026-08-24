@@ -15,13 +15,13 @@ OLD_SPLIT_DIR = BASE_DIR / "split_sets" / "2026_04_20"
 UPDATED_JSON = (
     BASE_DIR
     / "labeled_sets"
-    / "2026_07_13_HVC_Pass2_Labeled.json"
+    / "2026_08_21_HVC_Pass2_Labeled.json"
 )
 
 NEW_SPLIT_DIR = (
     BASE_DIR
     / "split_sets"
-    / "2026_07_13_grouped_clean"
+    / "2026_08_21"
 )
 
 DEV_TARGET = 48
