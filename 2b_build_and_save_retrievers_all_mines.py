@@ -7,11 +7,11 @@ from Helper_functions.build_and_save_retriever import build_and_save_retriever
 
 search_kwargs = 3500
 
-data_root = Path("./Data/BC_Mines")
+data_root = Path("./Data/Australia_Mines")
 index_root = Path("./faiss_indexes")
 index_root.mkdir(parents=True, exist_ok=True)
 
-summary_path = index_root / "bc_faiss_build_summary.csv"
+summary_path = index_root / "australia_faiss_build_summary.csv"
 
 summary = []
 
