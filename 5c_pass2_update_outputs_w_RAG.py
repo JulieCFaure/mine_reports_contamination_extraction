@@ -80,16 +80,16 @@ K = int(
 # Allowed labels
 # =========================================================
 
+
 ALLOWED_ENVIRONMENT = {
-    "tailings pond",
-    "waste rock / waste dumps",
     "creek or river or lake",
-    "seepage",
-    "pond inlet",
     "groundwater / monitoring well",
+    "seepage",
+    "tailings facility",
+    "waste rock / waste dumps",
+    "pit",
     "permitted discharge site",
-    "pit lake",
-    "broad plant site / pit site",
+    "broad mine site / plant site",
     "unknown / needs RAG",
     "not applicable",
 }
@@ -97,6 +97,7 @@ ALLOWED_ENVIRONMENT = {
 ALLOWED_SOURCE_CONTEXT = {
     "downstream of tailings",
     "downstream of waste rock",
+    "downstream of both tailings and waste rock",
     "downstream of unspecified mine influence",
     "upstream of mine influence / reference site",
     "near mine influence",
@@ -104,6 +105,7 @@ ALLOWED_SOURCE_CONTEXT = {
     "unknown / needs RAG",
     "not applicable",
 }
+
 
 ENVIRONMENT_LOOKUP = {
     label.casefold(): label
@@ -114,7 +116,6 @@ SOURCE_CONTEXT_LOOKUP = {
     label.casefold(): label
     for label in ALLOWED_SOURCE_CONTEXT
 }
-
 
 # =========================================================
 # Helpers

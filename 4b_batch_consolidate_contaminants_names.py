@@ -5,7 +5,7 @@ import pandas as pd
 
 ROOT = Path("/home/EAWAG/faurejul/GWF_NLP_Code")
 
-PASS1_ROOT = ROOT / "outputs" / "pass1_batch"
+PASS1_ROOT = ROOT / "outputs" / "pass1_batch" / "Cadia"
 RUN_NAME = "pass1_gptoss6"
 
 INPUT_NAME = "pass1_results.csv"
@@ -49,7 +49,8 @@ def clean_contaminant(x):
 
 
 def main():
-    files = sorted(PASS1_ROOT.glob(f"*/{RUN_NAME}/{INPUT_NAME}"))
+    files = sorted(PASS1_ROOT.glob(f"{RUN_NAME}/{INPUT_NAME}"))
+    #files = sorted(PASS1_ROOT.glob(f"*/{RUN_NAME}/{INPUT_NAME}"))
 
     if not files:
         raise FileNotFoundError(
