@@ -9,7 +9,7 @@ import dspy
 import pandas as pd
 from dotenv import load_dotenv
 
-from DSPySignaturesOptimal_Adapted import pass2_signature17
+from DSPySignaturesOptimal_Adapted import pass2_signature20
 from Small_helper_functions import loads_array_robust
 
 
@@ -276,7 +276,7 @@ dspy.configure(
     cache=False,
 )
 
-predictor = dspy.Predict(pass2_signature17)
+predictor = dspy.Predict(pass2_signature20)
 
 
 # =========================================================
@@ -428,7 +428,7 @@ with results_pkl.open("wb") as file:
             "errors": errors,
             "input_file": str(INPUT_FILE),
             "model": MODEL,
-            "signature": pass2_signature17.__name__,
+            "signature": pass2_signature20.__name__,
             "max_tokens": MAX_TOKENS,
             "temperature": TEMPERATURE,
         },

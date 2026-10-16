@@ -11,6 +11,8 @@ INDEX_ROOT="$REPO/faiss_indexes"
 
 RUN_NAME="pass1_gptoss6"
 
+K=100
+
 cd "$REPO" || exit 1
 
 shopt -s nullglob
@@ -35,60 +37,40 @@ do
     echo "Output: $OUTPUT_DIR"
     echo "=================================================="
 
-    if [[ ! -f "$INDEX_DIR/index.faiss" ]]; then
-        echo "SKIPPING: index.faiss not found."
-        continue
-    fi
-
-    if [[ ! -f "$INDEX_DIR/index.pkl" ]]; then
-        echo "SKIPPING: index.pkl not found."
+    if [[ ! -f "$INDEX_DIR/index.faiss" ||
+          ! -f "$INDEX_DIR/index.pkl" ]]; then
+        echo "SKIPPING: FAISS index files missing."
         continue
     fi
 
     mkdir -p "$OUTPUT_DIR"
 
-    # --------------------------------------------------
-    # Base Pass 2
-    # --------------------------------------------------
+    # Always rerun base Pass 2.
+    echo "Running base Pass 2; replacing existing outputs..."
 
-    if [[ -f "$PASS2_CSV" ]]; then
-        echo "Pass 2 already exists. Skipping base Pass 2."
-    else
-        echo "Running base Pass 2..."
-
-        PASS2_INPUT_FILE="$PASS1_CSV" \
-        PASS2_OUTPUT_DIR="$OUTPUT_DIR" \
-        "$PYTHON" "$REPO/5_pass2_working.py"
-
-        if [[ ! -f "$PASS2_CSV" ]]; then
-            echo "ERROR: Pass 2 output was not created."
-            continue
-        fi
+    if ! PASS2_INPUT_FILE="$PASS1_CSV" \
+         PASS2_OUTPUT_DIR="$OUTPUT_DIR" \
+         "$PYTHON" -u "$REPO/5_pass2_working.py"
+    then
+        echo "ERROR: Base Pass 2 process failed for $MINE_NAME."
+        continue
     fi
 
-    # --------------------------------------------------
-    # RAG
-    # --------------------------------------------------
+    # Always rerun RAG after base Pass 2 finishes.
+    echo "Running RAG; replacing existing output..."
 
-    if [[ -f "$RAG_CSV" ]]; then
-        echo "RAG output already exists. Skipping RAG."
-    else
-        echo "Running RAG..."
-
-        RAG_INPUT_CSV="$PASS2_CSV" \
-        RAG_OUTPUT_CSV="$RAG_CSV" \
-        RAG_INDEX_DIR="$INDEX_DIR" \
-        RAG_K="20" \
-        "$PYTHON" "$REPO/5c_pass2_update_outputs_w_RAG.py"
-
-        if [[ ! -f "$RAG_CSV" ]]; then
-            echo "ERROR: RAG output was not created."
-            continue
-        fi
+    if ! RAG_INPUT_CSV="$PASS2_CSV" \
+         RAG_OUTPUT_CSV="$RAG_CSV" \
+         RAG_INDEX_DIR="$INDEX_DIR" \
+         RAG_K="$K" \
+         "$PYTHON" -u "$REPO/5c_pass2_update_outputs_w_RAG.py"
+    then
+        echo "ERROR: RAG process failed for $MINE_NAME."
+        continue
     fi
 
-    echo "Completed: $MINE_NAME"
+    echo "Finished both scripts for: $MINE_NAME"
 done
 
 echo
-echo "All available mines processed."
+echo "Batch loop finished. Check logs for errors."

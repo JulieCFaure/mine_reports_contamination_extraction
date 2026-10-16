@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 from langchain_community.embeddings import HuggingFaceBgeEmbeddings
 from langchain_community.vectorstores import FAISS
 
-from DSPySignaturesOptimal_Adapted import UpdateLocationWithRAG9
+from DSPySignaturesOptimal_Adapted import UpdateLocationWithRAG11
 
 
 # =========================================================
@@ -167,45 +167,14 @@ def canonical_source_context(value):
     )
 
 
+def is_unknown(value):
+    return clean(value).casefold() in {
+        "", "unknown", "unknown / needs rag"
+    }
+
+
 def needs_rag_review(environment, source_context):
-    """
-    Run RAG when:
-
-    1. The environment is unknown, blank, or not applicable.
-    2. The source context is unknown, blank, or not applicable.
-    3. Pass 2 assigned any downstream class that should be verified.
-
-    Legacy downstream labels are included so older Pass 2 output can
-    still be converted to the simplified taxonomy.
-    """
-
-    environment = clean(environment).casefold()
-    source_context = clean(source_context).casefold()
-
-    uncertain_environment = environment in {
-        "",
-        "unknown",
-        "unknown / needs rag",
-        "not applicable",
-    }
-
-    source_needs_review = source_context in {
-        "",
-        "unknown",
-        "unknown / needs rag",
-        "not applicable",
-
-        # Current downstream labels.
-        "downstream of tailings",
-        "downstream of waste rock",
-        "downstream of unspecified mine influence",
-
-        # Legacy downstream labels.
-        "downstream of both tailings and waste rock",
-        "downstream of pit lake",
-    }
-
-    return uncertain_environment or source_needs_review
+    return is_unknown(environment) or is_unknown(source_context)
 
 
 # =========================================================
@@ -239,7 +208,7 @@ dspy.configure(
 )
 
 predictor = dspy.Predict(
-    UpdateLocationWithRAG9
+    UpdateLocationWithRAG11
 )
 
 
@@ -414,25 +383,28 @@ for index, row in df.iterrows():
         # Validate outputs
         # -------------------------------------------------
 
-        proposed_environment = canonical_environment(
-            raw_environment
+        update_environment = is_unknown(current_environment)
+        update_source = is_unknown(current_source)
+
+        proposed_environment = (
+            canonical_environment(raw_environment)
+            if update_environment
+            else current_environment
         )
 
-        proposed_source = canonical_source_context(
-            raw_source
+        proposed_source = (
+            canonical_source_context(raw_source)
+            if update_source
+            else current_source
         )
 
         invalid_fields = []
 
         if not proposed_environment:
-            invalid_fields.append(
-                "environment"
-            )
+            invalid_fields.append("environment")
 
         if not proposed_source:
-            invalid_fields.append(
-                "source_context"
-            )
+            invalid_fields.append("source_context")
 
         if invalid_fields:
             df.at[
@@ -451,7 +423,7 @@ for index, row in df.iterrows():
             continue
 
         # -------------------------------------------------
-        # Update both linked fields together
+        # Apply refinements while preserving resolved fields
         # -------------------------------------------------
 
         df.at[
