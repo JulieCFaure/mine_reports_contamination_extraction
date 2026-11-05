@@ -133,6 +133,12 @@ CONTAMINANT_ALIASES = {
     "fixed dust fall": "fixed dustfall",
     "suspended solid": "suspended solids",
     "suspended particulates": "suspended particulate",
+    "acid-soluble sulphate sulphur": "acid-soluble sulphate-sulphur",
+    "dust fallout": "dustfall",
+    "dustfall deposition": "dustfall",
+    "fine particulate": "fine particulate matter",
+    "inorganic dustfall particulate matter": "dustfall inorganic particulate",
+    "inorganic particulate dustfall": "dustfall inorganic particulate",
 }
 
 # These labels need source-text review; retain them, do not drop or guess.
@@ -162,7 +168,7 @@ def norm(x):
     return clean(x).lower()
 
 
-def clean_contaminant(x):
+def clean_contaminant(x): #this is a bit more aggressive than the one in 4b_batch_consolidate_contaminants_names.py so we have a coean final dataset.
     """Normalize names; retain original source values in the compiled table."""
     x = unicodedata.normalize("NFKC", clean(x)).lower()
     x = re.sub(r"[‐‑‒–—−]", "-", x)
@@ -174,6 +180,12 @@ def clean_contaminant(x):
         ("sulfur", "sulphur"), ("aluminum", "aluminium"),
         ("cyano bacteria", "cyanobacteria"),
         ("e. coli", "escherichia coli"), ("e coli", "escherichia coli"),
+        ("naphtalene", "naphthalene"),
+        ("napthalene", "naphthalene"),
+        ("methl", "methyl"),
+        ("metals", "metal"),
+        ("tss", "suspended solids"),
+
     ]:
         x = x.replace(old, new)
     x = re.sub(r"\s+", " ", x).strip()
@@ -805,6 +817,52 @@ occurrences = pd.concat(occ_frames, ignore_index=True) if occ_frames else pd.Dat
 if not occurrences.empty:
     occurrences.insert(0, "occurrence_id", range(1, len(occurrences) + 1))
 
+# Validate categorical labels before building summaries.
+allowed = {
+    "sample_medium": {
+        "water", "sediment", "animal tissue", "vegetation / plant tissue",
+        "soil / dust", "solid rock / material", "unknown", "not applicable",
+    },
+    "environment_clean": {
+        "creek or river or lake", "groundwater / monitoring well",
+        "seepage", "tailings facility", "waste rock / waste dumps",
+        "pit", "permitted discharge site", "broad mine site / plant site",
+        "unknown / needs RAG", "not applicable",
+    },
+    "source_context_clean": {
+        "downstream of tailings", "downstream of waste rock",
+        "downstream of both tailings and waste rock",
+        "downstream of unspecified mine influence",
+        "upstream of mine influence / reference site",
+        "near mine influence", "away from mine influence",
+        "unknown / needs RAG", "not applicable",
+    },
+    "seasonality_clean": {
+        "linked to freshet", "other seasonality", "unknown", "not applicable",
+    },
+}
+
+if not occurrences.empty:
+    for column, classes in allowed.items():
+        original = occurrences[column].fillna("").astype(str)
+        values = original.str.strip().str.lower()
+
+        if column == "sample_medium":
+            values = values.replace({"soil": "soil / dust"})
+
+        unknown = (
+            "unknown / needs RAG"
+            if column in {"environment_clean", "source_context_clean"}
+            else "unknown"
+        )
+
+        # Match valid labels regardless of capitalization.
+        canonical = {label.lower(): label for label in classes}
+        cleaned = values.map(canonical).fillna(unknown)
+        cleaned = cleaned.where(values.ne(""), "")
+
+        occurrences[column] = cleaned
+        print(f"{column}: {(original != cleaned).sum()} values cleaned")
 
 # ==================================================
 # 5. Build mine summary fields for map

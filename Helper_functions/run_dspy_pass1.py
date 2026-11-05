@@ -151,7 +151,7 @@ def run_pass1_from_saved_faiss(
         allow_dangerous_deserialization=True
     )
 
-    search_kwargs = min(vs.index.ntotal // 2, 3500)
+    search_kwargs = min(vs.index.ntotal // 2, search_kwargs)
 
     retriever = vs.as_retriever(
         search_type="similarity",

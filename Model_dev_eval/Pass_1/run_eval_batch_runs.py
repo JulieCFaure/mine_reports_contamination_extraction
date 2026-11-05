@@ -22,12 +22,12 @@ load_dotenv()
 # -----------------------------
 # set to evaluate on
 # -----------------------------
-DATA_PATH = "Model_dev_eval/Pass_1/split_sets/2026_03_25b/dev.json"
+DATA_PATH = "Model_dev_eval/Pass_1/HVC_split_sets/2026_03_25b/train.json"
 
 # -----------------------------
 # output folder
 # -----------------------------
-OUTDIR = "Model_dev_eval/Pass_1/Performance_results/batch_runs_test_all"
+OUTDIR = "Model_dev_eval/Pass_1/HVC_Performance_results/batch_runs/train"
 os.makedirs(OUTDIR, exist_ok=True)
 
 # -----------------------------
@@ -48,10 +48,10 @@ os.makedirs(OUTDIR, exist_ok=True)
 
 # uncomment below for testing
 SIG_MAP = {
-    "sgn_ollama1": ContaminantMentions_ollama,
-    "sgn_ollama2": ContaminantMentions_ollama2,
-    "sgn_ollama3": ContaminantMentions_ollama3,
-    "sgn_qwen": ContaminantMentions_Qwen,
+    # "sgn_ollama1": ContaminantMentions_ollama,
+    # "sgn_ollama2": ContaminantMentions_ollama2,
+    # "sgn_ollama3": ContaminantMentions_ollama3,
+    # "sgn_qwen": ContaminantMentions_Qwen,
     "sgn_gpt_oss_1": ContaminantMentions_gpt_oss_1,
     "sgn_gpt_oss_2": ContaminantMentions_gpt_oss_2,
     "sgn_gpt_oss_3": ContaminantMentions_gpt_oss_3,
@@ -66,14 +66,14 @@ SIG_MAP = {
 hf_key = os.environ["HUGGINGFACE_API_KEY"]
 
 LM_CONFIGS = {
-    "gptoss120b_together_3000t": dspy.LM(
-        model="openai/openai/gpt-oss-120b:together",
-        model_type="chat",
-        temperature=0.0,
-        max_tokens=3000,
-        api_base="https://router.huggingface.co/v1",
-        api_key=hf_key,
-    ),
+    # "gptoss120b_together_3000t": dspy.LM(
+    #     model="openai/openai/gpt-oss-120b:together",
+    #     model_type="chat",
+    #     temperature=0.0,
+    #     max_tokens=3000,
+    #     api_base="https://router.huggingface.co/v1",
+    #     api_key=hf_key,
+    # ),
     "gptoss120b_together_4000t": dspy.LM(
         model="openai/openai/gpt-oss-120b:together",
         model_type="chat",
@@ -82,14 +82,14 @@ LM_CONFIGS = {
         api_base="https://router.huggingface.co/v1",
         api_key=hf_key,
     ),
-    "Qwentogether": dspy.LM(
-        model="openai/Qwen/Qwen2.5-7B-Instruct:together",
-        model_type="chat",
-        temperature=0.0,
-        max_tokens=2500,
-        api_base="https://router.huggingface.co/v1",
-        api_key=hf_key,
-    ),
+    # "Qwentogether": dspy.LM(
+    #     model="openai/Qwen/Qwen2.5-7B-Instruct:together",
+    #     model_type="chat",
+    #     temperature=0.0,
+    #     max_tokens=2500,
+    #     api_base="https://router.huggingface.co/v1",
+    #     api_key=hf_key,
+    # ),
 }
 
 # -----------------------------

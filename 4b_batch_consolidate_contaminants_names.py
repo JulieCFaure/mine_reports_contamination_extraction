@@ -42,8 +42,9 @@ def clean_contaminant(x):
     x = re.sub(r"\bphosphates\b", "phosphate", x)
 
     # Clean punctuation/spaces
-    x = re.sub(r"[,;:]+$", "", x)
+    # Normalize whitespace, then remove trailing commas/semicolons/colons.
     x = re.sub(r"\s+", " ", x).strip()
+    x = re.sub(r"[,;:]+$", "", x).strip()
 
     return x
 

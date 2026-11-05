@@ -10,7 +10,7 @@ load_dotenv()
 
 ############# input path to set we want to evaluate performance on
 # load set
-test_tasks = load_tasks("Model_dev_eval/Pass_1/split_sets/2026_03_16/test.json")
+test_tasks = load_tasks("Model_dev_eval/Pass_1/HVC_split_sets/2026_03_25b/test.json")
 
 ##############
 
@@ -83,10 +83,10 @@ print({
 print(df.head(20))
 print(df_pred.head())
 
-df.to_csv("Model_dev_eval/Pass_1/Performance_results/train_df.csv", index=False)
-df_pred.to_csv("Model_dev_eval/Pass_1/Performance_results/train_df_pred.csv", index=False)
+df.to_csv("Model_dev_eval/Pass_1/HVC_Performance_results/test_df.csv", index=False)
+df_pred.to_csv("Model_dev_eval/Pass_1/HVC_Performance_results/test_df_pred.csv", index=False)
 
-with open("Model_dev_eval/Pass_1/Performance_results/train_metrics.json", "w", encoding="utf-8") as f:
+with open("Model_dev_eval/Pass_1/HVC_Performance_results/test_metrics.json", "w", encoding="utf-8") as f:
     json.dump(metrics, f, ensure_ascii=False, indent=2)
 
 print("done")
