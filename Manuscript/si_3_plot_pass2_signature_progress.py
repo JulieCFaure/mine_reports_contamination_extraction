@@ -18,7 +18,7 @@ import pandas as pd
 from sklearn.metrics import accuracy_score, precision_recall_fscore_support
 
 
-BASE_DIR = Path(__file__).resolve().parent
+BASE_DIR = Path(__file__).resolve().parents[1] / "Model_dev_eval" / "Pass_2"
 RESULTS_DIR = BASE_DIR / "Performance_results" / "train_iterative_runs"
 RAG_RESULTS_DIR = BASE_DIR / "Performance_results" / "train_iterative_RAG_runs"
 SPLITS_DIR = BASE_DIR / "HVC_split_sets"
