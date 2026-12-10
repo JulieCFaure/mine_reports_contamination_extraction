@@ -9,10 +9,10 @@ import pandas as pd
 # Config
 # =========================================================
 
-ROOT = Path("/home/EAWAG/faurejul/GWF_NLP_Code")
+ROOT = Path(__file__).resolve().parent.parent.parent
 sys.path.append(str(ROOT))
 
-from consolidate_contaminants_names import clean_contaminant
+from Helper_functions.consolidate_contaminants_names import clean_contaminant
 
 
 RUN_NAME_FOR_TABLE = "pass1_gptoss6"

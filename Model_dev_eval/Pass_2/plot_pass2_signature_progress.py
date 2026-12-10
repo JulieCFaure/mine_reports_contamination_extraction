@@ -21,7 +21,7 @@ from sklearn.metrics import accuracy_score, precision_recall_fscore_support
 BASE_DIR = Path(__file__).resolve().parent
 RESULTS_DIR = BASE_DIR / "Performance_results" / "train_iterative_runs"
 RAG_RESULTS_DIR = BASE_DIR / "Performance_results" / "train_iterative_RAG_runs"
-SPLITS_DIR = BASE_DIR / "split_sets"
+SPLITS_DIR = BASE_DIR / "HVC_split_sets"
 
 # One result file and its corresponding gold file for each saved iteration.
 # Please verify the four dated groupings against your experiment notes.

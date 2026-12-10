@@ -1,16 +1,3 @@
-# To run from the repository root:
-#
-# cd ~/GWF_NLP_Code
-#
-# nohup /home/EAWAG/faurejul/.conda/envs/GWF_NLP/bin/python \
-# Model_dev_eval/Pass_2/run_eval_batch_runs.py \
-# > Model_dev_eval/Pass_2/run_eval_batch_runs.log 2>&1 &
-#
-# To check whether it is running:
-#
-# ps -fu $USER | grep run_eval_batch_runs.py
-
-
 import os
 
 import dspy
@@ -24,7 +11,7 @@ from eval_function import evaluate_signature
 # signatures has a different filename.
 #
 # Do not include ".py" in the module name.
-from DSPySignaturesOptimal_Adapted import (
+from Helper_functions.DSPySignaturesOptimal_Adapted import (
     pass2_signature6,
     pass2_signature7,
     pass2_signature8,

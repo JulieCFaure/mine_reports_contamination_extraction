@@ -7,8 +7,8 @@ def load_tasks(path):
         return json.load(f)
 
 ######## inputs
-out_dir = Path("Model_dev_eval/Pass_2/split_sets/2026_04_20")
-new_full = load_tasks("Model_dev_eval/Pass_2/labeled_sets/2026_04_20_HVC_Pass2_Labeled.json")
+out_dir = Path("Model_dev_eval/Pass_2/HVC_split_sets/2026_04_20")
+new_full = load_tasks("Model_dev_eval/Pass_2/HVC_labeled_sets/2026_04_20_HVC_Pass2_Labeled.json")
 #############
 
 random.seed(42)

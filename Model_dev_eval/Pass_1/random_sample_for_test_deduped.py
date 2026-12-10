@@ -7,7 +7,7 @@ import re
 
 
 # Settings
-ROOT = Path("/home/EAWAG/faurejul/GWF_NLP_Code")
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 INPUT_PKL = (
     ROOT / "outputs" / "pass1_batch" / "Cadia"

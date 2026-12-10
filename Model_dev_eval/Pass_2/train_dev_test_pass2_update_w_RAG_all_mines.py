@@ -13,12 +13,12 @@ from langchain_community.vectorstores import FAISS
 # Paths and settings
 # =========================
 
-ROOT = Path("/home/EAWAG/faurejul/GWF_NLP_Code")
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 # Allow imports from the repository root.
 sys.path.insert(0, str(ROOT))
 
-from DSPySignaturesOptimal_Adapted import UpdateLocationWithRAG11
+from Helper_functions.DSPySignaturesOptimal_Adapted import UpdateLocationWithRAG11
 
 INPUT_CSV = Path(os.environ.get(
     "RAG_INPUT_CSV",

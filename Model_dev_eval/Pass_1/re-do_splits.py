@@ -6,14 +6,14 @@ def load_tasks(path):
         return json.load(f)
 
 ######## inputs
-out_dir = Path("Model_dev_eval/Pass_1/split_sets/2026_03_25b")
-new_full = load_tasks("Model_dev_eval/Pass_1/labeled_sets/2026_03_25b_HVC_Pass1_Labeled.json")
+out_dir = Path("Model_dev_eval/Pass_1/HVC_split_sets/2026_03_25b")
+new_full = load_tasks("Model_dev_eval/Pass_1/HVC_labeled_sets/2026_03_25b_HVC_Pass1_Labeled.json")
 
 #############
 
-old_train = load_tasks("Model_dev_eval/Pass_1/split_sets/2026_03_12/train.json")
-old_dev   = load_tasks("Model_dev_eval/Pass_1/split_sets/2026_03_12/dev.json")
-old_test  = load_tasks("Model_dev_eval/Pass_1/split_sets/2026_03_12/test.json")
+old_train = load_tasks("Model_dev_eval/Pass_1/HVC_split_sets/2026_03_12/train.json")
+old_dev   = load_tasks("Model_dev_eval/Pass_1/HVC_split_sets/2026_03_12/dev.json")
+old_test  = load_tasks("Model_dev_eval/Pass_1/HVC_split_sets/2026_03_12/test.json")
 
 out_dir.mkdir(parents=True, exist_ok=True)
 

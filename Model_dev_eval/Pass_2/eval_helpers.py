@@ -13,7 +13,7 @@ from sklearn.metrics import (
     precision_recall_fscore_support,
 )
 
-from Small_helper_functions import loads_array_robust
+from Helper_functions.Small_helper_functions import loads_array_robust
 
 
 # =========================================================

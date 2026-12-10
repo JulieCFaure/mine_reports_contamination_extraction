@@ -8,7 +8,7 @@ import pandas as pd
 # Settings
 # =========================
 
-ROOT = Path("/home/EAWAG/faurejul/GWF_NLP_Code")
+ROOT = Path(__file__).resolve().parent.parent.parent
 
 PASS1_ROOT = ROOT / "outputs" / "pass1_batch"
 RUN_NAME = "pass1_gptoss6"

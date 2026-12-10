@@ -9,15 +9,15 @@ import dspy
 import pandas as pd
 from dotenv import load_dotenv
 
-from DSPySignaturesOptimal_Adapted import pass2_signature20
-from Small_helper_functions import loads_array_robust
+from Helper_functions.DSPySignaturesOptimal_Adapted import pass2_signature20
+from Helper_functions.Small_helper_functions import loads_array_robust
 
 
 # =========================================================
 # Configuration
 # =========================================================
 
-REPO_DIR = Path("/home/EAWAG/faurejul/GWF_NLP_Code")
+REPO_DIR = Path(__file__).resolve().parent.parent.parent
 SCRIPT_DIR = REPO_DIR / "Model_dev_eval" / "Pass_2"
 
 INPUT_FILE = Path(os.environ.get(

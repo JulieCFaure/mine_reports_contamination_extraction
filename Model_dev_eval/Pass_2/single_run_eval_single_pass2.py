@@ -28,7 +28,7 @@ MODEL_EVAL_DIR = REPO_DIR / "Model_dev_eval" / "Pass_2" / "Performance_results"
 
 GOLD_JSON = (
     BASE_DIR
-    / "split_sets"
+    / "HVC_split_sets"
     / "2026_08_25"
     / f"{DATA_SPLIT}.json"
 )

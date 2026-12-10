@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 from langchain_community.embeddings import HuggingFaceBgeEmbeddings
 from langchain_community.vectorstores import FAISS
 
-from DSPySignaturesOptimal_Adapted import UpdateLocationWithRAG11
+from Helper_functions.DSPySignaturesOptimal_Adapted import UpdateLocationWithRAG11
 
 
 # =========================================================

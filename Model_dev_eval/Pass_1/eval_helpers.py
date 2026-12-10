@@ -5,7 +5,7 @@ import json
 import re
 import numpy as np
 import pandas as pd
-from Small_helper_functions import loads_array_robust
+from Helper_functions.Small_helper_functions import loads_array_robust
 
 
 def load_tasks(path):
