@@ -1,6 +1,6 @@
-# Extracting water-quality concerns from British Columbia mine reports
+# Extracting water-quality concerns from mine reports
 
-This repository contains the code used to identify and characterize water-quality concerns reported in mine monitoring documents. It includes the extraction pipeline, model evaluation scripts, and analyses used to produce the manuscript figures and tables. Developing and testing was performed on British Columbia (Canada) mines, and the Cadia mine (Austraia).
+This repository contains the code used to identify and characterize water-quality concerns reported in mine monitoring documents. It includes the extraction pipeline, model evaluation scripts, and analyses used to produce the manuscript figures and tables. Development and testing was performed on British Columbia (Canada) mines, and the Cadia mine (Australia). It is possible to use this pipeline with other datasets (see manuscript).
 
 Each extracted record represents a contaminant mention in a report. Several mentions can describe the same concern, so record counts reflect how often a concern was reported.
 
@@ -38,6 +38,10 @@ The [Manuscript/](Manuscript/) folder contains the scripts used to produce the m
 | [Model_dev_eval/Pass_1/](Model_dev_eval/Pass_1/) | Sampling, dataset splits, and evaluation of contaminant identification |
 | [Model_dev_eval/Pass_2/](Model_dev_eval/Pass_2/) | Sampling, dataset splits, and evaluation of contaminant characterization |
 | [Helper_functions/](Helper_functions/) | Shared functions for retrieval, extraction, and scoring, along with the DSPy signatures that define the extraction tasks |
+
+### Manually annotated evaluation datasets
+
+The [Pass 1](Model_dev_eval/Pass_1/) and [Pass 2](Model_dev_eval/Pass_2/) folders contain the manually annotated datasets for contaminant identification and characterization, respectively. They include the Highland Valley Copper training, development, and test splits, as well as the all-BC-mines and Cadia test sets. The manual annotation dictionary explains the labels used in these datasets.
 
 ## Citation
 
