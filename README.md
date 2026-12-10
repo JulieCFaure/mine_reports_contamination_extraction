@@ -54,3 +54,5 @@ If you use the extracted records, please cite the version of the dataset you dow
 ## Accompanying manuscript
 
 Faure, J. C., Kunz, N., Mhanna, S., & Müller, M. F. *An LLM-derived dataset of contamination evidence from environmental reports for 78 mines in British Columbia*.
+DOI: TBD
+
