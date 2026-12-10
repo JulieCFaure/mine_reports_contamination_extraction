@@ -39,7 +39,9 @@ The [Manuscript/](Manuscript/) folder contains the scripts used to produce the m
 | [Model_dev_eval/Pass_2/](Model_dev_eval/Pass_2/) | Sampling, dataset splits, and evaluation of contaminant characterization |
 | [Helper_functions/](Helper_functions/) | Shared functions for retrieval, extraction, and scoring, along with the DSPy signatures that define the extraction tasks |
 
-### Manually annotated evaluation datasets
+## Manual annotation
+
+The annotation dictionary used for manual annotation by the researchers is saved in annotation_dictionary.docx in this repository.
 
 The [Pass 1](Model_dev_eval/Pass_1/) and [Pass 2](Model_dev_eval/Pass_2/) folders contain the manually annotated datasets for contaminant identification and characterization, respectively. They include the Highland Valley Copper training, development, and test splits, as well as the all-BC-mines and Cadia test sets. The manual annotation dictionary explains the labels used in these datasets.
 
