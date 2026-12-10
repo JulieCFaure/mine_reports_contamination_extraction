@@ -51,4 +51,6 @@ If you use the extracted records, please cite the version of the dataset you dow
 
 **Dataset DOI:** [10.5281/zenodo.24203157](https://doi.org/10.5281/zenodo.24203157)
 
-**Manuscript:** [TBD]
+## Accompanying manuscript
+
+Faure, J. C., Kunz, N., Mhanna, S., & Müller, M. F. *An LLM-derived dataset of contamination evidence from environmental reports for 78 mines in British Columbia*.
