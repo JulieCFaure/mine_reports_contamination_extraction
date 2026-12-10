@@ -1,21 +1,20 @@
-"""Plot Pass 2 accuracy and macro F1 across signature iterations.
+"""Render SI Figure S2 from Manuscript/source_data/figure_S2_pre_rag_metrics.csv.
 
-Put this file in Model_dev_eval/Pass_2 and run:
+From the repository root:
+    python Manuscript/si_3_plot_pass2_signature_progress.py
+    python Manuscript/si_3_plot_pass2_signature_progress.py --recompute
 
-    python plot_pass2_signature_progress.py
-
-Outputs:
-    Performance_results/signature_progress_metrics.csv
-    Performance_results/signature_progress_without_rag.png
-    Performance_results/signature_progress_with_rag.png
+Recomputation requires the historical labels and saved predictions on the cluster.
+Add --with-rag to also refresh the optional after-RAG comparison.
 """
 
+import argparse
 import json
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import pandas as pd
-from sklearn.metrics import accuracy_score, precision_recall_fscore_support
+
 
 
 BASE_DIR = Path(__file__).resolve().parents[1] / "Model_dev_eval" / "Pass_2"
@@ -26,22 +25,22 @@ SPLITS_DIR = BASE_DIR / "HVC_split_sets"
 # One result file and its corresponding gold file for each saved iteration.
 # Please verify the four dated groupings against your experiment notes.
 RUNS = {
-    1: ("pass2_signature1_train_results.csv", "2026_04_20/train.json"),
-    2: ("pass2_signature2_train_results.csv", "2026_04_20/train.json"),
-    3: ("pass2_signature3_train_results.csv", "2026_04_20/train.json"),
-    4: ("pass2_signature4_train_results.csv", "2026_04_20/train.json"),
-    5: ("2026_07_03_pass2_results_signature5.csv", "2026_07_03_updated/train.json"),
-    7: ("2026_07_03_pass2_results_signature7.csv", "2026_07_03_updated/train.json"),
-    8: ("2026_07_03_pass2_results_signature8.csv", "2026_07_03_updated/train.json"),
-    9: ("2026_07_03_pass2_results_signature9.csv", "2026_07_03_updated/train.json"),
-    10: ("2026_07_03_pass2_results_signature10.csv", "2026_07_03_updated/train.json"),
-    11: ("2026_07_03_pass2_results_signature11.csv", "2026_07_03_updated/train.json"),
-    12: ("2026_07_03_pass2_results_signature12.csv", "2026_07_03_updated/train.json"),
-    13: ("2026_07_03_pass2_results_signature13.csv", "2026_07_03_updated/train.json"),
-    14: ("2026_07_10_pass2_results_signature14.csv", "2026_07_13_grouped_clean/train.json"),
-    16: ("2026_07_10_pass2_results_signature16.csv", "2026_07_13_grouped_clean/train.json"),
-    17: ("2026_07_13_pass2_results_signature17.csv", "2026_07_13_grouped_clean/train.json"),
-    19: ("2026_08_24_pass2_results_signature19.csv", "2026_08_21/train.json"),
+    1: ("pass2_signature1_train_results.csv", "superseded/2026_04_20/train.json"),
+    2: ("pass2_signature2_train_results.csv", "superseded/2026_04_20/train.json"),
+    3: ("pass2_signature3_train_results.csv", "superseded/2026_04_20/train.json"),
+    4: ("pass2_signature4_train_results.csv", "superseded/2026_04_20/train.json"),
+    5: ("2026_07_03_pass2_results_signature5.csv", "superseded/2026_07_03_updated/train.json"),
+    7: ("2026_07_03_pass2_results_signature7.csv", "superseded/2026_07_03_updated/train.json"),
+    8: ("2026_07_03_pass2_results_signature8.csv", "superseded/2026_07_03_updated/train.json"),
+    9: ("2026_07_03_pass2_results_signature9.csv", "superseded/2026_07_03_updated/train.json"),
+    10: ("2026_07_03_pass2_results_signature10.csv", "superseded/2026_07_03_updated/train.json"),
+    11: ("2026_07_03_pass2_results_signature11.csv", "superseded/2026_07_03_updated/train.json"),
+    12: ("2026_07_03_pass2_results_signature12.csv", "superseded/2026_07_03_updated/train.json"),
+    13: ("2026_07_03_pass2_results_signature13.csv", "superseded/2026_07_03_updated/train.json"),
+    14: ("2026_07_10_pass2_results_signature14.csv", "superseded/2026_07_13_grouped_clean/train.json"),
+    16: ("2026_07_10_pass2_results_signature16.csv", "superseded/2026_07_13_grouped_clean/train.json"),
+    17: ("2026_07_13_pass2_results_signature17.csv", "superseded/2026_07_13_grouped_clean/train.json"),
+    19: ("2026_08_24_pass2_results_signature19.csv", "superseded/2026_08_21/train.json"),
     20: ("2026_08_25_pass2_results_signature20.csv", "2026_08_25/train.json"),
 }
 
@@ -50,8 +49,8 @@ RUNS = {
 RAG_RUNS = {
     1: "2026_07_03_pass2_RAG_results_signature1.csv",
     2: "2026_07_03_pass2_RAG_results_signature2.csv",
-    3: "2026_07_03_pass2_RAG_results_signature3.csv",
-    4: "2026_07_07_pass2_RAG_results_signature4.csv",
+    3: "2026_07_07_pass2_RAG_results_signature3.csv",
+    # No after-RAG signature 4 CSV in the historical run directory.
     5: "2026_07_10_pass2_RAG_results_signature5.csv",
     17: "2026_07_16_pass2_sign17_RAG9_K50.csv",
 }
@@ -181,6 +180,8 @@ def load_gold(path):
 
 def score_legacy_run(iteration, result_name, pred):
     """Score the combined gold/prediction format used by signatures 1–4."""
+    from sklearn.metrics import accuracy_score, precision_recall_fscore_support
+
     rows = []
 
     for field, old_name in LEGACY_FIELD_MAP.items():
@@ -218,8 +219,9 @@ def score_legacy_run(iteration, result_name, pred):
 
 
 def score_run(iteration, result_name, gold_name):
+    from sklearn.metrics import accuracy_score, precision_recall_fscore_support
+
     result_path = RESULTS_DIR / result_name
-    gold_path = SPLITS_DIR / gold_name
 
     if not result_path.exists():
         print(f"Skipping iteration {iteration}: missing result file")
@@ -230,10 +232,7 @@ def score_run(iteration, result_name, gold_name):
     if "pred_measurement_name" in pred.columns:
         return score_legacy_run(iteration, result_name, pred)
 
-    if not gold_path.exists():
-        print(f"Skipping iteration {iteration}: missing gold file")
-        return []
-
+    gold_path = SPLITS_DIR / gold_name
     gold = load_gold(gold_path)
 
     missing_columns = [
@@ -291,8 +290,9 @@ def score_run(iteration, result_name, gold_name):
 
 def score_rag_run(signature_id, result_name, gold_name):
     """Score after-RAG environment and source predictions."""
+    from sklearn.metrics import accuracy_score, precision_recall_fscore_support
+
     result_path = RAG_RESULTS_DIR / result_name
-    gold_path = SPLITS_DIR / gold_name
 
     if not result_path.exists():
         print(f"Skipping after-RAG signature {signature_id}: missing result file")
@@ -340,10 +340,7 @@ def score_rag_run(signature_id, result_name, gold_name):
                 f"missing columns {missing_columns}"
             )
             return []
-        if not gold_path.exists():
-            print(f"Skipping after-RAG signature {signature_id}: missing gold file")
-            return []
-
+        gold_path = SPLITS_DIR / gold_name
         gold = load_gold(gold_path)
         pred["_key"] = pred.apply(
             lambda row: make_key(*(row[field] for field in KEY_FIELDS)), axis=1
@@ -450,17 +447,69 @@ def save_graph(metrics, signature_order, figure_path, include_rag):
     plt.close(fig)
 
 
+MANUSCRIPT = Path(__file__).resolve().parent
+SOURCE = MANUSCRIPT / "source_data" / "figure_S2_pre_rag_metrics.csv"
+FIGURE = MANUSCRIPT / "figures" / "SI_signature_progress_without_rag.png"
+COLUMNS = ["iteration", "signature_id", "field", "n", "accuracy", "macro_f1"]
+
+
+def validate_source(data):
+    expected = {
+        (iteration, signature_id, field)
+        for iteration, signature_id in enumerate(sorted(RUNS), start=1)
+        for field in (LEGACY_FIELD_MAP if signature_id <= 4 else SCORE_FIELDS)
+    }
+    keys = data[["iteration", "signature_id", "field"]]
+    actual = set(keys.itertuples(index=False, name=None))
+    if actual != expected or keys.duplicated().any():
+        raise ValueError(f"Figure S2 requires {len(expected)} unique iteration/signature/field combinations.")
+    if not (data["n"].gt(0) & data["n"].mod(1).eq(0)).all():
+        raise ValueError("Sample sizes must be positive integers.")
+    for col in ("accuracy", "macro_f1"):
+        if not data[col].between(0, 1).all():
+            raise ValueError(f"Invalid or missing score in {col}.")
+
+
+def render_source():
+    if not SOURCE.is_file():
+        raise FileNotFoundError(f"Missing {SOURCE}. Run with --recompute on the cluster first.")
+    source = pd.read_csv(SOURCE, usecols=COLUMNS, float_precision="round_trip")
+    validate_source(source)
+    FIGURE.parent.mkdir(parents=True, exist_ok=True)
+    save_graph(source.assign(stage="Before RAG"), sorted(RUNS), FIGURE, include_rag=False)
+    print(f"Plotted {len(source)} aggregate rows from {SOURCE} to {FIGURE}")
+
+
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--recompute", action="store_true", help="Rebuild the source CSV from saved runs and redraw Figure S2.")
+    parser.add_argument("--before-only", action="store_true", help="Legacy alias for --recompute (pre-RAG only).")
+    parser.add_argument("--with-rag", action="store_true", help="Also recompute the after-RAG comparison from saved runs.")
+    args = parser.parse_args()
+    if args.before_only and args.with_rag:
+        parser.error("--before-only and --with-rag cannot be combined")
+    if not (args.recompute or args.before_only or args.with_rag):
+        render_source()
+        return
+
     metric_rows = []
     for signature_id, (result_name, gold_name) in sorted(RUNS.items()):
-        metric_rows.extend(score_run(signature_id, result_name, gold_name))
+        rows = score_run(signature_id, result_name, gold_name)
+        expected = set(LEGACY_FIELD_MAP if signature_id <= 4 else SCORE_FIELDS)
+        if {row["field"] for row in rows} != expected or len(rows) != len(expected):
+            raise ValueError(f"Incomplete pre-RAG signature {signature_id}. Expected results in {RESULTS_DIR / result_name}.")
+        metric_rows.extend(rows)
 
-    for signature_id, result_name in sorted(RAG_RUNS.items()):
+    rag_runs = RAG_RUNS if args.with_rag else {}
+    for signature_id, result_name in sorted(rag_runs.items()):
         if signature_id not in RUNS:
             print(f"Skipping unmatched after-RAG signature {signature_id}")
             continue
         gold_name = RUNS[signature_id][1]
-        metric_rows.extend(score_rag_run(signature_id, result_name, gold_name))
+        rows = score_rag_run(signature_id, result_name, gold_name)
+        if len(rows) != 2:
+            raise ValueError(f"Incomplete after-RAG signature {signature_id}. Check {RAG_RESULTS_DIR / result_name}.")
+        metric_rows.extend(rows)
 
     if not metric_rows:
         raise RuntimeError("No result/gold pairs could be evaluated. Check RUNS above.")
@@ -473,21 +522,17 @@ def main():
     }
     metrics["iteration"] = metrics["signature_id"].map(displayed_iteration)
     metrics = metrics.sort_values(["iteration", "stage", "field"])
-    metrics_path = BASE_DIR / "Performance_results" / "signature_progress_metrics.csv"
-    without_rag_path = (
-        BASE_DIR / "Performance_results" / "signature_progress_without_rag.png"
-    )
-    with_rag_path = (
-        BASE_DIR / "Performance_results" / "signature_progress_with_rag.png"
-    )
-    metrics.to_csv(metrics_path, index=False)
+    before = metrics.loc[metrics["stage"].eq("Before RAG"), COLUMNS]
+    validate_source(before)
+    SOURCE.parent.mkdir(parents=True, exist_ok=True)
+    before.to_csv(SOURCE, index=False)
+    render_source()
 
-    save_graph(metrics, signature_order, without_rag_path, include_rag=False)
-    save_graph(metrics, signature_order, with_rag_path, include_rag=True)
+    if args.with_rag:
+        results = BASE_DIR / "Performance_results"
+        metrics.to_csv(results / "signature_progress_metrics.csv", index=False)
+        save_graph(metrics, signature_order, results / "signature_progress_with_rag.png", include_rag=True)
 
-    print(f"Saved metrics: {metrics_path}")
-    print(f"Saved graph without RAG: {without_rag_path}")
-    print(f"Saved graph with RAG:    {with_rag_path}")
 
 
 if __name__ == "__main__":
