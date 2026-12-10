@@ -1,14 +1,16 @@
 import csv
+from importlib import import_module
 
-from Manuscript.pass2_test_perf_summary_prep import (
-    FOLDER,
-    DATASETS,
-    FIELDS,
-    UNKNOWN,
-    load_data,
-)
+if __package__:
+    summary = import_module(".4_pass2_test_perf_summary", package=__package__)
+else:
+    summary = import_module("4_pass2_test_perf_summary")
 
-
+FOLDER = summary.FOLDER
+DATASETS = summary.DATASETS
+FIELDS = summary.FIELDS
+UNKNOWN = summary.UNKNOWN
+load_data = summary.load_data
 # =========================================================
 # Settings
 # =========================================================

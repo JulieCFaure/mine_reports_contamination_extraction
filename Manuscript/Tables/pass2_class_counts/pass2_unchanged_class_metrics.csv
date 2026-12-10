@@ -1,0 +1,75 @@
+﻿Test set,Field,Class,Precision,Recall,F1,Gold support,TP,FP,FN
+HVC,Measurement type,dissolved,0.8,1.0,0.8888888888888888,4,4,1,0
+HVC,Measurement type,total,0.967741935483871,0.967741935483871,0.967741935483871,31,30,1,1
+HVC,Measurement type,total and dissolved,1.0,1.0,1.0,8,8,0,0
+HVC,Measurement type,unknown / not applicable,0.9583333333333334,0.92,0.9387755102040817,25,23,1,2
+All BC mines,Measurement type,dissolved,0.8275862068965517,0.8571428571428571,0.8421052631578947,28,24,5,4
+All BC mines,Measurement type,total,0.65,0.7222222222222222,0.6842105263157895,18,13,7,5
+All BC mines,Measurement type,total and dissolved,0.75,0.5,0.6,6,3,1,3
+All BC mines,Measurement type,unknown / not applicable,0.9032258064516129,0.8936170212765957,0.8983957219251337,94,84,9,10
+Cadia,Measurement type,dissolved,0.75,0.8571428571428571,0.8,7,6,2,1
+Cadia,Measurement type,total,0.6666666666666666,1.0,0.8,4,4,2,0
+Cadia,Measurement type,unknown / not applicable,0.9883720930232558,0.9550561797752809,0.9714285714285714,89,85,1,4
+HVC,Sample medium,animal tissue,1.0,1.0,1.0,6,6,0,0
+HVC,Sample medium,sediment,1.0,1.0,1.0,1,1,0,0
+HVC,Sample medium,soil / dust,,0.0,0.0,1,0,0,1
+HVC,Sample medium,vegetation / plant tissue,0.75,1.0,0.8571428571428571,3,3,1,0
+HVC,Sample medium,water,1.0,0.9824561403508771,0.9911504424778761,57,56,0,1
+HVC,Sample medium,unknown / not applicable,0.0,,0.0,0,0,1,0
+All BC mines,Sample medium,animal tissue,0.6,1.0,0.75,3,3,2,0
+All BC mines,Sample medium,sediment,0.8,1.0,0.8888888888888888,4,4,1,0
+All BC mines,Sample medium,soil / dust,0.8,0.8888888888888888,0.8421052631578947,9,8,2,1
+All BC mines,Sample medium,solid rock / material,0.7272727272727273,0.8,0.7619047619047619,10,8,3,2
+All BC mines,Sample medium,vegetation / plant tissue,0.6666666666666666,0.5,0.5714285714285714,4,2,1,2
+All BC mines,Sample medium,water,0.9150943396226415,0.9603960396039604,0.9371980676328503,101,97,9,4
+All BC mines,Sample medium,unknown / not applicable,0.8333333333333334,0.3333333333333333,0.47619047619047616,15,5,1,10
+Cadia,Sample medium,sediment,1.0,0.75,0.8571428571428571,4,3,0,1
+Cadia,Sample medium,soil / dust,1.0,0.47368421052631576,0.6428571428571429,19,9,0,10
+Cadia,Sample medium,water,0.9538461538461539,0.8732394366197183,0.9117647058823529,71,62,3,9
+Cadia,Sample medium,unknown / not applicable,0.17391304347826086,0.6666666666666666,0.27586206896551724,6,4,19,2
+HVC,Seasonality,other seasonality,1.0,0.5,0.6666666666666666,4,2,0,2
+HVC,Seasonality,unknown / not applicable,0.9696969696969697,1.0,0.9846153846153847,64,64,2,0
+All BC mines,Seasonality,linked to freshet,0.5,0.3333333333333333,0.4,3,1,1,2
+All BC mines,Seasonality,other seasonality,0.0,0.0,0.0,1,0,4,1
+All BC mines,Seasonality,unknown / not applicable,0.9928571428571429,0.9788732394366197,0.9858156028368794,142,139,1,3
+Cadia,Seasonality,other seasonality,0.0,,0.0,0,0,2,0
+Cadia,Seasonality,unknown / not applicable,1.0,0.98,0.98989898989899,100,98,0,2
+HVC,Year of concern,2013,1.0,1.0,1.0,1,1,0,0
+HVC,Year of concern,2015,1.0,0.6666666666666666,0.8,3,2,0,1
+HVC,Year of concern,2017,1.0,0.8,0.8888888888888888,5,4,0,1
+HVC,Year of concern,2018,1.0,0.75,0.8571428571428571,4,3,0,1
+HVC,Year of concern,2019,1.0,0.5,0.6666666666666666,2,1,0,1
+HVC,Year of concern,2020,1.0,1.0,1.0,8,8,0,0
+HVC,Year of concern,2021,1.0,1.0,1.0,1,1,0,0
+HVC,Year of concern,2022,1.0,0.5714285714285714,0.7272727272727273,7,4,0,3
+HVC,Year of concern,several years,0.8235294117647058,0.7368421052631579,0.7777777777777778,19,14,3,5
+HVC,Year of concern,unknown / not applicable,0.6296296296296297,0.9444444444444444,0.7555555555555555,18,17,10,1
+All BC mines,Year of concern,1995,0.0,,0.0,0,0,1,0
+All BC mines,Year of concern,2001,1.0,1.0,1.0,2,2,0,0
+All BC mines,Year of concern,2004,0.0,,0.0,0,0,1,0
+All BC mines,Year of concern,2007,1.0,1.0,1.0,1,1,0,0
+All BC mines,Year of concern,2011,1.0,1.0,1.0,2,2,0,0
+All BC mines,Year of concern,2014,1.0,1.0,1.0,1,1,0,0
+All BC mines,Year of concern,2015,0.75,0.75,0.75,4,3,1,1
+All BC mines,Year of concern,2016,0.5,1.0,0.6666666666666666,1,1,1,0
+All BC mines,Year of concern,2017,1.0,0.8,0.8888888888888888,5,4,0,1
+All BC mines,Year of concern,2018,,0.0,0.0,2,0,0,2
+All BC mines,Year of concern,2019,0.5,0.5,0.5,4,2,2,2
+All BC mines,Year of concern,2020,0.6,0.42857142857142855,0.5,7,3,2,4
+All BC mines,Year of concern,2021,0.5,1.0,0.6666666666666666,1,1,1,0
+All BC mines,Year of concern,2022,0.8571428571428571,0.6,0.7058823529411765,10,6,1,4
+All BC mines,Year of concern,2023,0.7142857142857143,0.7142857142857143,0.7142857142857143,7,5,2,2
+All BC mines,Year of concern,2024,0.6666666666666666,1.0,0.8,2,2,1,0
+All BC mines,Year of concern,several years,0.7647058823529411,0.5652173913043478,0.65,23,13,4,10
+All BC mines,Year of concern,unknown / not applicable,0.7951807228915663,0.8918918918918919,0.8407643312101911,74,66,17,8
+Cadia,Year of concern,2011,0.0,0.0,0.0,1,0,1,1
+Cadia,Year of concern,2012,1.0,1.0,1.0,3,3,0,0
+Cadia,Year of concern,2013,1.0,0.6666666666666666,0.8,3,2,0,1
+Cadia,Year of concern,2016,,0.0,0.0,1,0,0,1
+Cadia,Year of concern,2020,1.0,1.0,1.0,1,1,0,0
+Cadia,Year of concern,2022,0.0,,0.0,0,0,1,0
+Cadia,Year of concern,2023,1.0,1.0,1.0,1,1,0,0
+Cadia,Year of concern,2024,0.6666666666666666,0.5714285714285714,0.6153846153846154,7,4,2,3
+Cadia,Year of concern,2025,0.8888888888888888,0.5,0.64,16,8,1,8
+Cadia,Year of concern,several years,0.9090909090909091,0.43478260869565216,0.5882352941176471,23,10,1,13
+Cadia,Year of concern,unknown / not applicable,0.6615384615384615,0.9772727272727273,0.7889908256880734,44,43,22,1

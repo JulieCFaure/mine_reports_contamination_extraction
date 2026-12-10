@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\caption{Pass 1 training performance across the final two available signature iterations using GPT-OSS 120B, a 4,000-token budget, and direct prediction.}
+\label{tab:pass1_training_performance}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+\textbf{Metric} & \textbf{Signature 5} & \textbf{Signature 6} & \textbf{Change} \\
+\midrule
+Binary precision & 0.821 & 0.958 & +0.137 \\
+Binary recall & 1.000 & 1.000 & 0.000 \\
+Binary F1 score & 0.902 & 0.979 & +0.077 \\
+\addlinespace
+Contaminant precision & 0.863 & 0.909 & +0.046 \\
+Contaminant recall & 0.911 & 1.000 & +0.089 \\
+Contaminant F1 score & 0.886 & 0.952 & +0.066 \\
+\addlinespace
+Concern-type precision & 0.821 & 0.909 & +0.088 \\
+Concern-type recall & 0.867 & 1.000 & +0.133 \\
+Concern-type F1 score & 0.843 & 0.952 & +0.109 \\
+\addlinespace
+Conditional concern match & 0.951 & 1.000 & +0.049 \\
+\bottomrule
+\end{tabular}
+\begin{minipage}{0.95\textwidth}
+\footnotesize\smallskip
+\textit{Note:} Both runs contain $n=100$ chunks.
+Metrics are calculated from pooled saved counts. For concern-type performance, a matched contaminant is counted as correct if at least one concern type matches its gold labels, following the HVC evaluator. Conditional concern match uses matched contaminants as its denominator. Changes are calculated before rounding; dashes indicate undefined rates.
+\end{minipage}
+\end{table}

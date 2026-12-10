@@ -1,0 +1,62 @@
+\begin{table}[htbp]
+\centering
+\caption{Pass 1 development-set comparison of the final two signatures across models, token budgets and prediction modes.}
+\label{tab:pass1_dev_selected_configs}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+& & Binary
+& \multicolumn{3}{c}{Contaminant extraction}
+& \multicolumn{3}{c}{Concern-type performance}
+& Conditional & Evidence \\
+\cmidrule(lr){4-6}
+\cmidrule(lr){7-9}
+Signature & Mode & F1 score
+& Precision & Recall & F1 score
+& Precision & Recall & F1 score
+& concern match & match (\%) \\
+\midrule
+\multicolumn{11}{l}{\textbf{GPT-OSS 120B, 3,000-token budget}} \\
+\addlinespace[2pt]
+5 & Predict & 0.815 & 0.885 & 0.939 & 0.911 & 0.865 & 0.918 & 0.891 & 0.978 & 91.7 \\
+5 & CoT & 0.769 & 0.759 & 0.837 & 0.796 & 0.537 & 0.592 & 0.563 & 0.707 & 93.4 \\
+6 & Predict & 0.857 & 1.000 & 0.592 & 0.744 & 1.000 & 0.592 & 0.744 & 1.000 & 91.4 \\
+6 & CoT & 0.870 & 0.972 & 0.714 & 0.824 & 0.972 & 0.714 & 0.824 & 1.000 & 93.6 \\
+\midrule
+\multicolumn{11}{l}{\textbf{GPT-OSS 120B, 4,000-token budget}} \\
+\addlinespace[2pt]
+5 & Predict & 0.880 & 0.922 & 0.959 & 0.940 & 0.843 & 0.878 & 0.860 & 0.915 & 91.7 \\
+5 & CoT & 0.769 & 0.646 & 0.857 & 0.737 & 0.615 & 0.816 & 0.702 & 0.952 & 93.2 \\
+6$^{*}$ & Predict & 0.909 & 1.000 & 0.735 & 0.847 & 1.000 & 0.735 & 0.847 & 1.000 & 88.9 \\
+6 & CoT & 0.909 & 1.000 & 0.735 & 0.847 & 1.000 & 0.735 & 0.847 & 1.000 & 88.6 \\
+\midrule
+\multicolumn{11}{l}{\textbf{Qwen2.5 7B, 2,500-token budget}} \\
+\addlinespace[2pt]
+5 & Predict & 0.800 & 1.000 & 0.694 & 0.819 & 0.794 & 0.551 & 0.651 & 0.794 & 100.0 \\
+5 & CoT & 0.727 & 0.771 & 0.551 & 0.643 & 0.657 & 0.469 & 0.548 & 0.852 & 88.4 \\
+6 & Predict & 0.857 & 0.968 & 0.612 & 0.750 & 0.710 & 0.449 & 0.550 & 0.733 & 91.2 \\
+6 & CoT & 0.818 & 0.821 & 0.653 & 0.727 & 0.769 & 0.612 & 0.682 & 0.938 & 93.3 \\
+\bottomrule
+\end{tabular}
+}
+\begin{minipage}{\textwidth}
+\footnotesize
+\smallskip
+\textit{Notes:}
+Numbered signatures refer to the original GPT-OSS signature
+iterations; other signature identifiers are retained.
+Signature names identify prompt specifications, not the model
+used to execute them.
+Predict denotes direct prediction and CoT denotes
+chain-of-thought prompting.
+An asterisk marks the selected configuration, not necessarily
+the highest-scoring configuration.
+Precision, recall and F1 are reproduced from the saved summaries.
+Conditional concern match is the number of contaminants with a
+matching concern divided by the number of matched contaminants.
+Evidence percentages are calculated from the saved evidence-match
+counts.
+Dashes indicate undefined rates or unavailable token budgets.
+This table presents a predefined subset of configurations; all evaluated configurations are reported in Table~\ref{tab:pass1_dev_all_configs}.
+\end{minipage}
+\end{table}

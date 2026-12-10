@@ -1,0 +1,33 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Class-level seasonality performance on the three test sets. Predictions are unchanged by RAG, so scores apply both before and after refinement.}
+\label{tab:si_pass2_post_seasonality_original_counts}
+\begin{tabularx}{\textwidth}{Xrrrr}
+\toprule
+Class & Precision & Recall & F1 & Gold support \\
+\midrule
+\multicolumn{5}{l}{\textbf{A. HVC (68 examples)}} \\
+\addlinespace[2pt]
+Other seasonality & 1.000 & 0.500 & 0.667 & 4 \\
+Unknown / not applicable & 0.970 & 1.000 & 0.985 & 64 \\
+\midrule
+\multicolumn{5}{l}{\textbf{B. All BC mines (146 examples)}} \\
+\addlinespace[2pt]
+Linked to freshet & 0.500 & 0.333 & 0.400 & 3 \\
+Other seasonality & 0.000 & 0.000 & 0.000 & 1 \\
+Unknown / not applicable & 0.993 & 0.979 & 0.986 & 142 \\
+\midrule
+\multicolumn{5}{l}{\textbf{C. Cadia (100 examples)}} \\
+\addlinespace[2pt]
+Other seasonality & 0.000 & -- & 0.000 & 0 \\
+Unknown / not applicable & 1.000 & 0.980 & 0.990 & 100 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Notes:} Gold support is the number of reference examples in each class. Unknown and not-applicable labels are merged. Classes absent from both gold and predictions within a test set are omitted. Dashes indicate undefined rates. Undefined class F1 values are assigned zero when calculating main-table macro-F1. Missing gold annotations for this field are treated as unknown by the upstream evaluator.
+\end{minipage}
+\end{table}

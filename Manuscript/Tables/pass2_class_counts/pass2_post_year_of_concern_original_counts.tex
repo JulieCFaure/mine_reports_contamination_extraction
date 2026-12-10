@@ -1,0 +1,65 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Class-level year of concern performance on the three test sets. Predictions are unchanged by RAG, so scores apply both before and after refinement.}
+\label{tab:si_pass2_post_year_of_concern_original_counts}
+\begin{tabularx}{\textwidth}{Xrrrr}
+\toprule
+Class & Precision & Recall & F1 & Gold support \\
+\midrule
+\multicolumn{5}{l}{\textbf{A. HVC (68 examples)}} \\
+\addlinespace[2pt]
+2013 & 1.000 & 1.000 & 1.000 & 1 \\
+2015 & 1.000 & 0.667 & 0.800 & 3 \\
+2017 & 1.000 & 0.800 & 0.889 & 5 \\
+2018 & 1.000 & 0.750 & 0.857 & 4 \\
+2019 & 1.000 & 0.500 & 0.667 & 2 \\
+2020 & 1.000 & 1.000 & 1.000 & 8 \\
+2021 & 1.000 & 1.000 & 1.000 & 1 \\
+2022 & 1.000 & 0.571 & 0.727 & 7 \\
+Several years & 0.824 & 0.737 & 0.778 & 19 \\
+Unknown / not applicable & 0.630 & 0.944 & 0.756 & 18 \\
+\midrule
+\multicolumn{5}{l}{\textbf{B. All BC mines (146 examples)}} \\
+\addlinespace[2pt]
+1995 & 0.000 & -- & 0.000 & 0 \\
+2001 & 1.000 & 1.000 & 1.000 & 2 \\
+2004 & 0.000 & -- & 0.000 & 0 \\
+2007 & 1.000 & 1.000 & 1.000 & 1 \\
+2011 & 1.000 & 1.000 & 1.000 & 2 \\
+2014 & 1.000 & 1.000 & 1.000 & 1 \\
+2015 & 0.750 & 0.750 & 0.750 & 4 \\
+2016 & 0.500 & 1.000 & 0.667 & 1 \\
+2017 & 1.000 & 0.800 & 0.889 & 5 \\
+2018 & -- & 0.000 & 0.000 & 2 \\
+2019 & 0.500 & 0.500 & 0.500 & 4 \\
+2020 & 0.600 & 0.429 & 0.500 & 7 \\
+2021 & 0.500 & 1.000 & 0.667 & 1 \\
+2022 & 0.857 & 0.600 & 0.706 & 10 \\
+2023 & 0.714 & 0.714 & 0.714 & 7 \\
+2024 & 0.667 & 1.000 & 0.800 & 2 \\
+Several years & 0.765 & 0.565 & 0.650 & 23 \\
+Unknown / not applicable & 0.795 & 0.892 & 0.841 & 74 \\
+\midrule
+\multicolumn{5}{l}{\textbf{C. Cadia (100 examples)}} \\
+\addlinespace[2pt]
+2011 & 0.000 & 0.000 & 0.000 & 1 \\
+2012 & 1.000 & 1.000 & 1.000 & 3 \\
+2013 & 1.000 & 0.667 & 0.800 & 3 \\
+2016 & -- & 0.000 & 0.000 & 1 \\
+2020 & 1.000 & 1.000 & 1.000 & 1 \\
+2022 & 0.000 & -- & 0.000 & 0 \\
+2023 & 1.000 & 1.000 & 1.000 & 1 \\
+2024 & 0.667 & 0.571 & 0.615 & 7 \\
+2025 & 0.889 & 0.500 & 0.640 & 16 \\
+Several years & 0.909 & 0.435 & 0.588 & 23 \\
+Unknown / not applicable & 0.662 & 0.977 & 0.789 & 44 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Notes:} Gold support is the number of reference examples in each class. Unknown and not-applicable labels are merged. Classes absent from both gold and predictions within a test set are omitted. Dashes indicate undefined rates. Undefined class F1 values are assigned zero when calculating main-table macro-F1. Missing gold annotations for this field are treated as unknown by the upstream evaluator.
+\end{minipage}
+\end{table}

@@ -1,0 +1,1531 @@
+Primary commodity,Contaminant,Mines in group,Mines with qualifying mention,Percentage
+gold,1-methylnaphthalene,27,2,7.41
+gold,2-methylnaphthalene,27,2,7.41
+gold,2-methylnaphtlene,27,0,0.0
+gold,acenaphthene,27,1,3.7
+gold,acenaphthylene,27,0,0.0
+gold,acid potential,27,1,3.7
+gold,acid-soluble sulphate-sulphur,27,2,7.41
+gold,acidity,27,3,11.11
+gold,alkalinity,27,8,29.63
+gold,aluminium,27,23,85.19
+gold,aluminium nitrate,27,0,0.0
+gold,ammonia,27,9,33.33
+gold,ammonia as nitrogen,27,3,11.11
+gold,ammonium nitrate,27,0,0.0
+gold,ammonium nitrogen,27,1,3.7
+gold,antimony,27,20,74.07
+gold,arsenic,27,24,88.89
+gold,atp,27,0,0.0
+gold,barium,27,12,44.44
+gold,barium sulphate,27,1,3.7
+gold,benthic invertebrate abundance,27,1,3.7
+gold,benzene,27,1,3.7
+gold,benzofluoranthene,27,0,0.0
+gold,benzopyrene,27,0,0.0
+gold,beryllium,27,11,40.74
+gold,bicarbonate,27,0,0.0
+gold,bicarbonate alkalinity,27,1,3.7
+gold,bioavailable phosphorus,27,0,0.0
+gold,biochemical oxygen demand,27,0,0.0
+gold,bismuth,27,12,44.44
+gold,boron,27,9,33.33
+gold,bromide,27,1,3.7
+gold,btex,27,0,0.0
+gold,cadmium,27,20,74.07
+gold,calcite,27,0,0.0
+gold,calcium,27,10,37.04
+gold,calcium carbonate,27,1,3.7
+gold,cesium,27,3,11.11
+gold,chemical oxygen demand,27,0,0.0
+gold,chloride,27,6,22.22
+gold,chlorine,27,0,0.0
+gold,chlorophyll a,27,2,7.41
+gold,chromium,27,18,66.67
+gold,chrysotile,27,1,3.7
+gold,chrysotile fibre,27,1,3.7
+gold,ci,27,0,0.0
+gold,"cis-1,2-dichloroethylene",27,0,0.0
+gold,cnp/ap,27,0,0.0
+gold,coal dust,27,0,0.0
+gold,cobalt,27,16,59.26
+gold,coi,27,0,0.0
+gold,coliform bacteria,27,0,0.0
+gold,coliforms,27,3,11.11
+gold,combustible dust,27,0,0.0
+gold,combustible dustfall,27,0,0.0
+gold,combustible volatile organic material,27,0,0.0
+gold,conifer needles,27,0,0.0
+gold,copc,27,0,0.0
+gold,copper,27,23,85.19
+gold,cyanide,27,6,22.22
+gold,"dibenz[a,h]anthracene",27,0,0.0
+gold,dibenzanthracene,27,0,0.0
+gold,didymo,27,1,3.7
+gold,dimethylselenoxide,27,0,0.0
+gold,doc,27,1,3.7
+gold,dust,27,0,0.0
+gold,dustfall,27,2,7.41
+gold,dustfall inorganic,27,0,0.0
+gold,dustfall inorganic particulate,27,0,0.0
+gold,dustfall particulate,27,0,0.0
+gold,eph,27,0,0.0
+gold,eph 19-32,27,1,3.7
+gold,eph10-19,27,1,3.7
+gold,eph19-32,27,2,7.41
+gold,ephw,27,0,0.0
+gold,ephw10-19,27,2,7.41
+gold,ephwc10-19,27,0,0.0
+gold,escherichia coli,27,4,14.81
+gold,ethylbenzene,27,1,3.7
+gold,exempt petroleum hydrocarbons,27,0,0.0
+gold,explosives,27,1,3.7
+gold,extractable petroleum hydrocarbons,27,2,7.41
+gold,fecal coliforms,27,2,7.41
+gold,filamentous green algae,27,0,0.0
+gold,fine particulate matter,27,0,0.0
+gold,fixed dustfall,27,0,0.0
+gold,fluorene,27,0,0.0
+gold,fluoride,27,11,40.74
+gold,fluorine,27,0,0.0
+gold,free cyanide,27,0,0.0
+gold,free silica,27,1,3.7
+gold,fugitive dust,27,2,7.41
+gold,fugitive dustfall,27,0,0.0
+gold,gallium,27,1,3.7
+gold,germanium,27,1,3.7
+gold,gold,27,3,11.11
+gold,hafnium,27,1,3.7
+gold,hardness,27,5,18.52
+gold,heavy end petroleum hydrocarbons,27,1,3.7
+gold,heavy extractable petroleum hydrocarbons,27,2,7.41
+gold,heph,27,2,7.41
+gold,hexavalent chromium,27,7,25.93
+gold,hydraulic oil,27,1,3.7
+gold,hydrocarbon,27,0,0.0
+gold,hydrocarbon analytes,27,0,0.0
+gold,hydrocarbon contamination,27,0,0.0
+gold,hydrocarbons,27,1,3.7
+gold,hydrogen sulphide,27,0,0.0
+gold,indium,27,3,11.11
+gold,inorganic dustfall,27,0,0.0
+gold,inorganic nitrogen,27,0,0.0
+gold,inorganic nitrogen species,27,1,3.7
+gold,insects,27,0,0.0
+gold,iron,27,24,88.89
+gold,iron oxidizing bacteria,27,0,0.0
+gold,isopropanol,27,0,0.0
+gold,jarosite,27,0,0.0
+gold,kjeldahl,27,1,3.7
+gold,kjeldahl nitrogen,27,1,3.7
+gold,lanthanum,27,1,3.7
+gold,leachable calcium,27,1,3.7
+gold,leachable sulphide,27,1,3.7
+gold,lead,27,19,70.37
+gold,leph,27,2,7.41
+gold,lephs,27,1,3.7
+gold,lephw,27,2,7.41
+gold,light end petroleum hydrocarbons,27,1,3.7
+gold,light evaporated petroleum hydrocarbons,27,1,3.7
+gold,light extractable petroleum hydrocarbons,27,2,7.41
+gold,lithium,27,7,25.93
+gold,lutetium,27,1,3.7
+gold,magnesium,27,7,25.93
+gold,manganese,27,22,81.48
+gold,mercury,27,16,59.26
+gold,metal,27,2,7.41
+gold,methylmercury,27,3,11.11
+gold,methylnaphthalene,27,1,3.7
+gold,methylseleninic acid,27,0,0.0
+gold,mobile nonaqueous phase liquid,27,0,0.0
+gold,molybdenum,27,18,66.67
+gold,montmorillonite dust,27,1,3.7
+gold,mw3,27,0,0.0
+gold,naphthalene,27,2,7.41
+gold,nickel,27,17,62.96
+gold,niobium,27,2,7.41
+gold,nitrate,27,14,51.85
+gold,nitrate as nitrogen,27,1,3.7
+gold,nitrate plus nitrite,27,1,3.7
+gold,nitrite,27,10,37.04
+gold,nitrite as nitrogen,27,1,3.7
+gold,nitrite nitrogen compounds,27,0,0.0
+gold,nitrogen,27,4,14.81
+gold,nitrogen compounds,27,0,0.0
+gold,nitrogen species,27,1,3.7
+gold,nutrients,27,0,0.0
+gold,oil,27,1,3.7
+gold,organic carbon,27,2,7.41
+gold,organic contamination,27,0,0.0
+gold,organophosphate,27,0,0.0
+gold,organoselenium,27,0,0.0
+gold,organoselenium species,27,0,0.0
+gold,orthophosphate,27,1,3.7
+gold,oxygen,27,3,11.11
+gold,particulate matter,27,1,3.7
+gold,partisol,27,0,0.0
+gold,periphyton biomass,27,0,0.0
+gold,petroleum hydrocarbons,27,5,18.52
+gold,ph,27,3,11.11
+gold,phenanthrene,27,2,7.41
+gold,phosphate,27,0,0.0
+gold,phosphorus,27,9,33.33
+gold,pm10,27,3,11.11
+gold,pm2.5,27,2,7.41
+gold,poc,27,1,3.7
+gold,pocs,27,2,7.41
+gold,pollen,27,0,0.0
+gold,polychlorinated biphenyls,27,3,11.11
+gold,polycyclic aromatic hydrocarbons,27,2,7.41
+gold,popcs,27,0,0.0
+gold,potassium,27,7,25.93
+gold,pyrene,27,1,3.7
+gold,quinoline,27,1,3.7
+gold,quinolone,27,0,0.0
+gold,radium-226,27,0,0.0
+gold,reactive iron sulphide,27,0,0.0
+gold,reduced iron,27,0,0.0
+gold,residual sulphide,27,1,3.7
+gold,rhenium,27,1,3.7
+gold,rubidium,27,2,7.41
+gold,sad cyanide,27,1,3.7
+gold,salt,27,0,0.0
+gold,sc-sobeknp,27,1,3.7
+gold,sediment,27,1,3.7
+gold,selenate,27,0,0.0
+gold,selenite,27,0,0.0
+gold,selenium,27,19,70.37
+gold,silica,27,1,3.7
+gold,silicon,27,2,7.41
+gold,silver,27,20,74.07
+gold,sobeknp,27,1,3.7
+gold,sodium,27,7,25.93
+gold,solids,27,6,22.22
+gold,soluble arsenic,27,1,3.7
+gold,soluble organic matter,27,0,0.0
+gold,soluble reactive phosphorus,27,0,0.0
+gold,specific conductivity,27,4,14.81
+gold,spo,27,0,0.0
+gold,strong acid dissociable cyanide,27,1,3.7
+gold,strontium,27,6,22.22
+gold,sulphate,27,21,77.78
+gold,sulphate sulphur,27,2,7.41
+gold,sulphide,27,6,22.22
+gold,sulphide as h2s,27,0,0.0
+gold,sulphide as sulphur,27,5,18.52
+gold,sulphur,27,17,62.96
+gold,sulphur dioxide,27,0,0.0
+gold,suspended particles,27,0,0.0
+gold,suspended particulate,27,0,0.0
+gold,suspended sediment,27,0,0.0
+gold,suspended solids,27,17,62.96
+gold,t-ai,27,1,3.7
+gold,tds,27,2,7.41
+gold,tellurium,27,2,7.41
+gold,thallium,27,8,29.63
+gold,thiocyanate,27,3,11.11
+gold,thiosalts,27,1,3.7
+gold,thorium,27,4,14.81
+gold,tin,27,3,11.11
+gold,titanium,27,3,11.11
+gold,tnpr,27,2,7.41
+gold,toluene,27,1,3.7
+gold,tp4,27,0,0.0
+gold,tsp,27,0,0.0
+gold,tungsten,27,9,33.33
+gold,turbidity,27,7,25.93
+gold,unionized ammonia,27,0,0.0
+gold,uranium,27,11,40.74
+gold,vanadium,27,7,25.93
+gold,vhw,27,0,0.0
+gold,volatile component,27,0,0.0
+gold,volatile dustfall,27,0,0.0
+gold,volatile organic compounds,27,0,0.0
+gold,volatile organic dustfall,27,0,0.0
+gold,volatile petroleum hydrocarbons,27,2,7.41
+gold,vph,27,2,7.41
+gold,vphs,27,1,3.7
+gold,vphw,27,0,0.0
+gold,wad,27,0,0.0
+gold,water-available cyanide,27,0,0.0
+gold,weak acid dissociable cyanide,27,4,14.81
+gold,xylene,27,1,3.7
+gold,xylenes,27,1,3.7
+gold,ytterbium,27,1,3.7
+gold,zinc,27,22,81.48
+gold,zirconium,27,1,3.7
+coal,1-methylnaphthalene,14,0,0.0
+coal,2-methylnaphthalene,14,6,42.86
+coal,2-methylnaphtlene,14,1,7.14
+coal,acenaphthene,14,2,14.29
+coal,acenaphthylene,14,2,14.29
+coal,acid potential,14,0,0.0
+coal,acid-soluble sulphate-sulphur,14,0,0.0
+coal,acidity,14,1,7.14
+coal,alkalinity,14,6,42.86
+coal,aluminium,14,12,85.71
+coal,aluminium nitrate,14,1,7.14
+coal,ammonia,14,10,71.43
+coal,ammonia as nitrogen,14,1,7.14
+coal,ammonium nitrate,14,1,7.14
+coal,ammonium nitrogen,14,0,0.0
+coal,antimony,14,4,28.57
+coal,arsenic,14,10,71.43
+coal,atp,14,0,0.0
+coal,barium,14,10,71.43
+coal,barium sulphate,14,0,0.0
+coal,benthic invertebrate abundance,14,0,0.0
+coal,benzene,14,2,14.29
+coal,benzofluoranthene,14,2,14.29
+coal,benzopyrene,14,3,21.43
+coal,beryllium,14,7,50.0
+coal,bicarbonate,14,1,7.14
+coal,bicarbonate alkalinity,14,0,0.0
+coal,bioavailable phosphorus,14,0,0.0
+coal,biochemical oxygen demand,14,3,21.43
+coal,bismuth,14,1,7.14
+coal,boron,14,8,57.14
+coal,bromide,14,1,7.14
+coal,btex,14,1,7.14
+coal,cadmium,14,13,92.86
+coal,calcite,14,2,14.29
+coal,calcium,14,10,71.43
+coal,calcium carbonate,14,0,0.0
+coal,cesium,14,0,0.0
+coal,chemical oxygen demand,14,1,7.14
+coal,chloride,14,6,42.86
+coal,chlorine,14,1,7.14
+coal,chlorophyll a,14,3,21.43
+coal,chromium,14,9,64.29
+coal,chrysotile,14,0,0.0
+coal,chrysotile fibre,14,0,0.0
+coal,ci,14,1,7.14
+coal,"cis-1,2-dichloroethylene",14,1,7.14
+coal,cnp/ap,14,0,0.0
+coal,coal dust,14,1,7.14
+coal,cobalt,14,11,78.57
+coal,coi,14,0,0.0
+coal,coliform bacteria,14,0,0.0
+coal,coliforms,14,0,0.0
+coal,combustible dust,14,1,7.14
+coal,combustible dustfall,14,1,7.14
+coal,combustible volatile organic material,14,0,0.0
+coal,conifer needles,14,1,7.14
+coal,copc,14,0,0.0
+coal,copper,14,14,100.0
+coal,cyanide,14,0,0.0
+coal,"dibenz[a,h]anthracene",14,1,7.14
+coal,dibenzanthracene,14,3,21.43
+coal,didymo,14,0,0.0
+coal,dimethylselenoxide,14,1,7.14
+coal,doc,14,0,0.0
+coal,dust,14,1,7.14
+coal,dustfall,14,5,35.71
+coal,dustfall inorganic,14,1,7.14
+coal,dustfall inorganic particulate,14,1,7.14
+coal,dustfall particulate,14,1,7.14
+coal,eph,14,2,14.29
+coal,eph 19-32,14,0,0.0
+coal,eph10-19,14,0,0.0
+coal,eph19-32,14,1,7.14
+coal,ephw,14,0,0.0
+coal,ephw10-19,14,0,0.0
+coal,ephwc10-19,14,1,7.14
+coal,escherichia coli,14,0,0.0
+coal,ethylbenzene,14,1,7.14
+coal,exempt petroleum hydrocarbons,14,1,7.14
+coal,explosives,14,0,0.0
+coal,extractable petroleum hydrocarbons,14,4,28.57
+coal,fecal coliforms,14,0,0.0
+coal,filamentous green algae,14,0,0.0
+coal,fine particulate matter,14,1,7.14
+coal,fixed dustfall,14,1,7.14
+coal,fluorene,14,4,28.57
+coal,fluoride,14,9,64.29
+coal,fluorine,14,3,21.43
+coal,free cyanide,14,0,0.0
+coal,free silica,14,0,0.0
+coal,fugitive dust,14,2,14.29
+coal,fugitive dustfall,14,1,7.14
+coal,gallium,14,0,0.0
+coal,germanium,14,0,0.0
+coal,gold,14,0,0.0
+coal,hafnium,14,0,0.0
+coal,hardness,14,5,35.71
+coal,heavy end petroleum hydrocarbons,14,1,7.14
+coal,heavy extractable petroleum hydrocarbons,14,2,14.29
+coal,heph,14,0,0.0
+coal,hexavalent chromium,14,2,14.29
+coal,hydraulic oil,14,0,0.0
+coal,hydrocarbon,14,0,0.0
+coal,hydrocarbon analytes,14,0,0.0
+coal,hydrocarbon contamination,14,1,7.14
+coal,hydrocarbons,14,1,7.14
+coal,hydrogen sulphide,14,1,7.14
+coal,indium,14,0,0.0
+coal,inorganic dustfall,14,1,7.14
+coal,inorganic nitrogen,14,0,0.0
+coal,inorganic nitrogen species,14,0,0.0
+coal,insects,14,1,7.14
+coal,iron,14,14,100.0
+coal,iron oxidizing bacteria,14,1,7.14
+coal,isopropanol,14,1,7.14
+coal,jarosite,14,0,0.0
+coal,kjeldahl,14,0,0.0
+coal,kjeldahl nitrogen,14,1,7.14
+coal,lanthanum,14,0,0.0
+coal,leachable calcium,14,0,0.0
+coal,leachable sulphide,14,0,0.0
+coal,lead,14,5,35.71
+coal,leph,14,0,0.0
+coal,lephs,14,0,0.0
+coal,lephw,14,1,7.14
+coal,light end petroleum hydrocarbons,14,1,7.14
+coal,light evaporated petroleum hydrocarbons,14,0,0.0
+coal,light extractable petroleum hydrocarbons,14,2,14.29
+coal,lithium,14,10,71.43
+coal,lutetium,14,0,0.0
+coal,magnesium,14,9,64.29
+coal,manganese,14,13,92.86
+coal,mercury,14,10,71.43
+coal,metal,14,0,0.0
+coal,methylmercury,14,3,21.43
+coal,methylnaphthalene,14,0,0.0
+coal,methylseleninic acid,14,1,7.14
+coal,mobile nonaqueous phase liquid,14,1,7.14
+coal,molybdenum,14,10,71.43
+coal,montmorillonite dust,14,0,0.0
+coal,mw3,14,0,0.0
+coal,naphthalene,14,5,35.71
+coal,nickel,14,11,78.57
+coal,niobium,14,0,0.0
+coal,nitrate,14,11,78.57
+coal,nitrate as nitrogen,14,7,50.0
+coal,nitrate plus nitrite,14,0,0.0
+coal,nitrite,14,11,78.57
+coal,nitrite as nitrogen,14,3,21.43
+coal,nitrite nitrogen compounds,14,0,0.0
+coal,nitrogen,14,4,28.57
+coal,nitrogen compounds,14,1,7.14
+coal,nitrogen species,14,2,14.29
+coal,nutrients,14,0,0.0
+coal,oil,14,0,0.0
+coal,organic carbon,14,1,7.14
+coal,organic contamination,14,1,7.14
+coal,organophosphate,14,0,0.0
+coal,organoselenium,14,1,7.14
+coal,organoselenium species,14,1,7.14
+coal,orthophosphate,14,2,14.29
+coal,oxygen,14,4,28.57
+coal,particulate matter,14,6,42.86
+coal,partisol,14,1,7.14
+coal,periphyton biomass,14,1,7.14
+coal,petroleum hydrocarbons,14,5,35.71
+coal,ph,14,0,0.0
+coal,phenanthrene,14,7,50.0
+coal,phosphate,14,1,7.14
+coal,phosphorus,14,7,50.0
+coal,pm10,14,6,42.86
+coal,pm2.5,14,4,28.57
+coal,poc,14,0,0.0
+coal,pocs,14,0,0.0
+coal,pollen,14,1,7.14
+coal,polychlorinated biphenyls,14,0,0.0
+coal,polycyclic aromatic hydrocarbons,14,8,57.14
+coal,popcs,14,1,7.14
+coal,potassium,14,5,35.71
+coal,pyrene,14,5,35.71
+coal,quinoline,14,0,0.0
+coal,quinolone,14,0,0.0
+coal,radium-226,14,0,0.0
+coal,reactive iron sulphide,14,0,0.0
+coal,reduced iron,14,1,7.14
+coal,residual sulphide,14,0,0.0
+coal,rhenium,14,0,0.0
+coal,rubidium,14,0,0.0
+coal,sad cyanide,14,0,0.0
+coal,salt,14,0,0.0
+coal,sc-sobeknp,14,0,0.0
+coal,sediment,14,2,14.29
+coal,selenate,14,1,7.14
+coal,selenite,14,2,14.29
+coal,selenium,14,13,92.86
+coal,silica,14,0,0.0
+coal,silicon,14,1,7.14
+coal,silver,14,3,21.43
+coal,sobeknp,14,0,0.0
+coal,sodium,14,6,42.86
+coal,solids,14,5,35.71
+coal,soluble arsenic,14,0,0.0
+coal,soluble organic matter,14,0,0.0
+coal,soluble reactive phosphorus,14,0,0.0
+coal,specific conductivity,14,3,21.43
+coal,spo,14,0,0.0
+coal,strong acid dissociable cyanide,14,0,0.0
+coal,strontium,14,3,21.43
+coal,sulphate,14,14,100.0
+coal,sulphate sulphur,14,0,0.0
+coal,sulphide,14,3,21.43
+coal,sulphide as h2s,14,1,7.14
+coal,sulphide as sulphur,14,0,0.0
+coal,sulphur,14,6,42.86
+coal,sulphur dioxide,14,0,0.0
+coal,suspended particles,14,1,7.14
+coal,suspended particulate,14,3,21.43
+coal,suspended sediment,14,0,0.0
+coal,suspended solids,14,13,92.86
+coal,t-ai,14,0,0.0
+coal,tds,14,2,14.29
+coal,tellurium,14,0,0.0
+coal,thallium,14,2,14.29
+coal,thiocyanate,14,0,0.0
+coal,thiosalts,14,0,0.0
+coal,thorium,14,0,0.0
+coal,tin,14,2,14.29
+coal,titanium,14,0,0.0
+coal,tnpr,14,0,0.0
+coal,toluene,14,2,14.29
+coal,tp4,14,0,0.0
+coal,tsp,14,1,7.14
+coal,tungsten,14,0,0.0
+coal,turbidity,14,8,57.14
+coal,unionized ammonia,14,0,0.0
+coal,uranium,14,10,71.43
+coal,vanadium,14,3,21.43
+coal,vhw,14,1,7.14
+coal,volatile component,14,1,7.14
+coal,volatile dustfall,14,2,14.29
+coal,volatile organic compounds,14,1,7.14
+coal,volatile organic dustfall,14,0,0.0
+coal,volatile petroleum hydrocarbons,14,0,0.0
+coal,vph,14,0,0.0
+coal,vphs,14,0,0.0
+coal,vphw,14,1,7.14
+coal,wad,14,0,0.0
+coal,water-available cyanide,14,0,0.0
+coal,weak acid dissociable cyanide,14,0,0.0
+coal,xylene,14,0,0.0
+coal,xylenes,14,1,7.14
+coal,ytterbium,14,0,0.0
+coal,zinc,14,14,100.0
+coal,zirconium,14,0,0.0
+copper,1-methylnaphthalene,12,0,0.0
+copper,2-methylnaphthalene,12,0,0.0
+copper,2-methylnaphtlene,12,0,0.0
+copper,acenaphthene,12,0,0.0
+copper,acenaphthylene,12,0,0.0
+copper,acid potential,12,0,0.0
+copper,acid-soluble sulphate-sulphur,12,0,0.0
+copper,acidity,12,1,8.33
+copper,alkalinity,12,2,16.67
+copper,aluminium,12,8,66.67
+copper,aluminium nitrate,12,0,0.0
+copper,ammonia,12,5,41.67
+copper,ammonia as nitrogen,12,0,0.0
+copper,ammonium nitrate,12,0,0.0
+copper,ammonium nitrogen,12,0,0.0
+copper,antimony,12,5,41.67
+copper,arsenic,12,8,66.67
+copper,atp,12,0,0.0
+copper,barium,12,4,33.33
+copper,barium sulphate,12,0,0.0
+copper,benthic invertebrate abundance,12,0,0.0
+copper,benzene,12,1,8.33
+copper,benzofluoranthene,12,0,0.0
+copper,benzopyrene,12,0,0.0
+copper,beryllium,12,3,25.0
+copper,bicarbonate,12,0,0.0
+copper,bicarbonate alkalinity,12,0,0.0
+copper,bioavailable phosphorus,12,0,0.0
+copper,biochemical oxygen demand,12,2,16.67
+copper,bismuth,12,1,8.33
+copper,boron,12,2,16.67
+copper,bromide,12,0,0.0
+copper,btex,12,0,0.0
+copper,cadmium,12,9,75.0
+copper,calcite,12,0,0.0
+copper,calcium,12,6,50.0
+copper,calcium carbonate,12,0,0.0
+copper,cesium,12,0,0.0
+copper,chemical oxygen demand,12,0,0.0
+copper,chloride,12,3,25.0
+copper,chlorine,12,0,0.0
+copper,chlorophyll a,12,0,0.0
+copper,chromium,12,5,41.67
+copper,chrysotile,12,0,0.0
+copper,chrysotile fibre,12,0,0.0
+copper,ci,12,0,0.0
+copper,"cis-1,2-dichloroethylene",12,0,0.0
+copper,cnp/ap,12,1,8.33
+copper,coal dust,12,0,0.0
+copper,cobalt,12,7,58.33
+copper,coi,12,0,0.0
+copper,coliform bacteria,12,1,8.33
+copper,coliforms,12,0,0.0
+copper,combustible dust,12,0,0.0
+copper,combustible dustfall,12,0,0.0
+copper,combustible volatile organic material,12,1,8.33
+copper,conifer needles,12,0,0.0
+copper,copc,12,0,0.0
+copper,copper,12,10,83.33
+copper,cyanide,12,1,8.33
+copper,"dibenz[a,h]anthracene",12,0,0.0
+copper,dibenzanthracene,12,0,0.0
+copper,didymo,12,0,0.0
+copper,dimethylselenoxide,12,0,0.0
+copper,doc,12,0,0.0
+copper,dust,12,1,8.33
+copper,dustfall,12,4,33.33
+copper,dustfall inorganic,12,0,0.0
+copper,dustfall inorganic particulate,12,1,8.33
+copper,dustfall particulate,12,0,0.0
+copper,eph,12,0,0.0
+copper,eph 19-32,12,0,0.0
+copper,eph10-19,12,0,0.0
+copper,eph19-32,12,0,0.0
+copper,ephw,12,0,0.0
+copper,ephw10-19,12,0,0.0
+copper,ephwc10-19,12,0,0.0
+copper,escherichia coli,12,0,0.0
+copper,ethylbenzene,12,0,0.0
+copper,exempt petroleum hydrocarbons,12,0,0.0
+copper,explosives,12,0,0.0
+copper,extractable petroleum hydrocarbons,12,0,0.0
+copper,fecal coliforms,12,0,0.0
+copper,filamentous green algae,12,1,8.33
+copper,fine particulate matter,12,1,8.33
+copper,fixed dustfall,12,1,8.33
+copper,fluorene,12,0,0.0
+copper,fluoride,12,3,25.0
+copper,fluorine,12,0,0.0
+copper,free cyanide,12,0,0.0
+copper,free silica,12,0,0.0
+copper,fugitive dust,12,0,0.0
+copper,fugitive dustfall,12,0,0.0
+copper,gallium,12,0,0.0
+copper,germanium,12,0,0.0
+copper,gold,12,1,8.33
+copper,hafnium,12,0,0.0
+copper,hardness,12,5,41.67
+copper,heavy end petroleum hydrocarbons,12,0,0.0
+copper,heavy extractable petroleum hydrocarbons,12,0,0.0
+copper,heph,12,0,0.0
+copper,hexavalent chromium,12,1,8.33
+copper,hydraulic oil,12,0,0.0
+copper,hydrocarbon,12,0,0.0
+copper,hydrocarbon analytes,12,0,0.0
+copper,hydrocarbon contamination,12,0,0.0
+copper,hydrocarbons,12,1,8.33
+copper,hydrogen sulphide,12,1,8.33
+copper,indium,12,0,0.0
+copper,inorganic dustfall,12,0,0.0
+copper,inorganic nitrogen,12,1,8.33
+copper,inorganic nitrogen species,12,0,0.0
+copper,insects,12,0,0.0
+copper,iron,12,10,83.33
+copper,iron oxidizing bacteria,12,0,0.0
+copper,isopropanol,12,0,0.0
+copper,jarosite,12,0,0.0
+copper,kjeldahl,12,0,0.0
+copper,kjeldahl nitrogen,12,0,0.0
+copper,lanthanum,12,1,8.33
+copper,leachable calcium,12,0,0.0
+copper,leachable sulphide,12,0,0.0
+copper,lead,12,7,58.33
+copper,leph,12,0,0.0
+copper,lephs,12,0,0.0
+copper,lephw,12,0,0.0
+copper,light end petroleum hydrocarbons,12,0,0.0
+copper,light evaporated petroleum hydrocarbons,12,0,0.0
+copper,light extractable petroleum hydrocarbons,12,0,0.0
+copper,lithium,12,2,16.67
+copper,lutetium,12,0,0.0
+copper,magnesium,12,5,41.67
+copper,manganese,12,8,66.67
+copper,mercury,12,6,50.0
+copper,metal,12,0,0.0
+copper,methylmercury,12,0,0.0
+copper,methylnaphthalene,12,0,0.0
+copper,methylseleninic acid,12,0,0.0
+copper,mobile nonaqueous phase liquid,12,0,0.0
+copper,molybdenum,12,9,75.0
+copper,montmorillonite dust,12,0,0.0
+copper,mw3,12,1,8.33
+copper,naphthalene,12,0,0.0
+copper,nickel,12,7,58.33
+copper,niobium,12,0,0.0
+copper,nitrate,12,5,41.67
+copper,nitrate as nitrogen,12,0,0.0
+copper,nitrate plus nitrite,12,1,8.33
+copper,nitrite,12,5,41.67
+copper,nitrite as nitrogen,12,0,0.0
+copper,nitrite nitrogen compounds,12,0,0.0
+copper,nitrogen,12,6,50.0
+copper,nitrogen compounds,12,0,0.0
+copper,nitrogen species,12,1,8.33
+copper,nutrients,12,0,0.0
+copper,oil,12,0,0.0
+copper,organic carbon,12,1,8.33
+copper,organic contamination,12,0,0.0
+copper,organophosphate,12,1,8.33
+copper,organoselenium,12,0,0.0
+copper,organoselenium species,12,0,0.0
+copper,orthophosphate,12,1,8.33
+copper,oxygen,12,1,8.33
+copper,particulate matter,12,2,16.67
+copper,partisol,12,0,0.0
+copper,periphyton biomass,12,0,0.0
+copper,petroleum hydrocarbons,12,0,0.0
+copper,ph,12,0,0.0
+copper,phenanthrene,12,0,0.0
+copper,phosphate,12,2,16.67
+copper,phosphorus,12,6,50.0
+copper,pm10,12,3,25.0
+copper,pm2.5,12,3,25.0
+copper,poc,12,0,0.0
+copper,pocs,12,0,0.0
+copper,pollen,12,0,0.0
+copper,polychlorinated biphenyls,12,0,0.0
+copper,polycyclic aromatic hydrocarbons,12,0,0.0
+copper,popcs,12,0,0.0
+copper,potassium,12,4,33.33
+copper,pyrene,12,0,0.0
+copper,quinoline,12,0,0.0
+copper,quinolone,12,0,0.0
+copper,radium-226,12,1,8.33
+copper,reactive iron sulphide,12,0,0.0
+copper,reduced iron,12,0,0.0
+copper,residual sulphide,12,0,0.0
+copper,rhenium,12,1,8.33
+copper,rubidium,12,0,0.0
+copper,sad cyanide,12,0,0.0
+copper,salt,12,0,0.0
+copper,sc-sobeknp,12,0,0.0
+copper,sediment,12,0,0.0
+copper,selenate,12,0,0.0
+copper,selenite,12,0,0.0
+copper,selenium,12,9,75.0
+copper,silica,12,0,0.0
+copper,silicon,12,0,0.0
+copper,silver,12,5,41.67
+copper,sobeknp,12,0,0.0
+copper,sodium,12,6,50.0
+copper,solids,12,2,16.67
+copper,soluble arsenic,12,0,0.0
+copper,soluble organic matter,12,1,8.33
+copper,soluble reactive phosphorus,12,1,8.33
+copper,specific conductivity,12,3,25.0
+copper,spo,12,0,0.0
+copper,strong acid dissociable cyanide,12,0,0.0
+copper,strontium,12,4,33.33
+copper,sulphate,12,8,66.67
+copper,sulphate sulphur,12,0,0.0
+copper,sulphide,12,1,8.33
+copper,sulphide as h2s,12,0,0.0
+copper,sulphide as sulphur,12,0,0.0
+copper,sulphur,12,4,33.33
+copper,sulphur dioxide,12,0,0.0
+copper,suspended particles,12,0,0.0
+copper,suspended particulate,12,0,0.0
+copper,suspended sediment,12,0,0.0
+copper,suspended solids,12,8,66.67
+copper,t-ai,12,0,0.0
+copper,tds,12,1,8.33
+copper,tellurium,12,1,8.33
+copper,thallium,12,2,16.67
+copper,thiocyanate,12,0,0.0
+copper,thiosalts,12,0,0.0
+copper,thorium,12,0,0.0
+copper,tin,12,1,8.33
+copper,titanium,12,2,16.67
+copper,tnpr,12,0,0.0
+copper,toluene,12,0,0.0
+copper,tp4,12,0,0.0
+copper,tsp,12,2,16.67
+copper,tungsten,12,2,16.67
+copper,turbidity,12,3,25.0
+copper,unionized ammonia,12,1,8.33
+copper,uranium,12,4,33.33
+copper,vanadium,12,4,33.33
+copper,vhw,12,0,0.0
+copper,volatile component,12,0,0.0
+copper,volatile dustfall,12,0,0.0
+copper,volatile organic compounds,12,0,0.0
+copper,volatile organic dustfall,12,1,8.33
+copper,volatile petroleum hydrocarbons,12,0,0.0
+copper,vph,12,0,0.0
+copper,vphs,12,0,0.0
+copper,vphw,12,0,0.0
+copper,wad,12,0,0.0
+copper,water-available cyanide,12,0,0.0
+copper,weak acid dissociable cyanide,12,0,0.0
+copper,xylene,12,0,0.0
+copper,xylenes,12,0,0.0
+copper,ytterbium,12,0,0.0
+copper,zinc,12,9,75.0
+copper,zirconium,12,1,8.33
+molybdenum,1-methylnaphthalene,4,0,0.0
+molybdenum,2-methylnaphthalene,4,0,0.0
+molybdenum,2-methylnaphtlene,4,0,0.0
+molybdenum,acenaphthene,4,0,0.0
+molybdenum,acenaphthylene,4,0,0.0
+molybdenum,acid potential,4,0,0.0
+molybdenum,acid-soluble sulphate-sulphur,4,0,0.0
+molybdenum,acidity,4,0,0.0
+molybdenum,alkalinity,4,0,0.0
+molybdenum,aluminium,4,3,75.0
+molybdenum,aluminium nitrate,4,0,0.0
+molybdenum,ammonia,4,2,50.0
+molybdenum,ammonia as nitrogen,4,1,25.0
+molybdenum,ammonium nitrate,4,0,0.0
+molybdenum,ammonium nitrogen,4,0,0.0
+molybdenum,antimony,4,2,50.0
+molybdenum,arsenic,4,3,75.0
+molybdenum,atp,4,0,0.0
+molybdenum,barium,4,1,25.0
+molybdenum,barium sulphate,4,0,0.0
+molybdenum,benthic invertebrate abundance,4,0,0.0
+molybdenum,benzene,4,0,0.0
+molybdenum,benzofluoranthene,4,0,0.0
+molybdenum,benzopyrene,4,0,0.0
+molybdenum,beryllium,4,3,75.0
+molybdenum,bicarbonate,4,0,0.0
+molybdenum,bicarbonate alkalinity,4,0,0.0
+molybdenum,bioavailable phosphorus,4,0,0.0
+molybdenum,biochemical oxygen demand,4,0,0.0
+molybdenum,bismuth,4,0,0.0
+molybdenum,boron,4,2,50.0
+molybdenum,bromide,4,0,0.0
+molybdenum,btex,4,0,0.0
+molybdenum,cadmium,4,3,75.0
+molybdenum,calcite,4,0,0.0
+molybdenum,calcium,4,1,25.0
+molybdenum,calcium carbonate,4,1,25.0
+molybdenum,cesium,4,0,0.0
+molybdenum,chemical oxygen demand,4,0,0.0
+molybdenum,chloride,4,2,50.0
+molybdenum,chlorine,4,0,0.0
+molybdenum,chlorophyll a,4,0,0.0
+molybdenum,chromium,4,4,100.0
+molybdenum,chrysotile,4,0,0.0
+molybdenum,chrysotile fibre,4,0,0.0
+molybdenum,ci,4,0,0.0
+molybdenum,"cis-1,2-dichloroethylene",4,0,0.0
+molybdenum,cnp/ap,4,0,0.0
+molybdenum,coal dust,4,0,0.0
+molybdenum,cobalt,4,3,75.0
+molybdenum,coi,4,0,0.0
+molybdenum,coliform bacteria,4,0,0.0
+molybdenum,coliforms,4,0,0.0
+molybdenum,combustible dust,4,0,0.0
+molybdenum,combustible dustfall,4,0,0.0
+molybdenum,combustible volatile organic material,4,0,0.0
+molybdenum,conifer needles,4,0,0.0
+molybdenum,copc,4,1,25.0
+molybdenum,copper,4,4,100.0
+molybdenum,cyanide,4,1,25.0
+molybdenum,"dibenz[a,h]anthracene",4,0,0.0
+molybdenum,dibenzanthracene,4,0,0.0
+molybdenum,didymo,4,0,0.0
+molybdenum,dimethylselenoxide,4,0,0.0
+molybdenum,doc,4,0,0.0
+molybdenum,dust,4,0,0.0
+molybdenum,dustfall,4,0,0.0
+molybdenum,dustfall inorganic,4,0,0.0
+molybdenum,dustfall inorganic particulate,4,0,0.0
+molybdenum,dustfall particulate,4,0,0.0
+molybdenum,eph,4,0,0.0
+molybdenum,eph 19-32,4,0,0.0
+molybdenum,eph10-19,4,0,0.0
+molybdenum,eph19-32,4,0,0.0
+molybdenum,ephw,4,0,0.0
+molybdenum,ephw10-19,4,0,0.0
+molybdenum,ephwc10-19,4,0,0.0
+molybdenum,escherichia coli,4,0,0.0
+molybdenum,ethylbenzene,4,0,0.0
+molybdenum,exempt petroleum hydrocarbons,4,0,0.0
+molybdenum,explosives,4,0,0.0
+molybdenum,extractable petroleum hydrocarbons,4,0,0.0
+molybdenum,fecal coliforms,4,0,0.0
+molybdenum,filamentous green algae,4,0,0.0
+molybdenum,fine particulate matter,4,0,0.0
+molybdenum,fixed dustfall,4,0,0.0
+molybdenum,fluorene,4,0,0.0
+molybdenum,fluoride,4,3,75.0
+molybdenum,fluorine,4,0,0.0
+molybdenum,free cyanide,4,1,25.0
+molybdenum,free silica,4,0,0.0
+molybdenum,fugitive dust,4,0,0.0
+molybdenum,fugitive dustfall,4,0,0.0
+molybdenum,gallium,4,0,0.0
+molybdenum,germanium,4,0,0.0
+molybdenum,gold,4,0,0.0
+molybdenum,hafnium,4,0,0.0
+molybdenum,hardness,4,2,50.0
+molybdenum,heavy end petroleum hydrocarbons,4,0,0.0
+molybdenum,heavy extractable petroleum hydrocarbons,4,0,0.0
+molybdenum,heph,4,0,0.0
+molybdenum,hexavalent chromium,4,3,75.0
+molybdenum,hydraulic oil,4,0,0.0
+molybdenum,hydrocarbon,4,0,0.0
+molybdenum,hydrocarbon analytes,4,0,0.0
+molybdenum,hydrocarbon contamination,4,0,0.0
+molybdenum,hydrocarbons,4,0,0.0
+molybdenum,hydrogen sulphide,4,0,0.0
+molybdenum,indium,4,0,0.0
+molybdenum,inorganic dustfall,4,0,0.0
+molybdenum,inorganic nitrogen,4,0,0.0
+molybdenum,inorganic nitrogen species,4,0,0.0
+molybdenum,insects,4,0,0.0
+molybdenum,iron,4,3,75.0
+molybdenum,iron oxidizing bacteria,4,0,0.0
+molybdenum,isopropanol,4,0,0.0
+molybdenum,jarosite,4,0,0.0
+molybdenum,kjeldahl,4,0,0.0
+molybdenum,kjeldahl nitrogen,4,0,0.0
+molybdenum,lanthanum,4,1,25.0
+molybdenum,leachable calcium,4,0,0.0
+molybdenum,leachable sulphide,4,0,0.0
+molybdenum,lead,4,1,25.0
+molybdenum,leph,4,0,0.0
+molybdenum,lephs,4,0,0.0
+molybdenum,lephw,4,0,0.0
+molybdenum,light end petroleum hydrocarbons,4,0,0.0
+molybdenum,light evaporated petroleum hydrocarbons,4,0,0.0
+molybdenum,light extractable petroleum hydrocarbons,4,0,0.0
+molybdenum,lithium,4,0,0.0
+molybdenum,lutetium,4,0,0.0
+molybdenum,magnesium,4,2,50.0
+molybdenum,manganese,4,3,75.0
+molybdenum,mercury,4,3,75.0
+molybdenum,metal,4,1,25.0
+molybdenum,methylmercury,4,0,0.0
+molybdenum,methylnaphthalene,4,0,0.0
+molybdenum,methylseleninic acid,4,0,0.0
+molybdenum,mobile nonaqueous phase liquid,4,0,0.0
+molybdenum,molybdenum,4,3,75.0
+molybdenum,montmorillonite dust,4,0,0.0
+molybdenum,mw3,4,0,0.0
+molybdenum,naphthalene,4,0,0.0
+molybdenum,nickel,4,3,75.0
+molybdenum,niobium,4,0,0.0
+molybdenum,nitrate,4,2,50.0
+molybdenum,nitrate as nitrogen,4,1,25.0
+molybdenum,nitrate plus nitrite,4,0,0.0
+molybdenum,nitrite,4,3,75.0
+molybdenum,nitrite as nitrogen,4,0,0.0
+molybdenum,nitrite nitrogen compounds,4,0,0.0
+molybdenum,nitrogen,4,1,25.0
+molybdenum,nitrogen compounds,4,0,0.0
+molybdenum,nitrogen species,4,0,0.0
+molybdenum,nutrients,4,1,25.0
+molybdenum,oil,4,0,0.0
+molybdenum,organic carbon,4,0,0.0
+molybdenum,organic contamination,4,0,0.0
+molybdenum,organophosphate,4,0,0.0
+molybdenum,organoselenium,4,0,0.0
+molybdenum,organoselenium species,4,0,0.0
+molybdenum,orthophosphate,4,1,25.0
+molybdenum,oxygen,4,1,25.0
+molybdenum,particulate matter,4,0,0.0
+molybdenum,partisol,4,0,0.0
+molybdenum,periphyton biomass,4,0,0.0
+molybdenum,petroleum hydrocarbons,4,0,0.0
+molybdenum,ph,4,0,0.0
+molybdenum,phenanthrene,4,0,0.0
+molybdenum,phosphate,4,0,0.0
+molybdenum,phosphorus,4,3,75.0
+molybdenum,pm10,4,0,0.0
+molybdenum,pm2.5,4,0,0.0
+molybdenum,poc,4,0,0.0
+molybdenum,pocs,4,0,0.0
+molybdenum,pollen,4,0,0.0
+molybdenum,polychlorinated biphenyls,4,0,0.0
+molybdenum,polycyclic aromatic hydrocarbons,4,0,0.0
+molybdenum,popcs,4,0,0.0
+molybdenum,potassium,4,1,25.0
+molybdenum,pyrene,4,0,0.0
+molybdenum,quinoline,4,0,0.0
+molybdenum,quinolone,4,0,0.0
+molybdenum,radium-226,4,0,0.0
+molybdenum,reactive iron sulphide,4,0,0.0
+molybdenum,reduced iron,4,0,0.0
+molybdenum,residual sulphide,4,0,0.0
+molybdenum,rhenium,4,0,0.0
+molybdenum,rubidium,4,0,0.0
+molybdenum,sad cyanide,4,0,0.0
+molybdenum,salt,4,1,25.0
+molybdenum,sc-sobeknp,4,0,0.0
+molybdenum,sediment,4,0,0.0
+molybdenum,selenate,4,0,0.0
+molybdenum,selenite,4,0,0.0
+molybdenum,selenium,4,2,50.0
+molybdenum,silica,4,0,0.0
+molybdenum,silicon,4,1,25.0
+molybdenum,silver,4,2,50.0
+molybdenum,sobeknp,4,0,0.0
+molybdenum,sodium,4,2,50.0
+molybdenum,solids,4,2,50.0
+molybdenum,soluble arsenic,4,0,0.0
+molybdenum,soluble organic matter,4,0,0.0
+molybdenum,soluble reactive phosphorus,4,0,0.0
+molybdenum,specific conductivity,4,2,50.0
+molybdenum,spo,4,1,25.0
+molybdenum,strong acid dissociable cyanide,4,0,0.0
+molybdenum,strontium,4,1,25.0
+molybdenum,sulphate,4,3,75.0
+molybdenum,sulphate sulphur,4,0,0.0
+molybdenum,sulphide,4,1,25.0
+molybdenum,sulphide as h2s,4,0,0.0
+molybdenum,sulphide as sulphur,4,0,0.0
+molybdenum,sulphur,4,1,25.0
+molybdenum,sulphur dioxide,4,0,0.0
+molybdenum,suspended particles,4,0,0.0
+molybdenum,suspended particulate,4,0,0.0
+molybdenum,suspended sediment,4,0,0.0
+molybdenum,suspended solids,4,3,75.0
+molybdenum,t-ai,4,0,0.0
+molybdenum,tds,4,1,25.0
+molybdenum,tellurium,4,0,0.0
+molybdenum,thallium,4,0,0.0
+molybdenum,thiocyanate,4,0,0.0
+molybdenum,thiosalts,4,0,0.0
+molybdenum,thorium,4,0,0.0
+molybdenum,tin,4,1,25.0
+molybdenum,titanium,4,1,25.0
+molybdenum,tnpr,4,0,0.0
+molybdenum,toluene,4,0,0.0
+molybdenum,tp4,4,0,0.0
+molybdenum,tsp,4,0,0.0
+molybdenum,tungsten,4,0,0.0
+molybdenum,turbidity,4,1,25.0
+molybdenum,unionized ammonia,4,0,0.0
+molybdenum,uranium,4,3,75.0
+molybdenum,vanadium,4,0,0.0
+molybdenum,vhw,4,0,0.0
+molybdenum,volatile component,4,0,0.0
+molybdenum,volatile dustfall,4,0,0.0
+molybdenum,volatile organic compounds,4,0,0.0
+molybdenum,volatile organic dustfall,4,0,0.0
+molybdenum,volatile petroleum hydrocarbons,4,0,0.0
+molybdenum,vph,4,0,0.0
+molybdenum,vphs,4,0,0.0
+molybdenum,vphw,4,0,0.0
+molybdenum,wad,4,1,25.0
+molybdenum,water-available cyanide,4,1,25.0
+molybdenum,weak acid dissociable cyanide,4,1,25.0
+molybdenum,xylene,4,0,0.0
+molybdenum,xylenes,4,0,0.0
+molybdenum,ytterbium,4,0,0.0
+molybdenum,zinc,4,3,75.0
+molybdenum,zirconium,4,0,0.0
+silver,1-methylnaphthalene,4,0,0.0
+silver,2-methylnaphthalene,4,0,0.0
+silver,2-methylnaphtlene,4,0,0.0
+silver,acenaphthene,4,0,0.0
+silver,acenaphthylene,4,0,0.0
+silver,acid potential,4,0,0.0
+silver,acid-soluble sulphate-sulphur,4,0,0.0
+silver,acidity,4,1,25.0
+silver,alkalinity,4,2,50.0
+silver,aluminium,4,3,75.0
+silver,aluminium nitrate,4,0,0.0
+silver,ammonia,4,1,25.0
+silver,ammonia as nitrogen,4,0,0.0
+silver,ammonium nitrate,4,0,0.0
+silver,ammonium nitrogen,4,0,0.0
+silver,antimony,4,2,50.0
+silver,arsenic,4,2,50.0
+silver,atp,4,0,0.0
+silver,barium,4,2,50.0
+silver,barium sulphate,4,0,0.0
+silver,benthic invertebrate abundance,4,0,0.0
+silver,benzene,4,0,0.0
+silver,benzofluoranthene,4,0,0.0
+silver,benzopyrene,4,0,0.0
+silver,beryllium,4,1,25.0
+silver,bicarbonate,4,0,0.0
+silver,bicarbonate alkalinity,4,0,0.0
+silver,bioavailable phosphorus,4,1,25.0
+silver,biochemical oxygen demand,4,0,0.0
+silver,bismuth,4,1,25.0
+silver,boron,4,2,50.0
+silver,bromide,4,0,0.0
+silver,btex,4,0,0.0
+silver,cadmium,4,2,50.0
+silver,calcite,4,0,0.0
+silver,calcium,4,3,75.0
+silver,calcium carbonate,4,0,0.0
+silver,cesium,4,0,0.0
+silver,chemical oxygen demand,4,0,0.0
+silver,chloride,4,0,0.0
+silver,chlorine,4,0,0.0
+silver,chlorophyll a,4,0,0.0
+silver,chromium,4,2,50.0
+silver,chrysotile,4,0,0.0
+silver,chrysotile fibre,4,0,0.0
+silver,ci,4,0,0.0
+silver,"cis-1,2-dichloroethylene",4,0,0.0
+silver,cnp/ap,4,0,0.0
+silver,coal dust,4,0,0.0
+silver,cobalt,4,2,50.0
+silver,coi,4,0,0.0
+silver,coliform bacteria,4,0,0.0
+silver,coliforms,4,0,0.0
+silver,combustible dust,4,0,0.0
+silver,combustible dustfall,4,0,0.0
+silver,combustible volatile organic material,4,0,0.0
+silver,conifer needles,4,0,0.0
+silver,copc,4,0,0.0
+silver,copper,4,3,75.0
+silver,cyanide,4,0,0.0
+silver,"dibenz[a,h]anthracene",4,0,0.0
+silver,dibenzanthracene,4,0,0.0
+silver,didymo,4,0,0.0
+silver,dimethylselenoxide,4,0,0.0
+silver,doc,4,0,0.0
+silver,dust,4,0,0.0
+silver,dustfall,4,0,0.0
+silver,dustfall inorganic,4,0,0.0
+silver,dustfall inorganic particulate,4,0,0.0
+silver,dustfall particulate,4,0,0.0
+silver,eph,4,0,0.0
+silver,eph 19-32,4,0,0.0
+silver,eph10-19,4,0,0.0
+silver,eph19-32,4,0,0.0
+silver,ephw,4,0,0.0
+silver,ephw10-19,4,0,0.0
+silver,ephwc10-19,4,0,0.0
+silver,escherichia coli,4,0,0.0
+silver,ethylbenzene,4,0,0.0
+silver,exempt petroleum hydrocarbons,4,0,0.0
+silver,explosives,4,0,0.0
+silver,extractable petroleum hydrocarbons,4,0,0.0
+silver,fecal coliforms,4,0,0.0
+silver,filamentous green algae,4,0,0.0
+silver,fine particulate matter,4,0,0.0
+silver,fixed dustfall,4,0,0.0
+silver,fluorene,4,0,0.0
+silver,fluoride,4,1,25.0
+silver,fluorine,4,0,0.0
+silver,free cyanide,4,0,0.0
+silver,free silica,4,0,0.0
+silver,fugitive dust,4,0,0.0
+silver,fugitive dustfall,4,0,0.0
+silver,gallium,4,0,0.0
+silver,germanium,4,0,0.0
+silver,gold,4,0,0.0
+silver,hafnium,4,0,0.0
+silver,hardness,4,1,25.0
+silver,heavy end petroleum hydrocarbons,4,0,0.0
+silver,heavy extractable petroleum hydrocarbons,4,0,0.0
+silver,heph,4,1,25.0
+silver,hexavalent chromium,4,0,0.0
+silver,hydraulic oil,4,0,0.0
+silver,hydrocarbon,4,0,0.0
+silver,hydrocarbon analytes,4,1,25.0
+silver,hydrocarbon contamination,4,0,0.0
+silver,hydrocarbons,4,0,0.0
+silver,hydrogen sulphide,4,0,0.0
+silver,indium,4,0,0.0
+silver,inorganic dustfall,4,0,0.0
+silver,inorganic nitrogen,4,0,0.0
+silver,inorganic nitrogen species,4,0,0.0
+silver,insects,4,0,0.0
+silver,iron,4,2,50.0
+silver,iron oxidizing bacteria,4,0,0.0
+silver,isopropanol,4,0,0.0
+silver,jarosite,4,1,25.0
+silver,kjeldahl,4,0,0.0
+silver,kjeldahl nitrogen,4,0,0.0
+silver,lanthanum,4,0,0.0
+silver,leachable calcium,4,0,0.0
+silver,leachable sulphide,4,0,0.0
+silver,lead,4,2,50.0
+silver,leph,4,0,0.0
+silver,lephs,4,0,0.0
+silver,lephw,4,0,0.0
+silver,light end petroleum hydrocarbons,4,0,0.0
+silver,light evaporated petroleum hydrocarbons,4,0,0.0
+silver,light extractable petroleum hydrocarbons,4,0,0.0
+silver,lithium,4,0,0.0
+silver,lutetium,4,0,0.0
+silver,magnesium,4,3,75.0
+silver,manganese,4,3,75.0
+silver,mercury,4,2,50.0
+silver,metal,4,0,0.0
+silver,methylmercury,4,1,25.0
+silver,methylnaphthalene,4,0,0.0
+silver,methylseleninic acid,4,0,0.0
+silver,mobile nonaqueous phase liquid,4,0,0.0
+silver,molybdenum,4,3,75.0
+silver,montmorillonite dust,4,0,0.0
+silver,mw3,4,0,0.0
+silver,naphthalene,4,0,0.0
+silver,nickel,4,2,50.0
+silver,niobium,4,0,0.0
+silver,nitrate,4,1,25.0
+silver,nitrate as nitrogen,4,0,0.0
+silver,nitrate plus nitrite,4,1,25.0
+silver,nitrite,4,1,25.0
+silver,nitrite as nitrogen,4,0,0.0
+silver,nitrite nitrogen compounds,4,1,25.0
+silver,nitrogen,4,1,25.0
+silver,nitrogen compounds,4,0,0.0
+silver,nitrogen species,4,0,0.0
+silver,nutrients,4,0,0.0
+silver,oil,4,0,0.0
+silver,organic carbon,4,0,0.0
+silver,organic contamination,4,0,0.0
+silver,organophosphate,4,0,0.0
+silver,organoselenium,4,0,0.0
+silver,organoselenium species,4,0,0.0
+silver,orthophosphate,4,0,0.0
+silver,oxygen,4,0,0.0
+silver,particulate matter,4,0,0.0
+silver,partisol,4,0,0.0
+silver,periphyton biomass,4,0,0.0
+silver,petroleum hydrocarbons,4,0,0.0
+silver,ph,4,0,0.0
+silver,phenanthrene,4,0,0.0
+silver,phosphate,4,1,25.0
+silver,phosphorus,4,2,50.0
+silver,pm10,4,1,25.0
+silver,pm2.5,4,1,25.0
+silver,poc,4,0,0.0
+silver,pocs,4,0,0.0
+silver,pollen,4,0,0.0
+silver,polychlorinated biphenyls,4,0,0.0
+silver,polycyclic aromatic hydrocarbons,4,0,0.0
+silver,popcs,4,0,0.0
+silver,potassium,4,2,50.0
+silver,pyrene,4,0,0.0
+silver,quinoline,4,0,0.0
+silver,quinolone,4,0,0.0
+silver,radium-226,4,0,0.0
+silver,reactive iron sulphide,4,0,0.0
+silver,reduced iron,4,0,0.0
+silver,residual sulphide,4,0,0.0
+silver,rhenium,4,0,0.0
+silver,rubidium,4,0,0.0
+silver,sad cyanide,4,0,0.0
+silver,salt,4,0,0.0
+silver,sc-sobeknp,4,0,0.0
+silver,sediment,4,0,0.0
+silver,selenate,4,0,0.0
+silver,selenite,4,0,0.0
+silver,selenium,4,2,50.0
+silver,silica,4,0,0.0
+silver,silicon,4,1,25.0
+silver,silver,4,2,50.0
+silver,sobeknp,4,0,0.0
+silver,sodium,4,1,25.0
+silver,solids,4,0,0.0
+silver,soluble arsenic,4,0,0.0
+silver,soluble organic matter,4,0,0.0
+silver,soluble reactive phosphorus,4,0,0.0
+silver,specific conductivity,4,0,0.0
+silver,spo,4,0,0.0
+silver,strong acid dissociable cyanide,4,0,0.0
+silver,strontium,4,2,50.0
+silver,sulphate,4,2,50.0
+silver,sulphate sulphur,4,0,0.0
+silver,sulphide,4,1,25.0
+silver,sulphide as h2s,4,0,0.0
+silver,sulphide as sulphur,4,1,25.0
+silver,sulphur,4,2,50.0
+silver,sulphur dioxide,4,0,0.0
+silver,suspended particles,4,0,0.0
+silver,suspended particulate,4,0,0.0
+silver,suspended sediment,4,0,0.0
+silver,suspended solids,4,2,50.0
+silver,t-ai,4,0,0.0
+silver,tds,4,0,0.0
+silver,tellurium,4,0,0.0
+silver,thallium,4,2,50.0
+silver,thiocyanate,4,0,0.0
+silver,thiosalts,4,0,0.0
+silver,thorium,4,0,0.0
+silver,tin,4,0,0.0
+silver,titanium,4,1,25.0
+silver,tnpr,4,0,0.0
+silver,toluene,4,0,0.0
+silver,tp4,4,0,0.0
+silver,tsp,4,1,25.0
+silver,tungsten,4,1,25.0
+silver,turbidity,4,0,0.0
+silver,unionized ammonia,4,0,0.0
+silver,uranium,4,1,25.0
+silver,vanadium,4,0,0.0
+silver,vhw,4,0,0.0
+silver,volatile component,4,0,0.0
+silver,volatile dustfall,4,0,0.0
+silver,volatile organic compounds,4,0,0.0
+silver,volatile organic dustfall,4,0,0.0
+silver,volatile petroleum hydrocarbons,4,0,0.0
+silver,vph,4,0,0.0
+silver,vphs,4,0,0.0
+silver,vphw,4,0,0.0
+silver,wad,4,0,0.0
+silver,water-available cyanide,4,0,0.0
+silver,weak acid dissociable cyanide,4,0,0.0
+silver,xylene,4,0,0.0
+silver,xylenes,4,0,0.0
+silver,ytterbium,4,0,0.0
+silver,zinc,4,2,50.0
+silver,zirconium,4,1,25.0
+zinc,1-methylnaphthalene,4,1,25.0
+zinc,2-methylnaphthalene,4,1,25.0
+zinc,2-methylnaphtlene,4,0,0.0
+zinc,acenaphthene,4,0,0.0
+zinc,acenaphthylene,4,0,0.0
+zinc,acid potential,4,0,0.0
+zinc,acid-soluble sulphate-sulphur,4,0,0.0
+zinc,acidity,4,0,0.0
+zinc,alkalinity,4,0,0.0
+zinc,aluminium,4,3,75.0
+zinc,aluminium nitrate,4,0,0.0
+zinc,ammonia,4,1,25.0
+zinc,ammonia as nitrogen,4,1,25.0
+zinc,ammonium nitrate,4,0,0.0
+zinc,ammonium nitrogen,4,0,0.0
+zinc,antimony,4,1,25.0
+zinc,arsenic,4,3,75.0
+zinc,atp,4,1,25.0
+zinc,barium,4,3,75.0
+zinc,barium sulphate,4,0,0.0
+zinc,benthic invertebrate abundance,4,0,0.0
+zinc,benzene,4,0,0.0
+zinc,benzofluoranthene,4,1,25.0
+zinc,benzopyrene,4,0,0.0
+zinc,beryllium,4,2,50.0
+zinc,bicarbonate,4,0,0.0
+zinc,bicarbonate alkalinity,4,0,0.0
+zinc,bioavailable phosphorus,4,0,0.0
+zinc,biochemical oxygen demand,4,1,25.0
+zinc,bismuth,4,0,0.0
+zinc,boron,4,1,25.0
+zinc,bromide,4,0,0.0
+zinc,btex,4,0,0.0
+zinc,cadmium,4,4,100.0
+zinc,calcite,4,0,0.0
+zinc,calcium,4,2,50.0
+zinc,calcium carbonate,4,0,0.0
+zinc,cesium,4,0,0.0
+zinc,chemical oxygen demand,4,0,0.0
+zinc,chloride,4,0,0.0
+zinc,chlorine,4,1,25.0
+zinc,chlorophyll a,4,0,0.0
+zinc,chromium,4,2,50.0
+zinc,chrysotile,4,0,0.0
+zinc,chrysotile fibre,4,0,0.0
+zinc,ci,4,0,0.0
+zinc,"cis-1,2-dichloroethylene",4,0,0.0
+zinc,cnp/ap,4,0,0.0
+zinc,coal dust,4,0,0.0
+zinc,cobalt,4,2,50.0
+zinc,coi,4,1,25.0
+zinc,coliform bacteria,4,0,0.0
+zinc,coliforms,4,0,0.0
+zinc,combustible dust,4,0,0.0
+zinc,combustible dustfall,4,0,0.0
+zinc,combustible volatile organic material,4,0,0.0
+zinc,conifer needles,4,0,0.0
+zinc,copc,4,0,0.0
+zinc,copper,4,3,75.0
+zinc,cyanide,4,0,0.0
+zinc,"dibenz[a,h]anthracene",4,0,0.0
+zinc,dibenzanthracene,4,1,25.0
+zinc,didymo,4,0,0.0
+zinc,dimethylselenoxide,4,0,0.0
+zinc,doc,4,0,0.0
+zinc,dust,4,0,0.0
+zinc,dustfall,4,0,0.0
+zinc,dustfall inorganic,4,0,0.0
+zinc,dustfall inorganic particulate,4,0,0.0
+zinc,dustfall particulate,4,0,0.0
+zinc,eph,4,1,25.0
+zinc,eph 19-32,4,0,0.0
+zinc,eph10-19,4,0,0.0
+zinc,eph19-32,4,0,0.0
+zinc,ephw,4,1,25.0
+zinc,ephw10-19,4,0,0.0
+zinc,ephwc10-19,4,0,0.0
+zinc,escherichia coli,4,0,0.0
+zinc,ethylbenzene,4,0,0.0
+zinc,exempt petroleum hydrocarbons,4,0,0.0
+zinc,explosives,4,0,0.0
+zinc,extractable petroleum hydrocarbons,4,1,25.0
+zinc,fecal coliforms,4,0,0.0
+zinc,filamentous green algae,4,0,0.0
+zinc,fine particulate matter,4,0,0.0
+zinc,fixed dustfall,4,0,0.0
+zinc,fluorene,4,0,0.0
+zinc,fluoride,4,1,25.0
+zinc,fluorine,4,0,0.0
+zinc,free cyanide,4,0,0.0
+zinc,free silica,4,0,0.0
+zinc,fugitive dust,4,0,0.0
+zinc,fugitive dustfall,4,0,0.0
+zinc,gallium,4,0,0.0
+zinc,germanium,4,0,0.0
+zinc,gold,4,0,0.0
+zinc,hafnium,4,0,0.0
+zinc,hardness,4,1,25.0
+zinc,heavy end petroleum hydrocarbons,4,0,0.0
+zinc,heavy extractable petroleum hydrocarbons,4,0,0.0
+zinc,heph,4,0,0.0
+zinc,hexavalent chromium,4,0,0.0
+zinc,hydraulic oil,4,0,0.0
+zinc,hydrocarbon,4,1,25.0
+zinc,hydrocarbon analytes,4,0,0.0
+zinc,hydrocarbon contamination,4,0,0.0
+zinc,hydrocarbons,4,1,25.0
+zinc,hydrogen sulphide,4,0,0.0
+zinc,indium,4,0,0.0
+zinc,inorganic dustfall,4,0,0.0
+zinc,inorganic nitrogen,4,0,0.0
+zinc,inorganic nitrogen species,4,0,0.0
+zinc,insects,4,0,0.0
+zinc,iron,4,3,75.0
+zinc,iron oxidizing bacteria,4,0,0.0
+zinc,isopropanol,4,0,0.0
+zinc,jarosite,4,0,0.0
+zinc,kjeldahl,4,0,0.0
+zinc,kjeldahl nitrogen,4,0,0.0
+zinc,lanthanum,4,0,0.0
+zinc,leachable calcium,4,0,0.0
+zinc,leachable sulphide,4,0,0.0
+zinc,lead,4,4,100.0
+zinc,leph,4,0,0.0
+zinc,lephs,4,0,0.0
+zinc,lephw,4,1,25.0
+zinc,light end petroleum hydrocarbons,4,0,0.0
+zinc,light evaporated petroleum hydrocarbons,4,0,0.0
+zinc,light extractable petroleum hydrocarbons,4,1,25.0
+zinc,lithium,4,1,25.0
+zinc,lutetium,4,0,0.0
+zinc,magnesium,4,2,50.0
+zinc,manganese,4,3,75.0
+zinc,mercury,4,2,50.0
+zinc,metal,4,2,50.0
+zinc,methylmercury,4,0,0.0
+zinc,methylnaphthalene,4,0,0.0
+zinc,methylseleninic acid,4,0,0.0
+zinc,mobile nonaqueous phase liquid,4,0,0.0
+zinc,molybdenum,4,1,25.0
+zinc,montmorillonite dust,4,0,0.0
+zinc,mw3,4,0,0.0
+zinc,naphthalene,4,0,0.0
+zinc,nickel,4,2,50.0
+zinc,niobium,4,0,0.0
+zinc,nitrate,4,2,50.0
+zinc,nitrate as nitrogen,4,0,0.0
+zinc,nitrate plus nitrite,4,1,25.0
+zinc,nitrite,4,1,25.0
+zinc,nitrite as nitrogen,4,0,0.0
+zinc,nitrite nitrogen compounds,4,0,0.0
+zinc,nitrogen,4,0,0.0
+zinc,nitrogen compounds,4,0,0.0
+zinc,nitrogen species,4,0,0.0
+zinc,nutrients,4,0,0.0
+zinc,oil,4,0,0.0
+zinc,organic carbon,4,0,0.0
+zinc,organic contamination,4,0,0.0
+zinc,organophosphate,4,0,0.0
+zinc,organoselenium,4,0,0.0
+zinc,organoselenium species,4,0,0.0
+zinc,orthophosphate,4,0,0.0
+zinc,oxygen,4,0,0.0
+zinc,particulate matter,4,0,0.0
+zinc,partisol,4,0,0.0
+zinc,periphyton biomass,4,0,0.0
+zinc,petroleum hydrocarbons,4,0,0.0
+zinc,ph,4,1,25.0
+zinc,phenanthrene,4,1,25.0
+zinc,phosphate,4,1,25.0
+zinc,phosphorus,4,1,25.0
+zinc,pm10,4,1,25.0
+zinc,pm2.5,4,0,0.0
+zinc,poc,4,0,0.0
+zinc,pocs,4,0,0.0
+zinc,pollen,4,0,0.0
+zinc,polychlorinated biphenyls,4,0,0.0
+zinc,polycyclic aromatic hydrocarbons,4,1,25.0
+zinc,popcs,4,0,0.0
+zinc,potassium,4,0,0.0
+zinc,pyrene,4,0,0.0
+zinc,quinoline,4,1,25.0
+zinc,quinolone,4,1,25.0
+zinc,radium-226,4,0,0.0
+zinc,reactive iron sulphide,4,1,25.0
+zinc,reduced iron,4,0,0.0
+zinc,residual sulphide,4,0,0.0
+zinc,rhenium,4,0,0.0
+zinc,rubidium,4,0,0.0
+zinc,sad cyanide,4,0,0.0
+zinc,salt,4,0,0.0
+zinc,sc-sobeknp,4,0,0.0
+zinc,sediment,4,0,0.0
+zinc,selenate,4,0,0.0
+zinc,selenite,4,0,0.0
+zinc,selenium,4,3,75.0
+zinc,silica,4,0,0.0
+zinc,silicon,4,0,0.0
+zinc,silver,4,2,50.0
+zinc,sobeknp,4,0,0.0
+zinc,sodium,4,1,25.0
+zinc,solids,4,0,0.0
+zinc,soluble arsenic,4,0,0.0
+zinc,soluble organic matter,4,0,0.0
+zinc,soluble reactive phosphorus,4,0,0.0
+zinc,specific conductivity,4,0,0.0
+zinc,spo,4,0,0.0
+zinc,strong acid dissociable cyanide,4,0,0.0
+zinc,strontium,4,2,50.0
+zinc,sulphate,4,3,75.0
+zinc,sulphate sulphur,4,0,0.0
+zinc,sulphide,4,0,0.0
+zinc,sulphide as h2s,4,0,0.0
+zinc,sulphide as sulphur,4,0,0.0
+zinc,sulphur,4,1,25.0
+zinc,sulphur dioxide,4,1,25.0
+zinc,suspended particles,4,0,0.0
+zinc,suspended particulate,4,0,0.0
+zinc,suspended sediment,4,1,25.0
+zinc,suspended solids,4,3,75.0
+zinc,t-ai,4,0,0.0
+zinc,tds,4,0,0.0
+zinc,tellurium,4,1,25.0
+zinc,thallium,4,0,0.0
+zinc,thiocyanate,4,0,0.0
+zinc,thiosalts,4,0,0.0
+zinc,thorium,4,0,0.0
+zinc,tin,4,1,25.0
+zinc,titanium,4,1,25.0
+zinc,tnpr,4,0,0.0
+zinc,toluene,4,0,0.0
+zinc,tp4,4,1,25.0
+zinc,tsp,4,0,0.0
+zinc,tungsten,4,1,25.0
+zinc,turbidity,4,0,0.0
+zinc,unionized ammonia,4,0,0.0
+zinc,uranium,4,1,25.0
+zinc,vanadium,4,2,50.0
+zinc,vhw,4,0,0.0
+zinc,volatile component,4,0,0.0
+zinc,volatile dustfall,4,0,0.0
+zinc,volatile organic compounds,4,0,0.0
+zinc,volatile organic dustfall,4,0,0.0
+zinc,volatile petroleum hydrocarbons,4,0,0.0
+zinc,vph,4,0,0.0
+zinc,vphs,4,0,0.0
+zinc,vphw,4,0,0.0
+zinc,wad,4,0,0.0
+zinc,water-available cyanide,4,0,0.0
+zinc,weak acid dissociable cyanide,4,0,0.0
+zinc,xylene,4,0,0.0
+zinc,xylenes,4,0,0.0
+zinc,ytterbium,4,0,0.0
+zinc,zinc,4,4,100.0
+zinc,zirconium,4,0,0.0

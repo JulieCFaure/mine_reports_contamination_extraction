@@ -1,0 +1,8 @@
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/SI_pass1_signature_progress.pdf}
+\caption{Training-set precision, recall, and F1 score across Pass 1 signature iterations using GPT-OSS 120B with a 4,000-token budget and direct prediction. Signature identifiers retain their original numbering. Metrics use pooled evaluation counts rather than macro-averaging. Concern-type scores follow the saved HVC evaluator, which counts a matched contaminant as correct when at least one concern type matches.}
+\label{fig:pass1_signature_progress}
+\end{figure}
+
+\noindent\textit{Interpretation note.} The saved runs contain the same chunks and saved gold labels. The model, token budget, and prediction mode are held fixed across signature iterations. These training results describe signature development; final performance is reported separately on the test sets.

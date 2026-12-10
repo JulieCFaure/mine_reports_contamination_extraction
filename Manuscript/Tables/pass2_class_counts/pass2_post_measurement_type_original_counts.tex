@@ -1,0 +1,37 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Class-level measurement type performance on the three test sets. Predictions are unchanged by RAG, so scores apply both before and after refinement.}
+\label{tab:si_pass2_post_measurement_type_original_counts}
+\begin{tabularx}{\textwidth}{Xrrrr}
+\toprule
+Class & Precision & Recall & F1 & Gold support \\
+\midrule
+\multicolumn{5}{l}{\textbf{A. HVC (68 examples)}} \\
+\addlinespace[2pt]
+Dissolved & 0.800 & 1.000 & 0.889 & 4 \\
+Total & 0.968 & 0.968 & 0.968 & 31 \\
+Total and dissolved & 1.000 & 1.000 & 1.000 & 8 \\
+Unknown / not applicable & 0.958 & 0.920 & 0.939 & 25 \\
+\midrule
+\multicolumn{5}{l}{\textbf{B. All BC mines (146 examples)}} \\
+\addlinespace[2pt]
+Dissolved & 0.828 & 0.857 & 0.842 & 28 \\
+Total & 0.650 & 0.722 & 0.684 & 18 \\
+Total and dissolved & 0.750 & 0.500 & 0.600 & 6 \\
+Unknown / not applicable & 0.903 & 0.894 & 0.898 & 94 \\
+\midrule
+\multicolumn{5}{l}{\textbf{C. Cadia (100 examples)}} \\
+\addlinespace[2pt]
+Dissolved & 0.750 & 0.857 & 0.800 & 7 \\
+Total & 0.667 & 1.000 & 0.800 & 4 \\
+Unknown / not applicable & 0.988 & 0.955 & 0.971 & 89 \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Notes:} Gold support is the number of reference examples in each class. Unknown and not-applicable labels are merged. Classes absent from both gold and predictions within a test set are omitted. Dashes indicate undefined rates. Undefined class F1 values are assigned zero when calculating main-table macro-F1.
+\end{minipage}
+\end{table}

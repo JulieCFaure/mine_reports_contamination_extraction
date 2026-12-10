@@ -1,0 +1,1977 @@
+mine_id,contaminant,commodity
+5fa1e3ec4635c865df00c420,selenium,molybdenum
+5fa1e3ec4635c865df00c420,manganese,molybdenum
+5fa1e3ec4635c865df00c420,boron,molybdenum
+5fa1e3ec4635c865df00c420,arsenic,molybdenum
+5fa1e3ec4635c865df00c420,iron,molybdenum
+5fa1e3ec4635c865df00c420,sulphate,molybdenum
+5fa1e3ec4635c865df00c420,molybdenum,molybdenum
+5fa1e3ec4635c865df00c420,copper,molybdenum
+5fa1e3ec4635c865df00c420,antimony,molybdenum
+5fa1e3ec4635c865df00c420,mercury,molybdenum
+5fa1e3ec4635c865df00c420,fluoride,molybdenum
+5fa1e3ec4635c865df00c420,chloride,molybdenum
+5fa1e3ec4635c865df00c420,copc,molybdenum
+5fa1e3ec4635c865df00c420,sodium,molybdenum
+5fa1e3ec4635c865df00c420,nitrite,molybdenum
+5fa1e3ec4635c865df00c420,hardness,molybdenum
+5fa1e3ec4635c865df00c420,nitrate,molybdenum
+5fa1e3ec4635c865df00c420,ammonia,molybdenum
+5fa1e3ec4635c865df00c420,uranium,molybdenum
+5fa1e3ec4635c865df00c420,chromium,molybdenum
+5fa1e3ec4635c865df00c420,phosphorus,molybdenum
+5fa1e3ec4635c865df00c420,aluminium,molybdenum
+5fa1e3ec4635c865df00c420,magnesium,molybdenum
+5fa1e3ec4635c865df00c420,salt,molybdenum
+5fa1e3ec4635c865df00c420,hexavalent chromium,molybdenum
+5fa1e3ec4635c865df00c420,beryllium,molybdenum
+5fa1e3ec4635c865df00c420,cobalt,molybdenum
+5fa1e3f04635c865df00c490,2-methylnaphthalene,coal
+5fa1e3f04635c865df00c490,phenanthrene,coal
+5fa1e3f04635c865df00c490,ammonia,coal
+5fa1e3f04635c865df00c490,iron,coal
+5fa1e3f04635c865df00c490,copper,coal
+5fa1e3f04635c865df00c490,sulphate,coal
+5fa1e3f04635c865df00c490,arsenic,coal
+5fa1e3f04635c865df00c490,zinc,coal
+5fa1e3f04635c865df00c490,polycyclic aromatic hydrocarbons,coal
+5fa1e3f04635c865df00c490,particulate matter,coal
+5fa1e3f04635c865df00c4aa,arsenic,gold
+5fa1e3f04635c865df00c4aa,cadmium,gold
+5fa1e3f04635c865df00c4aa,cobalt,gold
+5fa1e3f04635c865df00c4aa,lead,gold
+5fa1e3f04635c865df00c4aa,silver,gold
+5fa1e3f04635c865df00c4aa,zinc,gold
+5fa1e3f04635c865df00c4aa,leph,gold
+5fa1e3f04635c865df00c4aa,polycyclic aromatic hydrocarbons,gold
+5fa1e3f04635c865df00c4aa,1-methylnaphthalene,gold
+5fa1e3f04635c865df00c4aa,phenanthrene,gold
+5fa1e3f04635c865df00c4aa,heph,gold
+5fa1e3f04635c865df00c4aa,metal,gold
+5fa1e3f04635c865df00c4aa,iron,gold
+5fa1e3f04635c865df00c4aa,tungsten,gold
+5fa1e3f04635c865df00c4aa,light extractable petroleum hydrocarbons,gold
+5fa1e3f04635c865df00c4aa,heavy extractable petroleum hydrocarbons,gold
+5fa1e3f04635c865df00c4aa,antimony,gold
+5fa1e3f04635c865df00c4aa,bismuth,gold
+5fa1e3f04635c865df00c4aa,beryllium,gold
+5fa1e3f04635c865df00c4aa,copper,gold
+5fa1e3f04635c865df00c4aa,manganese,gold
+5fa1e3f04635c865df00c4aa,sodium,gold
+5fa1e3f04635c865df00c4aa,lephs,gold
+5fa1e3f04635c865df00c4aa,lephw,gold
+5fa1e3f04635c865df00c4aa,lithium,gold
+5fa1e3f04635c865df00c4aa,2-methylnaphthalene,gold
+5fa1e3f04635c865df00c4aa,naphthalene,gold
+5fa1e3f04635c865df00c4aa,vph,gold
+5fa1e3f04635c865df00c4aa,fluoride,gold
+5fa1e3f04635c865df00c4aa,uranium,gold
+5fa1e3f04635c865df00c4aa,volatile petroleum hydrocarbons,gold
+5fa1e3f04635c865df00c4aa,molybdenum,gold
+5fa1e3f04635c865df00c4aa,nickel,gold
+5fa1e3f04635c865df00c4aa,chromium,gold
+5fa1e3f04635c865df00c4aa,cesium,gold
+5fa1e3f04635c865df00c4aa,sulphur,gold
+5fa1e3f04635c865df00c4aa,light end petroleum hydrocarbons,gold
+5fa1e3f04635c865df00c4aa,heavy end petroleum hydrocarbons,gold
+5fa1e3f04635c865df00c4aa,sulphate,gold
+5fa1e3f04635c865df00c4aa,oxygen,gold
+5fa1e3f04635c865df00c4aa,ephw10-19,gold
+5fa1e3f04635c865df00c4aa,quinoline,gold
+5fa1e3f04635c865df00c4aa,leachable calcium,gold
+5fa1e3f04635c865df00c4aa,calcium,gold
+5fa1e3f04635c865df00c4aa,potassium,gold
+5fa1e3f04635c865df00c4aa,petroleum hydrocarbons,gold
+5fa1e3f04635c865df00c4aa,titanium,gold
+5fa1e3f04635c865df00c4aa,solids,gold
+5fa1e3f04635c865df00c4aa,aluminium,gold
+5fa1e3f04635c865df00c4aa,mercury,gold
+5fa1e3f04635c865df00c4aa,residual sulphide,gold
+5fa1e3f04635c865df00c4c0,arsenic,copper
+5fa1e3f04635c865df00c4c0,cadmium,copper
+5fa1e3f04635c865df00c4c0,nickel,copper
+5fa1e3f04635c865df00c4c0,copper,copper
+5fa1e3f04635c865df00c4c0,zinc,copper
+5fa1e3f04635c865df00c4c0,acidity,copper
+5fa1e3f04635c865df00c4c0,sulphate,copper
+5fa1e3f04635c865df00c4c0,iron,copper
+5fa1e3f04635c865df00c4c0,molybdenum,copper
+5fa1e3f04635c865df00c4c0,selenium,copper
+5fa1e3f24635c865df00c4f2,copper,gold
+5fa1e3f24635c865df00c4f2,zinc,gold
+5fa1e3f24635c865df00c4f2,arsenic,gold
+5fa1e3f24635c865df00c4f2,silver,gold
+5fa1e3f24635c865df00c4f2,iron,gold
+5fa1e3f24635c865df00c4f2,suspended solids,gold
+5fa1e3f24635c865df00c4f2,antimony,gold
+5fa1e3f24635c865df00c4f2,aluminium,gold
+644a489016e8780022b87f32,copper,gold
+644a489016e8780022b87f32,manganese,gold
+644a489016e8780022b87f32,aluminium,gold
+644a489016e8780022b87f32,arsenic,gold
+644a489016e8780022b87f32,iron,gold
+644a489016e8780022b87f32,molybdenum,gold
+644a489016e8780022b87f32,sodium,gold
+644a489016e8780022b87f32,sulphur,gold
+644a489016e8780022b87f32,potassium,gold
+644a489016e8780022b87f32,cadmium,gold
+644a489016e8780022b87f32,barium,gold
+644a489016e8780022b87f32,calcium,gold
+644a489016e8780022b87f32,lead,gold
+644a489016e8780022b87f32,magnesium,gold
+644a489016e8780022b87f32,mercury,gold
+644a489016e8780022b87f32,silicon,gold
+644a489016e8780022b87f32,zinc,gold
+644a489016e8780022b87f32,nitrate,gold
+644a489016e8780022b87f32,pm2.5,gold
+644a489016e8780022b87f32,pm10,gold
+644a489016e8780022b87f32,chromium,gold
+644a489016e8780022b87f32,cobalt,gold
+644a489016e8780022b87f32,nickel,gold
+644a489016e8780022b87f32,vanadium,gold
+644a489016e8780022b87f32,suspended solids,gold
+644a489016e8780022b87f32,sulphide as sulphur,gold
+644a489016e8780022b87f32,silver,gold
+644a489016e8780022b87f32,bismuth,gold
+644a489016e8780022b87f32,indium,gold
+644a489016e8780022b87f32,antimony,gold
+5fa1e3f34635c865df00c519,fluoride,gold
+5fa1e3f34635c865df00c519,nitrate,gold
+5fa1e3f34635c865df00c519,nitrite,gold
+5fa1e3f34635c865df00c519,ammonia,gold
+5fa1e3f34635c865df00c519,aluminium,gold
+5fa1e3f34635c865df00c519,arsenic,gold
+5fa1e3f34635c865df00c519,cadmium,gold
+5fa1e3f34635c865df00c519,chromium,gold
+5fa1e3f34635c865df00c519,cobalt,gold
+5fa1e3f34635c865df00c519,copper,gold
+5fa1e3f34635c865df00c519,iron,gold
+5fa1e3f34635c865df00c519,lead,gold
+5fa1e3f34635c865df00c519,silver,gold
+5fa1e3f34635c865df00c519,zinc,gold
+5fa1e3f34635c865df00c519,turbidity,gold
+5fa1e3f34635c865df00c519,suspended solids,gold
+5fa1e3f34635c865df00c519,selenium,gold
+5fa1e3f34635c865df00c519,mercury,gold
+5fa1e3f34635c865df00c519,beryllium,gold
+5fa1e3f34635c865df00c519,alkalinity,gold
+5fa1e3f34635c865df00c519,sulphate,gold
+5fa1e3f34635c865df00c519,thallium,gold
+5fa1e3f34635c865df00c519,vanadium,gold
+5fa1e3f34635c865df00c519,nickel,gold
+5fa1e3f34635c865df00c519,manganese,gold
+5fa1e3f34635c865df00c519,barium,gold
+5fa1e3f34635c865df00c519,phosphorus,gold
+5fa1e3f34635c865df00c519,antimony,gold
+5fa1e3f34635c865df00c519,nitrate plus nitrite,gold
+5fa1e3f34635c865df00c519,sulphide,gold
+5fa1e3f34635c865df00c519,uranium,gold
+5fa1e3f34635c865df00c519,chloride,gold
+5fa1e3f34635c865df00c519,ammonia as nitrogen,gold
+5fa1e3f34635c865df00c519,nitrate as nitrogen,gold
+5fa1e3f34635c865df00c519,nitrite as nitrogen,gold
+5fa1e3f34635c865df00c519,ph,gold
+5fa1e3f34635c865df00c519,silica,gold
+5fa1e3f34635c865df00c519,montmorillonite dust,gold
+5fa1e3f34635c865df00c519,petroleum hydrocarbons,gold
+5fa1e3f34635c865df00c519,cyanide,gold
+5fa1e3f34635c865df00c519,free silica,gold
+5fa1e3f34635c865df00c519,sulphur,gold
+5fa1e3f34635c865df00c519,barium sulphate,gold
+5fa1e3f34635c865df00c519,molybdenum,gold
+5fa1e3f34635c865df00c519,tungsten,gold
+5fa1e3f34635c865df00c519,strontium,gold
+5fa1e3f34635c865df00c519,dustfall,gold
+5fa1e3f34635c865df00c519,sediment,gold
+5fa1e3f34635c865df00c519,bismuth,gold
+5fa1e3f34635c865df00c519,tnpr,gold
+5fa1e3f34635c865df00c519,solids,gold
+5fa1e3f34635c865df00c519,nitrogen,gold
+5fa1e3f34635c865df00c519,metal,gold
+5fa1e3f34635c865df00c519,calcium,gold
+5fa1e3f34635c865df00c519,hexavalent chromium,gold
+5fa1e3f34635c865df00c519,weak acid dissociable cyanide,gold
+5fa1e3f34635c865df00c519,explosives,gold
+5fa1e3f34635c865df00c519,sc-sobeknp,gold
+5fa1e3f34635c865df00c519,inorganic nitrogen species,gold
+5fa1e3f34635c865df00c519,sulphide as sulphur,gold
+5fa1e3f34635c865df00c519,indium,gold
+5fa1e3f34635c865df00c52a,copper,copper
+5fa1e3f34635c865df00c52a,suspended solids,copper
+5fa1e3f34635c865df00c52a,iron,copper
+5fa1e3f34635c865df00c52a,molybdenum,copper
+5fa1e3f34635c865df00c52a,calcium,copper
+5fa1e3f34635c865df00c52a,magnesium,copper
+5fa1e3f44635c865df00c54f,copper,gold
+5fa1e3f44635c865df00c54f,manganese,gold
+5fa1e3f44635c865df00c54f,arsenic,gold
+5fa1e3f44635c865df00c54f,aluminium,gold
+5fa1e3f44635c865df00c54f,cadmium,gold
+5fa1e3f44635c865df00c54f,iron,gold
+5fa1e3f44635c865df00c54f,chromium,gold
+5fa1e3f44635c865df00c54f,lead,gold
+5fa1e3f44635c865df00c54f,silver,gold
+5fa1e3f44635c865df00c54f,zinc,gold
+5fa1e3f44635c865df00c54f,suspended solids,gold
+5fa1e3f44635c865df00c54f,ammonia,gold
+5fa1e3f44635c865df00c54f,nitrate,gold
+5fa1e3f44635c865df00c54f,nitrite,gold
+5fa1e3f44635c865df00c54f,sulphate,gold
+5fa1e3f44635c865df00c54f,antimony,gold
+5fa1e3f44635c865df00c54f,selenium,gold
+5fa1e3f44635c865df00c54f,gold,gold
+5fa1e3f44635c865df00c54f,methylmercury,gold
+5fa1e3f44635c865df00c54f,boron,gold
+5fa1e3f44635c865df00c54f,sulphur,gold
+5fa1e3f44635c865df00c54f,tungsten,gold
+5fa1e3f44635c865df00c54f,molybdenum,gold
+5fa1e3f54635c865df00c575,hardness,gold
+5fa1e3f54635c865df00c575,chloride,gold
+5fa1e3f54635c865df00c575,magnesium,gold
+5fa1e3f54635c865df00c575,sodium,gold
+5fa1e3f54635c865df00c575,iron,gold
+5fa1e3f54635c865df00c575,molybdenum,gold
+5fa1e3f54635c865df00c575,manganese,gold
+5fa1e3f64635c865df00c5b5,nitrite,gold
+5fa1e3f64635c865df00c5b5,arsenic,gold
+5fa1e3f64635c865df00c5b5,cadmium,gold
+5fa1e3f64635c865df00c5b5,copper,gold
+5fa1e3f64635c865df00c5b5,iron,gold
+5fa1e3f64635c865df00c5b5,lead,gold
+5fa1e3f64635c865df00c5b5,manganese,gold
+5fa1e3f64635c865df00c5b5,mercury,gold
+5fa1e3f64635c865df00c5b5,selenium,gold
+5fa1e3f64635c865df00c5b5,silver,gold
+5fa1e3f64635c865df00c5b5,zinc,gold
+5fa1e3f64635c865df00c5b5,nickel,gold
+5fa1e3f64635c865df00c5b5,suspended solids,gold
+5fa1e3f64635c865df00c5b5,aluminium,gold
+5fa1e3f64635c865df00c5b5,potassium,gold
+5fa1e3f64635c865df00c5b5,turbidity,gold
+5fa1e3f64635c865df00c5b5,sulphate,gold
+5fa1e3f64635c865df00c5b5,nitrate,gold
+5fa1e3f64635c865df00c5b5,beryllium,gold
+5fa1e3f64635c865df00c5b5,cobalt,gold
+5fa1e3f64635c865df00c5b5,thallium,gold
+5fa1e3f64635c865df00c5b5,sulphur,gold
+5fa1e3f64635c865df00c5b5,antimony,gold
+5fa1e3f64635c865df00c5b5,chromium,gold
+5fa1e3f64635c865df00c5b5,hardness,gold
+5fa1e3f64635c865df00c5b5,chloride,gold
+5fa1e3f64635c865df00c5b5,ammonia,gold
+5fa1e3f64635c865df00c5b5,fluoride,gold
+5fa1e3f64635c865df00c5b5,boron,gold
+5fa1e3f64635c865df00c5b5,calcium,gold
+5fa1e3f64635c865df00c5b5,magnesium,gold
+5fa1e3f64635c865df00c5b5,bismuth,gold
+5fa1e3f64635c865df00c5b5,niobium,gold
+5fa1e3f64635c865df00c5b5,germanium,gold
+5fa1e3f64635c865df00c5b5,lutetium,gold
+5fa1e3f64635c865df00c5b5,rubidium,gold
+5fa1e3f64635c865df00c5b5,thorium,gold
+5fa1e3f64635c865df00c5b5,tungsten,gold
+5fa1e3f64635c865df00c5b5,ytterbium,gold
+5fa1e3f64635c865df00c5b5,phosphorus,gold
+5fa1e3f64635c865df00c5b5,nitrogen,gold
+5fa1e3f64635c865df00c5b5,barium,gold
+5fa1e3f64635c865df00c5b5,molybdenum,gold
+5fa1e3f64635c865df00c5b5,tellurium,gold
+5fa1e3f64635c865df00c5b5,hexavalent chromium,gold
+5fa1e3f64635c865df00c5b5,polychlorinated biphenyls,gold
+5fa1e3f64635c865df00c5b5,tin,gold
+5fa1e3f64635c865df00c5b5,vanadium,gold
+5fa1e3f64635c865df00c5b5,lithium,gold
+5fa1e3f74635c865df00c5e4,selenium,coal
+5fa1e3f74635c865df00c5e4,fluoride,coal
+5fa1e3f74635c865df00c5e4,nitrate,coal
+5fa1e3f74635c865df00c5e4,sulphate,coal
+5fa1e3f74635c865df00c5e4,uranium,coal
+5fa1e3f74635c865df00c5e4,aluminium,coal
+5fa1e3f74635c865df00c5e4,iron,coal
+5fa1e3f74635c865df00c5e4,chloride,coal
+5fa1e3f74635c865df00c5e4,arsenic,coal
+5fa1e3f74635c865df00c5e4,cadmium,coal
+5fa1e3f74635c865df00c5e4,nickel,coal
+5fa1e3f74635c865df00c5e4,zinc,coal
+5fa1e3f74635c865df00c5e4,manganese,coal
+5fa1e3f74635c865df00c5e4,benzofluoranthene,coal
+5fa1e3f74635c865df00c5e4,2-methylnaphthalene,coal
+5fa1e3f74635c865df00c5e4,naphthalene,coal
+5fa1e3f74635c865df00c5e4,phenanthrene,coal
+5fa1e3f74635c865df00c5e4,nitrite,coal
+5fa1e3f74635c865df00c5e4,phosphorus,coal
+5fa1e3f74635c865df00c5e4,mercury,coal
+5fa1e3f74635c865df00c5e4,polycyclic aromatic hydrocarbons,coal
+5fa1e3f74635c865df00c5e4,silver,coal
+5fa1e3f74635c865df00c5e4,fluorene,coal
+5fa1e3f74635c865df00c5e4,barium,coal
+5fa1e3f74635c865df00c5e4,boron,coal
+5fa1e3f74635c865df00c5e4,molybdenum,coal
+5fa1e3f74635c865df00c5e4,strontium,coal
+5fa1e3f74635c865df00c5e4,sulphur,coal
+5fa1e3f74635c865df00c5e4,fluorine,coal
+5fa1e3f74635c865df00c5e4,suspended solids,coal
+5fa1e3f74635c865df00c5e4,calcium,coal
+5fa1e3f74635c865df00c5e4,potassium,coal
+5fa1e3f74635c865df00c5e4,acenaphthene,coal
+5fa1e3f74635c865df00c5e4,acenaphthylene,coal
+5fa1e3f74635c865df00c5e4,dibenzanthracene,coal
+5fa1e3f74635c865df00c5e4,magnesium,coal
+5fa1e3f74635c865df00c5e4,nitrate as nitrogen,coal
+5fa1e3f74635c865df00c5e4,organic contamination,coal
+5fa1e3f74635c865df00c5e4,lithium,coal
+5fa1e3f74635c865df00c5e4,sodium,coal
+5fa1e3f74635c865df00c5e4,solids,coal
+5fa1e3f74635c865df00c5e4,pyrene,coal
+5fa1e3f74635c865df00c5e4,chromium,coal
+5fa1e3f74635c865df00c5e4,copper,coal
+5fa1e3f74635c865df00c5e4,ammonia,coal
+5fa1e3f74635c865df00c5e4,kjeldahl nitrogen,coal
+5fa1e3f74635c865df00c5e4,nitrogen,coal
+5fa1e3f74635c865df00c5e4,dust,coal
+5fa1e3f74635c865df00c5e4,beryllium,coal
+5fa1e3f74635c865df00c5e4,cobalt,coal
+5fa1e3f74635c865df00c5e4,dustfall,coal
+5fa1e3f74635c865df00c5e4,antimony,coal
+5fa1e3f74635c865df00c5e4,nitrite as nitrogen,coal
+5fa1e3f74635c865df00c5e4,vanadium,coal
+5fa1e3f74635c865df00c5e4,dustfall particulate,coal
+5fa1e3f74635c865df00c5e4,coal dust,coal
+5fa1e3f74635c865df00c5e4,nitrogen species,coal
+5fa1e3f74635c865df00c5e4,lead,coal
+5fa1e3f74635c865df00c5e4,phosphate,coal
+5fa1e3f74635c865df00c5e4,silicon,coal
+5fa1e3f74635c865df00c5e4,alkalinity,coal
+5fa1e3f74635c865df00c5e4,calcite,coal
+5fa1e3f74635c865df00c5e4,selenite,coal
+5fa1e3f74635c865df00c5e4,fugitive dust,coal
+5fa1e3f74635c865df00c5e4,chemical oxygen demand,coal
+5fa1e3f74635c865df00c5e4,biochemical oxygen demand,coal
+5fa1e3f74635c865df00c5e4,turbidity,coal
+5fa1e3f74635c865df00c5e4,periphyton biomass,coal
+5fa1e3f84635c865df00c61a,benzene,coal
+5fa1e3f84635c865df00c61a,toluene,coal
+5fa1e3f84635c865df00c61a,ethylbenzene,coal
+5fa1e3f84635c865df00c61a,xylenes,coal
+5fa1e3f84635c865df00c61a,arsenic,coal
+5fa1e3f84635c865df00c61a,selenium,coal
+5fa1e3f84635c865df00c61a,dibenzanthracene,coal
+5fa1e3f84635c865df00c61a,fluorene,coal
+5fa1e3f84635c865df00c61a,sulphate,coal
+5fa1e3f84635c865df00c61a,benzopyrene,coal
+5fa1e3f84635c865df00c61a,phenanthrene,coal
+5fa1e3f84635c865df00c61a,oxygen,coal
+5fa1e3f84635c865df00c61a,nitrate,coal
+5fa1e3f84635c865df00c61a,nitrite,coal
+5fa1e3f84635c865df00c61a,uranium,coal
+5fa1e3f84635c865df00c61a,cadmium,coal
+5fa1e3f84635c865df00c61a,2-methylnaphthalene,coal
+5fa1e3f84635c865df00c61a,naphthalene,coal
+5fa1e3f84635c865df00c61a,pyrene,coal
+5fa1e3f84635c865df00c61a,nickel,coal
+5fa1e3f84635c865df00c61a,zinc,coal
+5fa1e3f84635c865df00c61a,molybdenum,coal
+5fa1e3f84635c865df00c61a,sulphur,coal
+5fa1e3f84635c865df00c61a,barium,coal
+5fa1e3f84635c865df00c61a,heavy extractable petroleum hydrocarbons,coal
+5fa1e3f84635c865df00c61a,suspended solids,coal
+5fa1e3f84635c865df00c61a,copper,coal
+5fa1e3f84635c865df00c61a,alkalinity,coal
+5fa1e3f84635c865df00c61a,aluminium,coal
+5fa1e3f84635c865df00c61a,iron,coal
+5fa1e3f84635c865df00c61a,lead,coal
+5fa1e3f84635c865df00c61a,magnesium,coal
+5fa1e3f84635c865df00c61a,chromium,coal
+5fa1e3f84635c865df00c61a,light extractable petroleum hydrocarbons,coal
+5fa1e3f84635c865df00c61a,manganese,coal
+5fa1e3f84635c865df00c61a,mercury,coal
+5fa1e3f84635c865df00c61a,polycyclic aromatic hydrocarbons,coal
+5fa1e3f84635c865df00c61a,lithium,coal
+5fa1e3f84635c865df00c61a,hardness,coal
+5fa1e3f84635c865df00c61a,specific conductivity,coal
+5fa1e3f84635c865df00c61a,beryllium,coal
+5fa1e3f84635c865df00c61a,cobalt,coal
+5fa1e3f84635c865df00c61a,petroleum hydrocarbons,coal
+5fa1e3f84635c865df00c61a,chlorophyll a,coal
+5fa1e3f84635c865df00c61a,calcium,coal
+5fa1e3f84635c865df00c61a,mobile nonaqueous phase liquid,coal
+5fa1e3f84635c865df00c61a,hydrocarbon contamination,coal
+5fa1e3f84635c865df00c61a,ammonia,coal
+5fa1e3f84635c865df00c61a,benzofluoranthene,coal
+5fa1e3f84635c865df00c61a,fluorine,coal
+5fa1e3f84635c865df00c61a,thallium,coal
+5fa1e3f84635c865df00c61a,bromide,coal
+5fa1e3f84635c865df00c61a,chloride,coal
+5fa1e3f84635c865df00c61a,fluoride,coal
+5fa1e3f84635c865df00c61a,hydrocarbons,coal
+5fa1e3fa4635c865df00c661,chrysotile,gold
+5fa1e3fa4635c865df00c661,magnesium,gold
+5fa1e3fa4635c865df00c661,chrysotile fibre,gold
+5fa1e3fb4635c865df00c6e2,benzene,coal
+5fa1e3fb4635c865df00c6e2,toluene,coal
+5fa1e3fb4635c865df00c6e2,aluminium,coal
+5fa1e3fb4635c865df00c6e2,barium,coal
+5fa1e3fb4635c865df00c6e2,cadmium,coal
+5fa1e3fb4635c865df00c6e2,iron,coal
+5fa1e3fb4635c865df00c6e2,lithium,coal
+5fa1e3fb4635c865df00c6e2,molybdenum,coal
+5fa1e3fb4635c865df00c6e2,selenium,coal
+5fa1e3fb4635c865df00c6e2,boron,coal
+5fa1e3fb4635c865df00c6e2,zinc,coal
+5fa1e3fb4635c865df00c6e2,copper,coal
+5fa1e3fb4635c865df00c6e2,manganese,coal
+5fa1e3fb4635c865df00c6e2,arsenic,coal
+5fa1e3fb4635c865df00c6e2,mercury,coal
+5fa1e3fb4635c865df00c6e2,sulphate,coal
+5fa1e3fb4635c865df00c6e2,nitrate,coal
+5fa1e3fb4635c865df00c6e2,cobalt,coal
+5fa1e3fb4635c865df00c6e2,solids,coal
+5fa1e3fb4635c865df00c6e2,nitrite,coal
+5fa1e3fb4635c865df00c6e2,tds,coal
+5fa1e3fb4635c865df00c6e2,uranium,coal
+5fa1e3fb4635c865df00c6e2,chromium,coal
+5fa1e3fb4635c865df00c6e2,extractable petroleum hydrocarbons,coal
+5fa1e3fb4635c865df00c6e2,nitrate as nitrogen,coal
+5fa1e3fb4635c865df00c6e2,suspended solids,coal
+5fa1e3fb4635c865df00c6e2,calcium,coal
+5fa1e3fb4635c865df00c6e2,chloride,coal
+5fa1e3fb4635c865df00c6e2,fluoride,coal
+5fa1e3fb4635c865df00c6e2,magnesium,coal
+5fa1e3fb4635c865df00c6e2,sodium,coal
+5fa1e3fb4635c865df00c6e2,ammonia,coal
+5fa1e3fb4635c865df00c6e2,petroleum hydrocarbons,coal
+5fa1e3fb4635c865df00c6e2,pm10,coal
+5fa1e3fb4635c865df00c6e2,pm2.5,coal
+5fa1e3fb4635c865df00c6e2,turbidity,coal
+5fa1e3fb4635c865df00c6e2,nickel,coal
+5fa1e3fb4635c865df00c6e2,sulphide,coal
+5fa1e3fb4635c865df00c6e2,eph,coal
+5fa1e3fb4635c865df00c6e2,sediment,coal
+5fa1e3fc4635c865df00c755,molybdenum,copper
+5fa1e3fc4635c865df00c755,copper,copper
+5fa1e3fc4635c865df00c755,nickel,copper
+5fa1e3fc4635c865df00c755,iron,copper
+5fa1e3fc4635c865df00c755,manganese,copper
+5fa1e3fc4635c865df00c755,nitrate,copper
+5fa1e3fc4635c865df00c755,selenium,copper
+5fa1e3fc4635c865df00c755,sulphate,copper
+5fa1e3fc4635c865df00c755,aluminium,copper
+5fa1e3fc4635c865df00c755,boron,copper
+5fa1e3fc4635c865df00c755,cobalt,copper
+5fa1e3fc4635c865df00c755,titanium,copper
+5fa1e3fc4635c865df00c755,suspended solids,copper
+5fa1e3fc4635c865df00c755,arsenic,copper
+5fa1e3fc4635c865df00c755,lead,copper
+5fa1e3fc4635c865df00c755,zinc,copper
+5fa1e3fc4635c865df00c755,radium-226,copper
+5fa1e3fc4635c865df00c755,phosphorus,copper
+5fa1e3fc4635c865df00c755,chromium,copper
+5fa1e3fc4635c865df00c755,vanadium,copper
+5fa1e3fc4635c865df00c755,barium,copper
+5fa1e3fc4635c865df00c755,sodium,copper
+5fa1e3fc4635c865df00c755,sulphur,copper
+5fa1e3fc4635c865df00c755,uranium,copper
+5fa1e3fc4635c865df00c755,zirconium,copper
+5fa1e3fc4635c865df00c755,mercury,copper
+5fa1e3fc4635c865df00c755,calcium,copper
+5fa1e3fc4635c865df00c755,magnesium,copper
+5fa1e3fc4635c865df00c755,dustfall inorganic particulate,copper
+5fa1e3fc4635c865df00c755,turbidity,copper
+5fa1e3fc4635c865df00c755,chloride,copper
+5fa1e3fc4635c865df00c755,nitrite,copper
+5fa1e3fc4635c865df00c755,strontium,copper
+5fa1e3fc4635c865df00c755,dustfall,copper
+5fa1e3fc4635c865df00c755,tds,copper
+5fa1e3fc4635c865df00c755,specific conductivity,copper
+5fa1e3fc4635c865df00c755,lithium,copper
+5fa1e3fc4635c865df00c755,nitrogen,copper
+5fa1e3fc4635c865df00c755,fluoride,copper
+5fa1e3fc4635c865df00c755,cadmium,copper
+5fa1e3fc4635c865df00c755,silver,copper
+5fa1e3fc4635c865df00c755,potassium,copper
+5fa1e3fc4635c865df00c755,biochemical oxygen demand,copper
+5fa1e3fc4635c865df00c755,cnp/ap,copper
+5fa1e3fc4635c865df00c755,solids,copper
+5fa1e3fc4635c865df00c755,orthophosphate,copper
+5fa1e3fc4635c865df00c755,alkalinity,copper
+5fa1e3fc4635c865df00c755,organic carbon,copper
+5fa1e3fc4635c865df00c755,ammonia,copper
+5fa1e3fc4635c865df00c755,inorganic nitrogen,copper
+5fa1e3fc4635c865df00c755,organophosphate,copper
+5fa1e3fc4635c865df00c755,filamentous green algae,copper
+5fa1e3fc4635c865df00c755,soluble reactive phosphorus,copper
+5fa1e3fe4635c865df00c7a8,arsenic,copper
+5fa1e3fe4635c865df00c7a8,copper,copper
+5fa1e3fe4635c865df00c7a8,iron,copper
+5fa1e3fe4635c865df00c7a8,lead,copper
+5fa1e3fe4635c865df00c7a8,selenium,copper
+5fa1e3fe4635c865df00c7a8,sulphate,copper
+5fa1e3fe4635c865df00c7a8,benzene,copper
+5fa1e3fe4635c865df00c7a8,ammonia,copper
+5fa1e3fe4635c865df00c7a8,beryllium,copper
+5fa1e3fe4635c865df00c7a8,cobalt,copper
+5fa1e3fe4635c865df00c7a8,manganese,copper
+5fa1e3fe4635c865df00c7a8,mercury,copper
+5fa1e3fe4635c865df00c7a8,uranium,copper
+5fa1e3fe4635c865df00c7a8,zinc,copper
+5fa1e3fe4635c865df00c7a8,aluminium,copper
+5fa1e3fe4635c865df00c7a8,chloride,copper
+5fa1e3fe4635c865df00c7a8,hardness,copper
+5fa1e3fe4635c865df00c7a8,silver,copper
+5fa1e3fe4635c865df00c7a8,thallium,copper
+5fa1e3fe4635c865df00c7a8,cadmium,copper
+5fa1e3fe4635c865df00c7a8,phosphorus,copper
+5fa1e3fe4635c865df00c7a8,antimony,copper
+5fa1e3fe4635c865df00c7a8,molybdenum,copper
+5fa1e3fe4635c865df00c7a8,boron,copper
+5fa1e3fe4635c865df00c7a8,bismuth,copper
+5fa1e3fe4635c865df00c7a8,gold,copper
+5fa1e3fe4635c865df00c7a8,tellurium,copper
+5fa1e3fe4635c865df00c7a8,rhenium,copper
+5fa1e3fe4635c865df00c7a8,tungsten,copper
+5fa1e3fe4635c865df00c7a8,nitrogen,copper
+5fa1e3fe4635c865df00c7a8,sulphur,copper
+5fa1e3fe4635c865df00c7a8,pm2.5,copper
+5fa1e3fe4635c865df00c7a8,pm10,copper
+5fa1e3fe4635c865df00c7a8,mw3,copper
+5fa1e3fe4635c865df00c7a8,lanthanum,copper
+5fa1e3fe4635c865df00c7a8,sodium,copper
+5fa1e3fe4635c865df00c7a8,potassium,copper
+5fa1e3fe4635c865df00c7a8,nickel,copper
+5fa1e3fe4635c865df00c7a8,tsp,copper
+5fa1e4004635c865df00c7eb,iron,gold
+5fa1e4004635c865df00c7eb,fluoride,gold
+5fa1e4004635c865df00c7eb,phosphorus,gold
+5fa1e4004635c865df00c7eb,manganese,gold
+5fa1e4004635c865df00c7eb,arsenic,gold
+5fa1e4004635c865df00c7eb,cadmium,gold
+5fa1e4004635c865df00c7eb,cobalt,gold
+5fa1e4004635c865df00c7eb,boron,gold
+5fa1e4004635c865df00c7eb,zinc,gold
+5fa1e4004635c865df00c7eb,aluminium,gold
+5fa1e4004635c865df00c7eb,copper,gold
+5fa1e4004635c865df00c7eb,mercury,gold
+5fa1e4004635c865df00c7eb,uranium,gold
+5fa1e4004635c865df00c7eb,gold,gold
+5fa1e4004635c865df00c7eb,bismuth,gold
+5fa1e4004635c865df00c7eb,silver,gold
+5fa1e4004635c865df00c7eb,antimony,gold
+5fa1e4004635c865df00c7eb,lead,gold
+5fa1e4004635c865df00c7eb,chromium,gold
+5fa1e4004635c865df00c7eb,sulphur,gold
+5fa1e4004635c865df00c7eb,thallium,gold
+5fa1e4004635c865df00c7eb,barium,gold
+5fa1e4004635c865df00c7eb,beryllium,gold
+5fa1e4004635c865df00c7eb,sulphate,gold
+5fa1e4004635c865df00c7eb,organic carbon,gold
+5fa1e4004635c865df00c7eb,nitrite,gold
+5fa1e4004635c865df00c7eb,nitrate,gold
+5fa1e4004635c865df00c7eb,nickel,gold
+5fa1e4004635c865df00c7eb,ammonia,gold
+5fa1e4004635c865df00c7eb,hardness,gold
+5fa1e4004635c865df00c7eb,tds,gold
+5fa1e4004635c865df00c7eb,alkalinity,gold
+5fa1e4004635c865df00c7eb,specific conductivity,gold
+5fa1e4004635c865df00c7eb,calcium,gold
+5fa1e4004635c865df00c7eb,suspended solids,gold
+5fa1e4014635c865df00c8bf,selenium,coal
+5fa1e4014635c865df00c8bf,suspended solids,coal
+5fa1e4014635c865df00c8bf,nitrate,coal
+5fa1e4014635c865df00c8bf,suspended particles,coal
+5fa1e4014635c865df00c8bf,pm10,coal
+5fa1e4014635c865df00c8bf,nitrite,coal
+5fa1e4014635c865df00c8bf,ammonia,coal
+5fa1e4014635c865df00c8bf,barium,coal
+5fa1e4014635c865df00c8bf,iron,coal
+5fa1e4014635c865df00c8bf,mercury,coal
+5fa1e4014635c865df00c8bf,molybdenum,coal
+5fa1e4014635c865df00c8bf,boron,coal
+5fa1e4014635c865df00c8bf,cadmium,coal
+5fa1e4014635c865df00c8bf,lithium,coal
+5fa1e4014635c865df00c8bf,zinc,coal
+5fa1e4014635c865df00c8bf,fluoride,coal
+5fa1e4014635c865df00c8bf,manganese,coal
+5fa1e4014635c865df00c8bf,sulphate,coal
+5fa1e4014635c865df00c8bf,nitrate as nitrogen,coal
+5fa1e4014635c865df00c8bf,tsp,coal
+5fa1e4014635c865df00c8bf,calcium,coal
+5fa1e4014635c865df00c8bf,magnesium,coal
+5fa1e4014635c865df00c8bf,aluminium,coal
+5fa1e4014635c865df00c8bf,uranium,coal
+5fa1e4014635c865df00c8bf,copper,coal
+5fa1e4014635c865df00c8bf,pm2.5,coal
+5fa1e4014635c865df00c8bf,suspended particulate,coal
+5fa1e4014635c865df00c8bf,cobalt,coal
+5fa1e4014635c865df00c8bf,solids,coal
+5fa1e4014635c865df00c8bf,hexavalent chromium,coal
+5fa1e4014635c865df00c8bf,particulate matter,coal
+5fa1e4014635c865df00c8bf,light end petroleum hydrocarbons,coal
+5fa1e4014635c865df00c8bf,heavy end petroleum hydrocarbons,coal
+5fa1e4014635c865df00c8bf,iron oxidizing bacteria,coal
+5fa1e4014635c865df00c8bf,fugitive dust,coal
+5fa1e4014635c865df00c8bf,light extractable petroleum hydrocarbons,coal
+5fa1e4014635c865df00c8bf,polycyclic aromatic hydrocarbons,coal
+5fa1e4014635c865df00c8bf,petroleum hydrocarbons,coal
+5fa1e4014635c865df00c8bf,heavy extractable petroleum hydrocarbons,coal
+5fa1e4034635c865df00c966,free cyanide,molybdenum
+5fa1e4034635c865df00c966,molybdenum,molybdenum
+5fa1e4034635c865df00c966,aluminium,molybdenum
+5fa1e4034635c865df00c966,iron,molybdenum
+5fa1e4034635c865df00c966,sulphate,molybdenum
+5fa1e4034635c865df00c966,solids,molybdenum
+5fa1e4034635c865df00c966,uranium,molybdenum
+5fa1e4034635c865df00c966,cadmium,molybdenum
+5fa1e4034635c865df00c966,cyanide,molybdenum
+5fa1e4034635c865df00c966,fluoride,molybdenum
+5fa1e4034635c865df00c966,manganese,molybdenum
+5fa1e4034635c865df00c966,weak acid dissociable cyanide,molybdenum
+5fa1e4034635c865df00c966,nitrite,molybdenum
+5fa1e4034635c865df00c966,nickel,molybdenum
+5fa1e4034635c865df00c966,zinc,molybdenum
+5fa1e4034635c865df00c966,nutrients,molybdenum
+5fa1e4034635c865df00c966,copper,molybdenum
+5fa1e4034635c865df00c966,sodium,molybdenum
+5fa1e4034635c865df00c966,ammonia,molybdenum
+5fa1e4034635c865df00c966,cobalt,molybdenum
+5fa1e4034635c865df00c966,chromium,molybdenum
+5fa1e4034635c865df00c966,phosphorus,molybdenum
+5fa1e4034635c865df00c966,nitrogen,molybdenum
+5fa1e4034635c865df00c966,tds,molybdenum
+5fa1e4034635c865df00c966,ammonia as nitrogen,molybdenum
+5fa1e4034635c865df00c966,calcium,molybdenum
+5fa1e4034635c865df00c966,chloride,molybdenum
+5fa1e4034635c865df00c966,magnesium,molybdenum
+5fa1e4034635c865df00c966,nitrate as nitrogen,molybdenum
+5fa1e4034635c865df00c966,potassium,molybdenum
+5fa1e4034635c865df00c966,silicon,molybdenum
+5fa1e4034635c865df00c966,strontium,molybdenum
+5fa1e4034635c865df00c966,suspended solids,molybdenum
+5fa1e4034635c865df00c966,water-available cyanide,molybdenum
+5fa1e4034635c865df00c966,hexavalent chromium,molybdenum
+5fa1e4034635c865df00c966,sulphide,molybdenum
+5fa1e4034635c865df00c966,spo,molybdenum
+5fa1e4034635c865df00c966,sulphur,molybdenum
+5fa1e4034635c865df00c966,tin,molybdenum
+5fa1e4034635c865df00c966,beryllium,molybdenum
+5fa1e4034635c865df00c966,lanthanum,molybdenum
+5fa1e4034635c865df00c966,mercury,molybdenum
+5fa1e4034635c865df00c966,silver,molybdenum
+5fa1e4034635c865df00c966,titanium,molybdenum
+5fa1e4034635c865df00c966,specific conductivity,molybdenum
+5fa1e4034635c865df00c966,oxygen,molybdenum
+5fa1e4034635c865df00c966,wad,molybdenum
+5fa1e4034635c865df00c966,barium,molybdenum
+5fa1e4034635c865df00c9d1,sulphate,silver
+5fa1e4034635c865df00c9d1,phosphate,silver
+5fa1e4034635c865df00c9d1,aluminium,silver
+5fa1e4034635c865df00c9d1,arsenic,silver
+5fa1e4034635c865df00c9d1,cadmium,silver
+5fa1e4034635c865df00c9d1,chromium,silver
+5fa1e4034635c865df00c9d1,copper,silver
+5fa1e4034635c865df00c9d1,iron,silver
+5fa1e4034635c865df00c9d1,lead,silver
+5fa1e4034635c865df00c9d1,manganese,silver
+5fa1e4034635c865df00c9d1,nickel,silver
+5fa1e4034635c865df00c9d1,zinc,silver
+5fa1e4034635c865df00c9d1,silver,silver
+5fa1e4034635c865df00c9d1,thallium,silver
+5fa1e4034635c865df00c9d1,acidity,silver
+5fa1e4034635c865df00c9d1,selenium,silver
+5fa1e4034635c865df00c9d1,mercury,silver
+5fa1e4034635c865df00c9d1,jarosite,silver
+5fa1e4034635c865df00c9d1,boron,silver
+5fa1e4034635c865df00c9d1,phosphorus,silver
+5fa1e4034635c865df00c9d1,strontium,silver
+5fa1e4034635c865df00c9d1,suspended solids,silver
+5fa1e4034635c865df00c9d1,alkalinity,silver
+5fa1e4034635c865df00c9d1,molybdenum,silver
+5fa1e4034635c865df00c9d1,magnesium,silver
+5fa1e4034635c865df00c9d1,calcium,silver
+5fa1e4034635c865df00c9d1,cobalt,silver
+5fa1e4034635c865df00c9d1,sulphur,silver
+5fa1e4034635c865df00c9d1,antimony,silver
+5fa1e4034635c865df00c9d1,sulphide as sulphur,silver
+5fa1e4034635c865df00c9d1,sulphide,silver
+5fa1e4054635c865df00ca07,sulphate,gold
+5fa1e4054635c865df00ca07,nitrate,gold
+5fa1e4054635c865df00ca07,copper,gold
+5fa1e4054635c865df00ca07,selenium,gold
+5fa1e4054635c865df00ca07,zinc,gold
+5fa1e4054635c865df00ca07,nickel,gold
+5fa1e4054635c865df00ca07,arsenic,gold
+5fa1e4054635c865df00ca07,cadmium,gold
+5fa1e4054635c865df00ca07,chromium,gold
+5fa1e4054635c865df00ca07,iron,gold
+5fa1e4054635c865df00ca07,lead,gold
+5fa1e4054635c865df00ca07,mercury,gold
+5fa1e4054635c865df00ca07,silver,gold
+5fa1e4054635c865df00ca07,aluminium,gold
+5fa1e4054635c865df00ca07,suspended solids,gold
+5fa1e4054635c865df00ca07,manganese,gold
+5fa1e4054635c865df00ca07,antimony,gold
+5fa1e4054635c865df00ca07,beryllium,gold
+5fa1e4054635c865df00ca07,hexavalent chromium,gold
+5fa1e4054635c865df00ca07,cobalt,gold
+5fa1e4054635c865df00ca07,boron,gold
+5fa1e4054635c865df00ca07,molybdenum,gold
+5fa1e4054635c865df00ca07,turbidity,gold
+5fa1e4054635c865df00ca07,sulphide as sulphur,gold
+5fa1e4054635c865df00ca07,solids,gold
+5fa1e4054635c865df00ca07,nitrite,gold
+5fa1e4054635c865df00ca07,alkalinity,gold
+5fa1e4054635c865df00ca07,calcium,gold
+5fa1e4054635c865df00ca07,t-ai,gold
+5fa1e4054635c865df00ca07,thallium,gold
+5fa1e4054635c865df00ca07,phosphorus,gold
+5fa1e4054635c865df00ca07,extractable petroleum hydrocarbons,gold
+5fa1e4054635c865df00ca07,fluoride,gold
+5fa1e4054635c865df00ca07,uranium,gold
+5fa1e4054635c865df00ca07,sodium,gold
+5fa1e4054635c865df00ca07,barium,gold
+5fa1e4054635c865df00ca07,cesium,gold
+5fa1e4054635c865df00ca07,titanium,gold
+5fa1e4054635c865df00ca07,tungsten,gold
+5fa1e4054635c865df00ca07,hydrocarbons,gold
+5fa1e4054635c865df00ca07,oil,gold
+5fa1e4054635c865df00ca07,fugitive dust,gold
+5fa1e4054635c865df00ca07,sulphur,gold
+5fa1e4074635c865df00ca20,selenium,coal
+5fa1e4074635c865df00ca20,cadmium,coal
+5fa1e4074635c865df00ca20,sulphate,coal
+5fa1e4074635c865df00ca20,manganese,coal
+5fa1e4074635c865df00ca20,uranium,coal
+5fa1e4074635c865df00ca20,fluoride,coal
+5fa1e4074635c865df00ca20,nitrate,coal
+5fa1e4074635c865df00ca20,magnesium,coal
+5fa1e4074635c865df00ca20,ci,coal
+5fa1e4074635c865df00ca20,molybdenum,coal
+5fa1e4074635c865df00ca20,nitrite,coal
+5fa1e4074635c865df00ca20,lithium,coal
+5fa1e4074635c865df00ca20,isopropanol,coal
+5fa1e4074635c865df00ca20,extractable petroleum hydrocarbons,coal
+5fa1e4074635c865df00ca20,sulphur,coal
+5fa1e4074635c865df00ca20,calcium,coal
+5fa1e4074635c865df00ca20,copper,coal
+5fa1e4074635c865df00ca20,zinc,coal
+5fa1e4074635c865df00ca20,iron,coal
+5fa1e4074635c865df00ca20,aluminium,coal
+5fa1e4074635c865df00ca20,pm10,coal
+5fa1e4074635c865df00ca20,suspended solids,coal
+5fa1e4074635c865df00ca20,particulate matter,coal
+5fa1e4094635c865df00caab,nitrate,copper
+5fa1e4094635c865df00caab,sulphate,copper
+5fa1e4094635c865df00caab,calcium,copper
+5fa1e4094635c865df00caab,molybdenum,copper
+5fa1e4094635c865df00caab,sodium,copper
+5fa1e4094635c865df00caab,chromium,copper
+5fa1e4094635c865df00caab,iron,copper
+5fa1e4094635c865df00caab,specific conductivity,copper
+5fa1e4094635c865df00caab,hardness,copper
+5fa1e4094635c865df00caab,copper,copper
+5fa1e4094635c865df00caab,zinc,copper
+5fa1e4094635c865df00caab,aluminium,copper
+5fa1e4094635c865df00caab,nitrite,copper
+5fa1e4094635c865df00caab,suspended solids,copper
+5fa1e4094635c865df00caab,manganese,copper
+5fa1e4094635c865df00caab,selenium,copper
+5fa1e4094635c865df00caab,nitrate plus nitrite,copper
+5fa1e4094635c865df00caab,hydrocarbons,copper
+5fa1e4094635c865df00caab,fixed dustfall,copper
+5fa1e4094635c865df00caab,dustfall,copper
+5fa1e4094635c865df00caab,dust,copper
+5fa1e4094635c865df00caab,arsenic,copper
+5fa1e4094635c865df00caab,cadmium,copper
+5fa1e4094635c865df00caab,cobalt,copper
+5fa1e4094635c865df00caab,particulate matter,copper
+5fa1e4094635c865df00caab,nitrogen,copper
+5fa1e40a4635c865df00cb35,sulphate,gold
+5fa1e40a4635c865df00cb35,weak acid dissociable cyanide,gold
+5fa1e40a4635c865df00cb35,arsenic,gold
+5fa1e40a4635c865df00cb35,copper,gold
+5fa1e40a4635c865df00cb35,mercury,gold
+5fa1e40a4635c865df00cb35,zinc,gold
+5fa1e40a4635c865df00cb35,suspended solids,gold
+5fa1e40b4635c865df00cb9a,cadmium,copper
+5fa1e40b4635c865df00cb9a,selenium,copper
+5fa1e40b4635c865df00cb9a,iron,copper
+5fa1e40b4635c865df00cb9a,manganese,copper
+5fa1e40b4635c865df00cb9a,zinc,copper
+5fa1e40b4635c865df00cb9a,lead,copper
+5fa1e40b4635c865df00cb9a,suspended solids,copper
+5fa1e40b4635c865df00cb9a,copper,copper
+5fa1e40b4635c865df00cb9a,aluminium,copper
+6581f71e18456f001bc7a3c4,arsenic,gold
+6581f71e18456f001bc7a3c4,cadmium,gold
+6581f71e18456f001bc7a3c4,copper,gold
+6581f71e18456f001bc7a3c4,iron,gold
+6581f71e18456f001bc7a3c4,manganese,gold
+6581f71e18456f001bc7a3c4,mercury,gold
+6581f71e18456f001bc7a3c4,silver,gold
+6581f71e18456f001bc7a3c4,zinc,gold
+6581f71e18456f001bc7a3c4,cyanide,gold
+6581f71e18456f001bc7a3c4,lead,gold
+6581f71e18456f001bc7a3c4,aluminium,gold
+6581f71e18456f001bc7a3c4,nickel,gold
+6581f71e18456f001bc7a3c4,chromium,gold
+6581f71e18456f001bc7a3c4,barium,gold
+6581f71e18456f001bc7a3c4,cesium,gold
+6581f71e18456f001bc7a3c4,antimony,gold
+6581f71e18456f001bc7a3c4,selenium,gold
+6581f71e18456f001bc7a3c4,tellurium,gold
+6581f71e18456f001bc7a3c4,bismuth,gold
+6581f71e18456f001bc7a3c4,sulphur,gold
+6581f71e18456f001bc7a3c4,tungsten,gold
+6581f71e18456f001bc7a3c4,thallium,gold
+6581f71e18456f001bc7a3c4,molybdenum,gold
+6581f71e18456f001bc7a3c4,rubidium,gold
+6581f71e18456f001bc7a3c4,ammonia,gold
+6581f71e18456f001bc7a3c4,nitrate,gold
+6581f71e18456f001bc7a3c4,sulphate,gold
+6581f71e18456f001bc7a3c4,leachable sulphide,gold
+5fa1e40d4635c865df00cc76,fluorene,coal
+5fa1e40d4635c865df00cc76,2-methylnaphthalene,coal
+5fa1e40d4635c865df00cc76,naphthalene,coal
+5fa1e40d4635c865df00cc76,phenanthrene,coal
+5fa1e40d4635c865df00cc76,nickel,coal
+5fa1e40d4635c865df00cc76,selenium,coal
+5fa1e40d4635c865df00cc76,sulphate,coal
+5fa1e40d4635c865df00cc76,nitrate,coal
+5fa1e40d4635c865df00cc76,aluminium,coal
+5fa1e40d4635c865df00cc76,barium,coal
+5fa1e40d4635c865df00cc76,boron,coal
+5fa1e40d4635c865df00cc76,cadmium,coal
+5fa1e40d4635c865df00cc76,iron,coal
+5fa1e40d4635c865df00cc76,lithium,coal
+5fa1e40d4635c865df00cc76,molybdenum,coal
+5fa1e40d4635c865df00cc76,sulphur,coal
+5fa1e40d4635c865df00cc76,zinc,coal
+5fa1e40d4635c865df00cc76,manganese,coal
+5fa1e40d4635c865df00cc76,nitrate as nitrogen,coal
+5fa1e40d4635c865df00cc76,eph,coal
+5fa1e40d4635c865df00cc76,copper,coal
+5fa1e40d4635c865df00cc76,mercury,coal
+5fa1e40d4635c865df00cc76,extractable petroleum hydrocarbons,coal
+5fa1e40d4635c865df00cc76,biochemical oxygen demand,coal
+5fa1e40d4635c865df00cc76,pm10,coal
+5fa1e40d4635c865df00cc76,pm2.5,coal
+5fa1e40d4635c865df00cc76,vanadium,coal
+5fa1e40d4635c865df00cc76,particulate matter,coal
+5fa1e40d4635c865df00cc76,suspended solids,coal
+5fa1e40d4635c865df00cc76,calcium,coal
+5fa1e40d4635c865df00cc76,potassium,coal
+5fa1e40d4635c865df00cc76,nitrite,coal
+5fa1e40d4635c865df00cc76,sediment,coal
+5fa1e40d4635c865df00cc76,petroleum hydrocarbons,coal
+5fa1e40d4635c865df00cc76,suspended particulate,coal
+5fa1e40f4635c865df00cd2a,molybdenum,copper
+5fa1e40f4635c865df00cd2a,selenium,copper
+5fa1e40f4635c865df00cd2a,uranium,copper
+5fa1e40f4635c865df00cd2a,sulphate,copper
+5fa1e40f4635c865df00cd2a,copper,copper
+5fa1e40f4635c865df00cd2a,manganese,copper
+5fa1e40f4635c865df00cd2a,iron,copper
+5fa1e40f4635c865df00cd2a,cadmium,copper
+5fa1e40f4635c865df00cd2a,chromium,copper
+5fa1e40f4635c865df00cd2a,nitrite,copper
+5fa1e40f4635c865df00cd2a,coliform bacteria,copper
+5fa1e40f4635c865df00cd2a,arsenic,copper
+5fa1e40f4635c865df00cd2a,zinc,copper
+5fa1e40f4635c865df00cd2a,aluminium,copper
+5fa1e40f4635c865df00cd2a,calcium,copper
+5fa1e40f4635c865df00cd2a,cobalt,copper
+5fa1e40f4635c865df00cd2a,nitrogen,copper
+5fa1e40f4635c865df00cd2a,nickel,copper
+5fa1e40f4635c865df00cd2a,lead,copper
+5fa1e40f4635c865df00cd2a,sulphur,copper
+5fa1e40f4635c865df00cd2a,strontium,copper
+5fa1e40f4635c865df00cd2a,magnesium,copper
+5fa1e40f4635c865df00cd2a,antimony,copper
+5fa1e40f4635c865df00cd2a,nitrate,copper
+5fa1e40f4635c865df00cd2a,ammonia,copper
+5fa1e40f4635c865df00cd2a,mercury,copper
+5fa1e40f4635c865df00cd2a,barium,copper
+5fa1e40f4635c865df00cd2a,beryllium,copper
+5fa1e40f4635c865df00cd2a,suspended solids,copper
+5fa1e40f4635c865df00cd2a,biochemical oxygen demand,copper
+5fa1e40f4635c865df00cd2a,hexavalent chromium,copper
+5fa1e40f4635c865df00cd2a,sodium,copper
+5fa1e40f4635c865df00cd2a,hardness,copper
+5fa1e40f4635c865df00cd2a,tsp,copper
+5fa1e40f4635c865df00cd2a,pm10,copper
+5fa1e40f4635c865df00cd2a,pm2.5,copper
+5fa1e40f4635c865df00cd2a,nitrogen species,copper
+5fa1e40f4635c865df00cd2a,fluoride,copper
+5fa1e40f4635c865df00cd2a,hydrogen sulphide,copper
+5fa1e40f4635c865df00cd2a,cyanide,copper
+5fa1e40f4635c865df00cd2a,silver,copper
+5fa1e40f4635c865df00cd2a,vanadium,copper
+5fa1e40f4635c865df00cd2a,dustfall,copper
+5fa1e40f4635c865df00cd2a,phosphorus,copper
+5fa1e40f4635c865df00cd2a,oxygen,copper
+5fa1e40f4635c865df00cd2a,sulphide,copper
+5fa1e40f4635c865df00cd2a,potassium,copper
+5fa1e40f4635c865df00cd2a,lithium,copper
+5fa1e40f4635c865df00cd2a,tungsten,copper
+5fa1e4104635c865df00cdac,copper,copper
+5fa1e4104635c865df00cdac,zinc,copper
+5fa1e4104635c865df00cdac,cadmium,copper
+5fa1e4104635c865df00cdac,sulphate,copper
+5fa1e4104635c865df00cdac,molybdenum,copper
+5fa1e4104635c865df00cdac,arsenic,copper
+5fa1e4104635c865df00cdac,lead,copper
+5fa1e4104635c865df00cdac,nickel,copper
+5fa1e4104635c865df00cdac,strontium,copper
+5fa1e4104635c865df00cdac,mercury,copper
+5fa1e4104635c865df00cdac,silver,copper
+5fa1e4104635c865df00cdac,iron,copper
+5fa1e4104635c865df00cdac,manganese,copper
+5fa1e4104635c865df00cdac,magnesium,copper
+5fa1e4104635c865df00cdac,potassium,copper
+5fa1e4104635c865df00cdac,sulphur,copper
+5fa1e4104635c865df00cdac,aluminium,copper
+5fa1e4104635c865df00cdac,cobalt,copper
+5fa1e4104635c865df00cdac,calcium,copper
+5fa1e4104635c865df00cdac,sodium,copper
+5fa1e4104635c865df00cdac,antimony,copper
+5fa1e4104635c865df00cdac,beryllium,copper
+5fa1e4104635c865df00cdac,phosphorus,copper
+5fa1e4104635c865df00cdac,selenium,copper
+5fa1e4104635c865df00cdac,nitrite,copper
+5fa1e4104635c865df00cdac,alkalinity,copper
+5fa1e4104635c865df00cdac,barium,copper
+5fa1e4104635c865df00cdac,hardness,copper
+5fa1e4104635c865df00cdac,chloride,copper
+5fa1e4104635c865df00cdac,suspended solids,copper
+5fa1e4104635c865df00cdac,specific conductivity,copper
+5fa1e4104635c865df00cdac,nitrogen,copper
+5fa1e4114635c865df00ce1a,vph,gold
+5fa1e4114635c865df00ce1a,leph,gold
+5fa1e4114635c865df00ce1a,zinc,gold
+5fa1e4114635c865df00ce1a,cadmium,gold
+5fa1e4114635c865df00ce1a,heph,gold
+5fa1e4114635c865df00ce1a,arsenic,gold
+5fa1e4114635c865df00ce1a,thiocyanate,gold
+5fa1e4114635c865df00ce1a,methylnaphthalene,gold
+5fa1e4114635c865df00ce1a,naphthalene,gold
+5fa1e4114635c865df00ce1a,ethylbenzene,gold
+5fa1e4114635c865df00ce1a,cobalt,gold
+5fa1e4114635c865df00ce1a,manganese,gold
+5fa1e4114635c865df00ce1a,antimony,gold
+5fa1e4114635c865df00ce1a,iron,gold
+5fa1e4114635c865df00ce1a,phenanthrene,gold
+5fa1e4114635c865df00ce1a,copper,gold
+5fa1e4114635c865df00ce1a,selenium,gold
+5fa1e4114635c865df00ce1a,vanadium,gold
+5fa1e4114635c865df00ce1a,zirconium,gold
+5fa1e4114635c865df00ce1a,molybdenum,gold
+5fa1e4114635c865df00ce1a,silver,gold
+5fa1e4114635c865df00ce1a,toluene,gold
+5fa1e4114635c865df00ce1a,xylenes,gold
+5fa1e4114635c865df00ce1a,barium,gold
+5fa1e4114635c865df00ce1a,lephw,gold
+5fa1e4114635c865df00ce1a,ephw10-19,gold
+5fa1e4114635c865df00ce1a,benzene,gold
+5fa1e4114635c865df00ce1a,xylene,gold
+5fa1e4114635c865df00ce1a,aluminium,gold
+5fa1e4114635c865df00ce1a,lithium,gold
+5fa1e4114635c865df00ce1a,uranium,gold
+5fa1e4114635c865df00ce1a,lead,gold
+5fa1e4114635c865df00ce1a,acenaphthene,gold
+5fa1e4114635c865df00ce1a,sulphate,gold
+5fa1e4114635c865df00ce1a,cyanide,gold
+5fa1e4114635c865df00ce1a,heavy extractable petroleum hydrocarbons,gold
+5fa1e4114635c865df00ce1a,petroleum hydrocarbons,gold
+5fa1e4114635c865df00ce1a,bismuth,gold
+5fa1e4114635c865df00ce1a,sulphur,gold
+5fa1e4114635c865df00ce1a,light extractable petroleum hydrocarbons,gold
+5fa1e4114635c865df00ce1a,1-methylnaphthalene,gold
+5fa1e4114635c865df00ce1a,2-methylnaphthalene,gold
+5fa1e4114635c865df00ce1a,eph19-32,gold
+5fa1e4114635c865df00ce1a,pyrene,gold
+5fa1e4114635c865df00ce1a,hexavalent chromium,gold
+5fa1e4114635c865df00ce1a,sulphide,gold
+5fa1e4114635c865df00ce1a,polycyclic aromatic hydrocarbons,gold
+5fa1e4114635c865df00ce1a,vphs,gold
+5fa1e4114635c865df00ce1a,light evaporated petroleum hydrocarbons,gold
+5fa1e4114635c865df00ce1a,beryllium,gold
+5fa1e4114635c865df00ce1a,sulphate sulphur,gold
+5fa1e4114635c865df00ce1a,volatile petroleum hydrocarbons,gold
+5fa1e4114635c865df00ce1a,nitrate,gold
+5fa1e4134635c865df00cf08,fluoride,molybdenum
+5fa1e4134635c865df00cf08,aluminium,molybdenum
+5fa1e4134635c865df00cf08,antimony,molybdenum
+5fa1e4134635c865df00cf08,arsenic,molybdenum
+5fa1e4134635c865df00cf08,chromium,molybdenum
+5fa1e4134635c865df00cf08,iron,molybdenum
+5fa1e4134635c865df00cf08,cadmium,molybdenum
+5fa1e4134635c865df00cf08,molybdenum,molybdenum
+5fa1e4134635c865df00cf08,zinc,molybdenum
+5fa1e4134635c865df00cf08,cobalt,molybdenum
+5fa1e4134635c865df00cf08,copper,molybdenum
+5fa1e4134635c865df00cf08,lead,molybdenum
+5fa1e4134635c865df00cf08,manganese,molybdenum
+5fa1e4134635c865df00cf08,silver,molybdenum
+5fa1e4134635c865df00cf08,nickel,molybdenum
+5fa1e4134635c865df00cf08,selenium,molybdenum
+5fa1e4134635c865df00cf08,sulphate,molybdenum
+5fa1e4134635c865df00cf08,beryllium,molybdenum
+5fa1e4134635c865df00cf08,nitrite,molybdenum
+5fa1e4134635c865df00cf08,nitrate,molybdenum
+5fa1e4134635c865df00cf08,mercury,molybdenum
+5fa1e4134635c865df00cf08,uranium,molybdenum
+5fa1e4134635c865df00cf08,phosphorus,molybdenum
+5fa1e4134635c865df00cf08,suspended solids,molybdenum
+5fa1e4134635c865df00cf08,boron,molybdenum
+5fa1e4134635c865df00cf08,calcium carbonate,molybdenum
+5fa1e4134635c865df00cf08,metal,molybdenum
+5fa1e4134635c865df00cf08,hexavalent chromium,molybdenum
+5fa1e4134635c865df00cf08,solids,molybdenum
+5fa1e4134635c865df00cf08,orthophosphate,molybdenum
+5fa1e4134635c865df00cf08,turbidity,molybdenum
+5fa1e4134635c865df00cf08,hardness,molybdenum
+5fa1e4134635c865df00cf08,specific conductivity,molybdenum
+5fa1e4144635c865df00cf19,aluminium,gold
+5fa1e4144635c865df00cf19,cadmium,gold
+5fa1e4144635c865df00cf19,copper,gold
+5fa1e4144635c865df00cf19,zinc,gold
+5fa1e4144635c865df00cf19,selenium,gold
+5fa1e4144635c865df00cf19,sulphate,gold
+5fa1e4144635c865df00cf19,arsenic,gold
+5fa1e4144635c865df00cf19,beryllium,gold
+5fa1e4144635c865df00cf19,chromium,gold
+5fa1e4144635c865df00cf19,cobalt,gold
+5fa1e4144635c865df00cf19,lead,gold
+5fa1e4144635c865df00cf19,manganese,gold
+5fa1e4144635c865df00cf19,mercury,gold
+5fa1e4144635c865df00cf19,silver,gold
+5fa1e4144635c865df00cf19,uranium,gold
+5fa1e4144635c865df00cf19,thallium,gold
+5fa1e4144635c865df00cf19,antimony,gold
+5fa1e4144635c865df00cf19,barium,gold
+5fa1e4144635c865df00cf19,bismuth,gold
+5fa1e4144635c865df00cf19,calcium,gold
+5fa1e4144635c865df00cf19,potassium,gold
+5fa1e4144635c865df00cf19,lanthanum,gold
+5fa1e4144635c865df00cf19,phosphorus,gold
+5fa1e4144635c865df00cf19,rhenium,gold
+5fa1e4144635c865df00cf19,sulphur,gold
+5fa1e4144635c865df00cf19,fluoride,gold
+5fa1e4144635c865df00cf19,iron,gold
+5fa1e4144635c865df00cf19,nickel,gold
+5fa1e4144635c865df00cf19,thorium,gold
+5fa1e4144635c865df00cf19,tungsten,gold
+5fa1e4144635c865df00cf19,indium,gold
+5fa1e4144635c865df00cf19,molybdenum,gold
+5fa1e4144635c865df00cf19,strontium,gold
+5fa1e4144635c865df00cf19,alkalinity,gold
+5fa1e4144635c865df00cf19,hafnium,gold
+5fa1e4144635c865df00cf19,niobium,gold
+5fa1e4144635c865df00cf19,gallium,gold
+5fa1e4144635c865df00cf19,lithium,gold
+5fa1e4144635c865df00cf19,gold,gold
+5f17e48e44fa55001bf96686,aluminium,coal
+5f17e48e44fa55001bf96686,barium,coal
+5f17e48e44fa55001bf96686,cadmium,coal
+5f17e48e44fa55001bf96686,iron,coal
+5f17e48e44fa55001bf96686,lithium,coal
+5f17e48e44fa55001bf96686,molybdenum,coal
+5f17e48e44fa55001bf96686,selenium,coal
+5f17e48e44fa55001bf96686,boron,coal
+5f17e48e44fa55001bf96686,copper,coal
+5f17e48e44fa55001bf96686,manganese,coal
+5f17e48e44fa55001bf96686,methylseleninic acid,coal
+5f17e48e44fa55001bf96686,dimethylselenoxide,coal
+5f17e48e44fa55001bf96686,zinc,coal
+5f17e48e44fa55001bf96686,nitrate,coal
+5f17e48e44fa55001bf96686,nitrite,coal
+5f17e48e44fa55001bf96686,ammonia,coal
+5f17e48e44fa55001bf96686,nickel,coal
+5f17e48e44fa55001bf96686,mercury,coal
+5f17e48e44fa55001bf96686,nitrate as nitrogen,coal
+5f17e48e44fa55001bf96686,sulphate,coal
+5f17e48e44fa55001bf96686,beryllium,coal
+5f17e48e44fa55001bf96686,chromium,coal
+5f17e48e44fa55001bf96686,cobalt,coal
+5f17e48e44fa55001bf96686,solids,coal
+5f17e48e44fa55001bf96686,phosphorus,coal
+5f17e48e44fa55001bf96686,extractable petroleum hydrocarbons,coal
+5f17e48e44fa55001bf96686,suspended solids,coal
+5f17e48e44fa55001bf96686,chlorophyll a,coal
+5f17e48e44fa55001bf96686,orthophosphate,coal
+5f17e48e44fa55001bf96686,organoselenium,coal
+5f17e48e44fa55001bf96686,selenate,coal
+5f17e48e44fa55001bf96686,selenite,coal
+5f17e48e44fa55001bf96686,exempt petroleum hydrocarbons,coal
+5f17e48e44fa55001bf96686,suspended particulate,coal
+5f17e48e44fa55001bf96686,biochemical oxygen demand,coal
+5f17e48e44fa55001bf96686,turbidity,coal
+5f17e48e44fa55001bf96686,organoselenium species,coal
+5f17e48e44fa55001bf96686,sulphide,coal
+5f17e48e44fa55001bf96686,petroleum hydrocarbons,coal
+5fa1e4194635c865df00d0b1,arsenic,molybdenum
+5fa1e4194635c865df00d0b1,cadmium,molybdenum
+5fa1e4194635c865df00d0b1,chromium,molybdenum
+5fa1e4194635c865df00d0b1,copper,molybdenum
+5fa1e4194635c865df00d0b1,nickel,molybdenum
+5fa1e4194635c865df00d0b1,zinc,molybdenum
+5fa1e4194635c865df00d0b1,suspended solids,molybdenum
+5fa1e41a4635c865df00d0ca,arsenic,gold
+5fa1e41a4635c865df00d0ca,sulphate,gold
+5fa1e41a4635c865df00d0ca,selenium,gold
+5fa1e41a4635c865df00d0ca,cobalt,gold
+5fa1e41a4635c865df00d0ca,copper,gold
+5fa1e41a4635c865df00d0ca,zinc,gold
+5fa1e41a4635c865df00d0ca,cadmium,gold
+5fa1e41a4635c865df00d0ca,aluminium,gold
+5fa1e41a4635c865df00d0ca,iron,gold
+5fa1e41a4635c865df00d0ca,lead,gold
+5fa1e41a4635c865df00d0ca,antimony,gold
+5fa1e41a4635c865df00d0ca,sulphur,gold
+5fa1e41a4635c865df00d0ca,manganese,gold
+5fa1e41a4635c865df00d0ca,nickel,gold
+5fa1e41a4635c865df00d0ca,silver,gold
+5fa1e41a4635c865df00d0ca,bismuth,gold
+5fa1e41c4635c865df00d0f2,iron,gold
+5fa1e41c4635c865df00d0f2,cadmium,gold
+5fa1e41c4635c865df00d0f2,molybdenum,gold
+5fa1e41c4635c865df00d0f2,manganese,gold
+5fa1e41c4635c865df00d0f2,zinc,gold
+5fa1e41c4635c865df00d0f2,selenium,gold
+5fa1e41c4635c865df00d0f2,arsenic,gold
+5fa1e41c4635c865df00d0f2,petroleum hydrocarbons,gold
+5fa1e41c4635c865df00d0f2,silver,gold
+5fa1e41c4635c865df00d0f2,bismuth,gold
+5fa1e41c4635c865df00d0f2,lead,gold
+5fa1e41c4635c865df00d0f2,sulphur,gold
+5fa1e41c4635c865df00d0f2,antimony,gold
+5fa1e41c4635c865df00d0f2,tungsten,gold
+5fa1e41c4635c865df00d0f2,mercury,gold
+5fa1e41c4635c865df00d0f2,cyanide,gold
+5fa1e41c4635c865df00d0f2,sulphide,gold
+5fa1e41c4635c865df00d0f2,aluminium,gold
+5fa1e41c4635c865df00d0f2,copper,gold
+5fa1e41c4635c865df00d0f2,suspended solids,gold
+5fa1e41c4635c865df00d0f2,acid-soluble sulphate-sulphur,gold
+5fa1e41c4635c865df00d0f2,sulphate,gold
+5fa1e41c4635c865df00d0f2,cobalt,gold
+5fa1e41c4635c865df00d0f2,uranium,gold
+5fa1e41c4635c865df00d0f2,nickel,gold
+5fa1e41c4635c865df00d0f2,sulphide as sulphur,gold
+5fa1e41c4635c865df00d0f2,chromium,gold
+5fa1e41c4635c865df00d0f2,acidity,gold
+5fa1e41c4635c865df00d0f2,turbidity,gold
+5fa1e41c4635c865df00d0f2,solids,gold
+5fa1e41c4635c865df00d0f2,calcium carbonate,gold
+5fa1e41c4635c865df00d0f2,thorium,gold
+5fa1e41c4635c865df00d0f2,thiosalts,gold
+5fa1e41d4635c865df00d117,arsenic,copper
+5fa1e41d4635c865df00d117,copper,copper
+5fa1e41d4635c865df00d117,cadmium,copper
+5fa1e41d4635c865df00d117,iron,copper
+5fa1e41d4635c865df00d117,selenium,copper
+5fa1e41d4635c865df00d117,aluminium,copper
+5fa1e41d4635c865df00d117,phosphorus,copper
+5fa1e41d4635c865df00d117,cobalt,copper
+5fa1e41d4635c865df00d117,manganese,copper
+5fa1e41d4635c865df00d117,nitrate,copper
+5fa1e41d4635c865df00d117,sulphate,copper
+5fa1e41d4635c865df00d117,vanadium,copper
+5fa1e41d4635c865df00d117,zinc,copper
+5fa1e41d4635c865df00d117,nitrite,copper
+5fa1e41d4635c865df00d117,mercury,copper
+5fa1e41d4635c865df00d117,lead,copper
+5fa1e41d4635c865df00d117,particulate matter,copper
+5fa1e41d4635c865df00d117,turbidity,copper
+5fa1e41d4635c865df00d117,suspended solids,copper
+5fa1e41d4635c865df00d117,chromium,copper
+5fa1e41d4635c865df00d117,dustfall,copper
+5fa1e41d4635c865df00d117,nitrogen,copper
+5fa1e41d4635c865df00d117,ammonia,copper
+5fa1e41d4635c865df00d117,pm2.5,copper
+5fa1e41d4635c865df00d117,pm10,copper
+5fa1e41d4635c865df00d117,nickel,copper
+5fa1e41d4635c865df00d117,combustible volatile organic material,copper
+5fa1e41d4635c865df00d117,fine particulate matter,copper
+5fa1e41d4635c865df00d117,phosphate,copper
+5fa1e41d4635c865df00d117,volatile organic dustfall,copper
+5fa1e41d4635c865df00d117,antimony,copper
+5fa1e41d4635c865df00d117,molybdenum,copper
+5fa1e41f4635c865df00d1b7,arsenic,copper
+5fa1e41f4635c865df00d1b7,copper,copper
+5fa1e41f4635c865df00d1b7,iron,copper
+5fa1e41f4635c865df00d1b7,manganese,copper
+5fa1e41f4635c865df00d1b7,nickel,copper
+5fa1e41f4635c865df00d1b7,selenium,copper
+5fa1e41f4635c865df00d1b7,silver,copper
+5fa1e41f4635c865df00d1b7,barium,copper
+5fa1e41f4635c865df00d1b7,calcium,copper
+5fa1e41f4635c865df00d1b7,cobalt,copper
+5fa1e41f4635c865df00d1b7,sodium,copper
+5fa1e41f4635c865df00d1b7,strontium,copper
+5fa1e41f4635c865df00d1b7,titanium,copper
+5fa1e41f4635c865df00d1b7,vanadium,copper
+5fa1e41f4635c865df00d1b7,aluminium,copper
+5fa1e41f4635c865df00d1b7,chromium,copper
+5fa1e41f4635c865df00d1b7,cadmium,copper
+5fa1e41f4635c865df00d1b7,sulphate,copper
+5fa1e41f4635c865df00d1b7,phosphorus,copper
+5fa1e41f4635c865df00d1b7,uranium,copper
+5fa1e41f4635c865df00d1b7,molybdenum,copper
+5fa1e41f4635c865df00d1b7,zinc,copper
+5fa1e41f4635c865df00d1b7,mercury,copper
+5fa1e41f4635c865df00d1b7,lead,copper
+5fa1e41f4635c865df00d1b7,thallium,copper
+5fa1e41f4635c865df00d1b7,soluble organic matter,copper
+5fa1e41f4635c865df00d1b7,antimony,copper
+5fa1e41f4635c865df00d1b7,tin,copper
+5fa1e41f4635c865df00d1b7,phosphate,copper
+5fa1e41f4635c865df00d1b7,magnesium,copper
+5fa1e41f4635c865df00d1b7,hardness,copper
+5fa1e41f4635c865df00d1b7,nitrate,copper
+5fa1e41f4635c865df00d1b7,solids,copper
+5fa1e41f4635c865df00d1b7,turbidity,copper
+5fa1e41f4635c865df00d1b7,unionized ammonia,copper
+5fa1e41f4635c865df00d1b7,ammonia,copper
+5fa1e41f4635c865df00d1b7,suspended solids,copper
+5fa1e41f4635c865df00d1b7,fluoride,copper
+5fa1e4214635c865df00d1f9,chloride,coal
+5fa1e4214635c865df00d1f9,sodium,coal
+5fa1e4214635c865df00d1f9,fluoride,coal
+5fa1e4214635c865df00d1f9,hexavalent chromium,coal
+5fa1e4214635c865df00d1f9,phenanthrene,coal
+5fa1e4214635c865df00d1f9,pyrene,coal
+5fa1e4214635c865df00d1f9,copper,coal
+5fa1e4214635c865df00d1f9,suspended solids,coal
+5fa1e4214635c865df00d1f9,organic carbon,coal
+5fa1e4214635c865df00d1f9,phosphorus,coal
+5fa1e4214635c865df00d1f9,iron,coal
+5fa1e4214635c865df00d1f9,cadmium,coal
+5fa1e4214635c865df00d1f9,zinc,coal
+5fa1e4214635c865df00d1f9,beryllium,coal
+5fa1e4214635c865df00d1f9,turbidity,coal
+5fa1e4214635c865df00d1f9,manganese,coal
+5fa1e4214635c865df00d1f9,aluminium,coal
+5fa1e4214635c865df00d1f9,chromium,coal
+5fa1e4214635c865df00d1f9,selenium,coal
+5fa1e4214635c865df00d1f9,fugitive dustfall,coal
+5fa1e4214635c865df00d1f9,dustfall,coal
+5fa1e4214635c865df00d1f9,arsenic,coal
+5fa1e4214635c865df00d1f9,antimony,coal
+5fa1e4214635c865df00d1f9,uranium,coal
+5fa1e4214635c865df00d1f9,polycyclic aromatic hydrocarbons,coal
+5fa1e4214635c865df00d1f9,eph19-32,coal
+5fa1e4214635c865df00d1f9,barium,coal
+5fa1e4214635c865df00d1f9,boron,coal
+5fa1e4214635c865df00d1f9,cobalt,coal
+5fa1e4214635c865df00d1f9,molybdenum,coal
+5fa1e4214635c865df00d1f9,nickel,coal
+5fa1e4214635c865df00d1f9,sulphate,coal
+5fa1e4214635c865df00d1f9,volatile dustfall,coal
+5fa1e4234635c865df00d286,copper,zinc
+5fa1e4234635c865df00d286,lead,zinc
+5fa1e4234635c865df00d286,zinc,zinc
+5fa1e4234635c865df00d286,suspended solids,zinc
+5fa1e4234635c865df00d286,cadmium,zinc
+5fa1e4234635c865df00d286,biochemical oxygen demand,zinc
+5fa1e4234635c865df00d286,aluminium,zinc
+5fa1e4234635c865df00d286,barium,zinc
+5fa1e4234635c865df00d286,molybdenum,zinc
+5fa1e4234635c865df00d286,vanadium,zinc
+5fa1e4234635c865df00d286,arsenic,zinc
+5fa1e4234635c865df00d286,sulphur dioxide,zinc
+5fa1e4234635c865df00d286,pm10,zinc
+5fa1e4234635c865df00d286,sulphur,zinc
+5fa1e4234635c865df00d286,manganese,zinc
+5fa1e4234635c865df00d286,sulphate,zinc
+5fa1e4234635c865df00d286,chlorine,zinc
+5fa1e4234635c865df00d286,selenium,zinc
+5fa1e4234635c865df00d286,iron,zinc
+5fa1e4234635c865df00d286,ph,zinc
+5fa1e4234635c865df00d286,tp4,zinc
+5fa1e4234635c865df00d2e4,arsenic,gold
+5fa1e4234635c865df00d2e4,copper,gold
+5fa1e4234635c865df00d2e4,lead,gold
+5fa1e4234635c865df00d2e4,chromium,gold
+5fa1e4234635c865df00d2e4,sulphate,gold
+5fa1e4234635c865df00d2e4,aluminium,gold
+5fa1e4234635c865df00d2e4,calcium,gold
+5fa1e4234635c865df00d2e4,cobalt,gold
+5fa1e4234635c865df00d2e4,iron,gold
+5fa1e4234635c865df00d2e4,manganese,gold
+5fa1e4234635c865df00d2e4,mercury,gold
+5fa1e4234635c865df00d2e4,nickel,gold
+5fa1e4234635c865df00d2e4,nitrate,gold
+5fa1e4234635c865df00d2e4,phosphorus,gold
+5fa1e4234635c865df00d2e4,selenium,gold
+5fa1e4234635c865df00d2e4,molybdenum,gold
+5fa1e4234635c865df00d2e4,uranium,gold
+5fa1e4234635c865df00d2e4,alkalinity,gold
+5fa1e4234635c865df00d2e4,boron,gold
+5fa1e4234635c865df00d2e4,chloride,gold
+5fa1e4234635c865df00d2e4,potassium,gold
+5fa1e4234635c865df00d2e4,fluoride,gold
+5fa1e4234635c865df00d2e4,zinc,gold
+5fa1e4234635c865df00d2e4,lithium,gold
+5fa1e4234635c865df00d2e4,sodium,gold
+5fa1e4234635c865df00d2e4,strontium,gold
+5fa1e4234635c865df00d2e4,magnesium,gold
+5fa1e4234635c865df00d2e4,barium,gold
+5fa1e4234635c865df00d2e4,specific conductivity,gold
+5fa1e4234635c865df00d2e4,hardness,gold
+5fa1e4234635c865df00d2e4,ammonia,gold
+5fa1e4234635c865df00d2e4,organic carbon,gold
+5fa1e4234635c865df00d2e4,antimony,gold
+5fa1e4234635c865df00d2e4,beryllium,gold
+5fa1e4234635c865df00d2e4,cadmium,gold
+5fa1e4234635c865df00d2e4,pm2.5,gold
+5fa1e4234635c865df00d2e4,particulate matter,gold
+5fa1e4234635c865df00d2e4,silver,gold
+5fa1e4234635c865df00d2e4,nitrite,gold
+5fa1e4234635c865df00d2e4,kjeldahl nitrogen,gold
+5fa1e4234635c865df00d2e4,nitrogen,gold
+5fa1e4234635c865df00d2e4,solids,gold
+5fa1e4234635c865df00d2e4,bismuth,gold
+5fa1e4234635c865df00d2e4,sulphur,gold
+5fa1e4234635c865df00d2e4,thallium,gold
+5fa1e4234635c865df00d2e4,silicon,gold
+5fa1e4234635c865df00d2e4,tin,gold
+5fa1e4234635c865df00d2e4,suspended solids,gold
+5fa1e4234635c865df00d2e4,dustfall,gold
+5fa1e4234635c865df00d2e4,extractable petroleum hydrocarbons,gold
+5fa1e4234635c865df00d2e4,titanium,gold
+5fa1e4234635c865df00d2e4,eph10-19,gold
+5fa1e4234635c865df00d2e4,eph 19-32,gold
+5fa1e4234635c865df00d2e4,methylmercury,gold
+5fa1e4234635c865df00d2e4,vanadium,gold
+5fa1e4234635c865df00d2e4,eph19-32,gold
+5fa1e4234635c865df00d2e4,sulphate sulphur,gold
+5fa1e4234635c865df00d2e4,hydraulic oil,gold
+5fa1e4234635c865df00d2e4,ammonium nitrogen,gold
+5fa1e4234635c865df00d2e4,pm10,gold
+5fa1e4234635c865df00d2e4,doc,gold
+5fa1e4234635c865df00d2e4,turbidity,gold
+5fa1e4234635c865df00d2e4,orthophosphate,gold
+5fa1e4234635c865df00d2e4,acid-soluble sulphate-sulphur,gold
+5fa1e4234635c865df00d2e4,acidity,gold
+5fa1e4234635c865df00d2e4,poc,gold
+5fa1e4234635c865df00d2e4,hexavalent chromium,gold
+5fa1e4234635c865df00d2e4,sulphide as sulphur,gold
+5fa1e4234635c865df00d2e4,sobeknp,gold
+5fa1e4234635c865df00d2e4,tnpr,gold
+5fa1e4234635c865df00d2e4,bromide,gold
+5fa1e4234635c865df00d2e4,ph,gold
+5fa1e4234635c865df00d2e4,pocs,gold
+5fa1e4234635c865df00d2e4,ammonia as nitrogen,gold
+5fa1e4234635c865df00d2e4,kjeldahl,gold
+5fa1e4244635c865df00d305,cyanide,gold
+5fa1e4244635c865df00d305,ammonia,gold
+5fa1e4244635c865df00d305,nitrate,gold
+5fa1e4244635c865df00d305,nitrite,gold
+5fa1e4244635c865df00d305,arsenic,gold
+5fa1e4244635c865df00d305,cobalt,gold
+5fa1e4244635c865df00d305,copper,gold
+5fa1e4244635c865df00d305,iron,gold
+5fa1e4244635c865df00d305,selenium,gold
+5fa1e4244635c865df00d305,uranium,gold
+5fa1e4244635c865df00d305,thiocyanate,gold
+5fa1e4244635c865df00d305,sulphate,gold
+5fa1e4244635c865df00d305,solids,gold
+5fa1e4244635c865df00d305,cadmium,gold
+5fa1e4244635c865df00d305,sad cyanide,gold
+5fa1e4244635c865df00d305,lithium,gold
+5fa1e4244635c865df00d305,manganese,gold
+5fa1e4244635c865df00d305,sodium,gold
+5fa1e4244635c865df00d305,strontium,gold
+5fa1e4244635c865df00d305,didymo,gold
+5fa1e4244635c865df00d305,mercury,gold
+5fa1e4244635c865df00d305,weak acid dissociable cyanide,gold
+5fa1e4244635c865df00d305,tds,gold
+5fa1e4244635c865df00d305,nitrogen,gold
+5fa1e4244635c865df00d305,hardness,gold
+5fa1e4244635c865df00d305,calcium,gold
+5fa1e4244635c865df00d305,magnesium,gold
+5fa1e4244635c865df00d305,molybdenum,gold
+5fa1e4244635c865df00d305,silver,gold
+5fa1e4244635c865df00d305,chromium,gold
+5fa1e4244635c865df00d305,zinc,gold
+5fa1e4244635c865df00d305,nickel,gold
+5fa1e4244635c865df00d305,lead,gold
+5fa1e4244635c865df00d305,strong acid dissociable cyanide,gold
+5fa1e4244635c865df00d305,tungsten,gold
+5fa1e4244635c865df00d305,escherichia coli,gold
+5fa1e4244635c865df00d305,nitrogen species,gold
+5fa1e4244635c865df00d305,suspended solids,gold
+5fa1e4244635c865df00d305,chlorophyll a,gold
+5fa1e4244635c865df00d305,hexavalent chromium,gold
+5fa1e4244635c865df00d305,antimony,gold
+5fa1e4244635c865df00d305,aluminium,gold
+5fa1e4244635c865df00d305,sulphide,gold
+5fa1e4244635c865df00d305,alkalinity,gold
+5fa1e4244635c865df00d305,boron,gold
+5fa1e4244635c865df00d305,potassium,gold
+5fa1e4274635c865df00d3a7,ammonia,gold
+5fa1e4274635c865df00d3a7,nitrite,gold
+5fa1e4274635c865df00d3a7,nitrate,gold
+5fa1e4274635c865df00d3a7,aluminium,gold
+5fa1e4274635c865df00d3a7,arsenic,gold
+5fa1e4274635c865df00d3a7,chromium,gold
+5fa1e4274635c865df00d3a7,cobalt,gold
+5fa1e4274635c865df00d3a7,mercury,gold
+5fa1e4274635c865df00d3a7,iron,gold
+5fa1e4274635c865df00d3a7,lead,gold
+5fa1e4274635c865df00d3a7,manganese,gold
+5fa1e4274635c865df00d3a7,silver,gold
+5fa1e4274635c865df00d3a7,zinc,gold
+5fa1e4274635c865df00d3a7,cadmium,gold
+5fa1e4274635c865df00d3a7,copper,gold
+5fa1e4274635c865df00d3a7,alkalinity,gold
+5fa1e4274635c865df00d3a7,selenium,gold
+5fa1e4274635c865df00d3a7,pocs,gold
+5fa1e4274635c865df00d3a7,ph,gold
+5fa1e4274635c865df00d3a7,cyanide,gold
+5fa1e4274635c865df00d3a7,turbidity,gold
+5fa1e4274635c865df00d3a7,acidity,gold
+5fa1e4274635c865df00d3a7,molybdenum,gold
+5fa1e4274635c865df00d3a7,sulphate,gold
+5fa1e4274635c865df00d3a7,suspended solids,gold
+5fa1e4274635c865df00d3a7,fluoride,gold
+5fa1e4274635c865df00d3a7,sulphur,gold
+5fa1e4274635c865df00d3a7,antimony,gold
+5fa1e4274635c865df00d3a7,thiocyanate,gold
+5fa1e4274635c865df00d3a7,barium,gold
+5fa1e4274635c865df00d3a7,bismuth,gold
+5fa1e4274635c865df00d3a7,nickel,gold
+5fa1e4274635c865df00d3a7,potassium,gold
+5fa1e4274635c865df00d3a7,boron,gold
+5fa1e4274635c865df00d3a7,benthic invertebrate abundance,gold
+5fa1e4274635c865df00d3a7,weak acid dissociable cyanide,gold
+5fa1e4274635c865df00d3a7,tin,gold
+5fa1e4274635c865df00d3a7,beryllium,gold
+5fa1e4274635c865df00d3a7,hexavalent chromium,gold
+5fa1e4274635c865df00d3a7,sulphide,gold
+5fa1e4284635c865df00d490,cadmium,coal
+5fa1e4284635c865df00d490,cobalt,coal
+5fa1e4284635c865df00d490,copper,coal
+5fa1e4284635c865df00d490,iron,coal
+5fa1e4284635c865df00d490,lead,coal
+5fa1e4284635c865df00d490,nickel,coal
+5fa1e4284635c865df00d490,manganese,coal
+5fa1e4284635c865df00d490,selenium,coal
+5fa1e4284635c865df00d490,zinc,coal
+5fa1e4284635c865df00d490,sulphate,coal
+5fa1e4284635c865df00d490,arsenic,coal
+5fa1e4284635c865df00d490,aluminium,coal
+5fa1e4284635c865df00d490,chlorine,coal
+5fa1e4284635c865df00d490,hydrogen sulphide,coal
+5fa1e4284635c865df00d490,boron,coal
+5fa1e4284635c865df00d490,suspended solids,coal
+5fa1e4284635c865df00d490,specific conductivity,coal
+5fa1e4284635c865df00d490,antimony,coal
+5fa1e4284635c865df00d490,calcium,coal
+5fa1e4284635c865df00d490,magnesium,coal
+5fa1e4284635c865df00d490,potassium,coal
+5fa1e4284635c865df00d490,sodium,coal
+5fa1e4284635c865df00d490,tin,coal
+5fa1e4284635c865df00d490,uranium,coal
+5fa1e4284635c865df00d490,chloride,coal
+5fa1e4284635c865df00d490,oxygen,coal
+5fa1e4284635c865df00d490,fluoride,coal
+5fa1e4284635c865df00d490,sulphide,coal
+5fa1e4284635c865df00d490,ammonia,coal
+5fa1e4284635c865df00d490,alkalinity,coal
+5fa1e4284635c865df00d490,acidity,coal
+5fa1e4284635c865df00d490,sulphide as h2s,coal
+5fa1e4284635c865df00d490,phosphorus,coal
+5fa1e4284635c865df00d490,hardness,coal
+5fa1e4284635c865df00d490,sulphur,coal
+5fa1e4294635c865df00d529,sulphate,coal
+5fa1e4294635c865df00d529,aluminium,coal
+5fa1e4294635c865df00d529,cadmium,coal
+5fa1e4294635c865df00d529,manganese,coal
+5fa1e4294635c865df00d529,selenium,coal
+5fa1e4294635c865df00d529,fluoride,coal
+5fa1e4294635c865df00d529,chromium,coal
+5fa1e4294635c865df00d529,iron,coal
+5fa1e4294635c865df00d529,zinc,coal
+5fa1e4294635c865df00d529,uranium,coal
+5fa1e4294635c865df00d529,nitrate,coal
+5fa1e4294635c865df00d529,nitrite as nitrogen,coal
+5fa1e4294635c865df00d529,calcium,coal
+5fa1e4294635c865df00d529,magnesium,coal
+5fa1e4294635c865df00d529,bicarbonate,coal
+5fa1e4294635c865df00d529,hardness,coal
+5fa1e4294635c865df00d529,alkalinity,coal
+5fa1e4294635c865df00d529,tds,coal
+5fa1e4294635c865df00d529,potassium,coal
+5fa1e4294635c865df00d529,sodium,coal
+5fa1e4294635c865df00d529,strontium,coal
+5fa1e4294635c865df00d529,cobalt,coal
+5fa1e4294635c865df00d529,molybdenum,coal
+5fa1e4294635c865df00d529,arsenic,coal
+5fa1e4294635c865df00d529,chlorophyll a,coal
+5fa1e4294635c865df00d529,barium,coal
+5fa1e4294635c865df00d529,nickel,coal
+5fa1e4294635c865df00d529,benzopyrene,coal
+5fa1e4294635c865df00d529,pyrene,coal
+5fa1e4294635c865df00d529,lithium,coal
+5fa1e4294635c865df00d529,copper,coal
+5fa1e4294635c865df00d529,mercury,coal
+5fa1e4294635c865df00d529,suspended solids,coal
+5fa1e4294635c865df00d529,nitrate as nitrogen,coal
+5fa1e4294635c865df00d529,lead,coal
+5fa1e4294635c865df00d529,nitrite,coal
+5fa1e4294635c865df00d529,polycyclic aromatic hydrocarbons,coal
+5fa1e4294635c865df00d529,lephw,coal
+5fa1e4294635c865df00d529,ephwc10-19,coal
+5fa1e4294635c865df00d529,btex,coal
+5fa1e4294635c865df00d529,vphw,coal
+5fa1e4294635c865df00d529,vhw,coal
+5fa1e4294635c865df00d529,volatile organic compounds,coal
+5fa1e4294635c865df00d529,solids,coal
+5fa1e4294635c865df00d529,"cis-1,2-dichloroethylene",coal
+5fa1e4294635c865df00d529,turbidity,coal
+5fa1e4294635c865df00d529,phosphorus,coal
+5fa1e4294635c865df00d529,beryllium,coal
+5fa1e4294635c865df00d529,methylmercury,coal
+5fa1e4294635c865df00d529,calcite,coal
+5fa1e4294635c865df00d529,nitrogen,coal
+5fa1e4294635c865df00d529,ammonia,coal
+5fa1e4294635c865df00d529,reduced iron,coal
+5fa1e42a4635c865df00d57f,mercury,gold
+5fa1e42a4635c865df00d57f,zinc,gold
+5fa1e42a4635c865df00d57f,chromium,gold
+5fa1e42a4635c865df00d57f,iron,gold
+5fa1e42a4635c865df00d57f,copper,gold
+5fa1e42a4635c865df00d57f,aluminium,gold
+5fa1e42a4635c865df00d57f,ammonia,gold
+5fa1e42a4635c865df00d57f,nitrate,gold
+5fa1e42a4635c865df00d57f,nitrite,gold
+5fa1e42a4635c865df00d57f,fluoride,gold
+5fa1e42a4635c865df00d57f,sulphate,gold
+5fa1e42a4635c865df00d57f,antimony,gold
+5fa1e42a4635c865df00d57f,arsenic,gold
+5fa1e42a4635c865df00d57f,barium,gold
+5fa1e42a4635c865df00d57f,lead,gold
+5fa1e42a4635c865df00d57f,selenium,gold
+5fa1e42a4635c865df00d57f,sodium,gold
+5fa1e42a4635c865df00d57f,strontium,gold
+5fa1e42a4635c865df00d57f,molybdenum,gold
+5fa1e42a4635c865df00d57f,suspended solids,gold
+5fa1e42a4635c865df00d57f,cadmium,gold
+5fa1e42a4635c865df00d57f,manganese,gold
+5fa1e42a4635c865df00d57f,silver,gold
+5fa1e42a4635c865df00d57f,nickel,gold
+5fa1e42a4635c865df00d57f,beryllium,gold
+5fa1e42a4635c865df00d57f,cobalt,gold
+5fa1e42a4635c865df00d57f,magnesium,gold
+5fa1e42a4635c865df00d57f,thallium,gold
+5fa1e42a4635c865df00d57f,chloride,gold
+5fa1e42a4635c865df00d57f,phosphorus,gold
+5fa1e42a4635c865df00d57f,sulphide,gold
+5fa1e42a4635c865df00d57f,boron,gold
+5fa1e42a4635c865df00d57f,fugitive dust,gold
+5fa1e42a4635c865df00d57f,sulphur,gold
+5fa1e42a4635c865df00d57f,methylmercury,gold
+5fa1e42a4635c865df00d57f,calcium,gold
+5fa1e42a4635c865df00d57f,polychlorinated biphenyls,gold
+5fa1e42a4635c865df00d57f,oxygen,gold
+5fa1e42a4635c865df00d57f,uranium,gold
+5fa1e42a4635c865df00d57f,chlorophyll a,gold
+5fa1e42a4635c865df00d57f,lithium,gold
+5fa1e42a4635c865df00d57f,turbidity,gold
+5fa1e42a4635c865df00d57f,ammonia as nitrogen,gold
+5fa1e42a4635c865df00d57f,vanadium,gold
+5fa1e42a4635c865df00d57f,pm10,gold
+5fa1e42d4635c865df00d5f1,copper,silver
+5fa1e42d4635c865df00d5f1,barium,silver
+5fa1e42d4635c865df00d5f1,calcium,silver
+5fa1e42d4635c865df00d5f1,magnesium,silver
+5fa1e42d4635c865df00d5f1,manganese,silver
+5fa1e42d4635c865df00d5f1,molybdenum,silver
+5fa1e42d4635c865df00d5f1,potassium,silver
+5fa1e42d4635c865df00d5f1,boron,silver
+5fa1e42d4635c865df00d5f1,aluminium,silver
+5fa1e42c4635c865df00d5bf,cadmium,gold
+5fa1e42c4635c865df00d5bf,copper,gold
+5fa1e42c4635c865df00d5bf,cobalt,gold
+5fa1e42c4635c865df00d5bf,lead,gold
+5fa1e42c4635c865df00d5bf,manganese,gold
+5fa1e42c4635c865df00d5bf,mercury,gold
+5fa1e42c4635c865df00d5bf,molybdenum,gold
+5fa1e42c4635c865df00d5bf,nickel,gold
+5fa1e42c4635c865df00d5bf,silver,gold
+5fa1e42c4635c865df00d5bf,thorium,gold
+5fa1e42c4635c865df00d5bf,uranium,gold
+5fa1e42c4635c865df00d5bf,zinc,gold
+5fa1e42c4635c865df00d5bf,aluminium,gold
+5fa1e42c4635c865df00d5bf,arsenic,gold
+5fa1e42c4635c865df00d5bf,chromium,gold
+5fa1e42c4635c865df00d5bf,selenium,gold
+5fa1e42c4635c865df00d5bf,barium,gold
+5fa1e42c4635c865df00d5bf,strontium,gold
+5fa1e42c4635c865df00d5bf,sulphate,gold
+5fa1e42c4635c865df00d5bf,escherichia coli,gold
+5fa1e42c4635c865df00d5bf,iron,gold
+5fa1e42c4635c865df00d5bf,beryllium,gold
+5fa1e42c4635c865df00d5bf,oxygen,gold
+5fa1e42c4635c865df00d5bf,coliforms,gold
+5fa1e42c4635c865df00d5bf,fluoride,gold
+5fa1e42c4635c865df00d5bf,chloride,gold
+5fa1e42e4635c865df00d616,cadmium,zinc
+5fa1e42e4635c865df00d616,selenium,zinc
+5fa1e42e4635c865df00d616,zinc,zinc
+5fa1e42e4635c865df00d616,lead,zinc
+5fa1e42e4635c865df00d616,tellurium,zinc
+5fa1e42e4635c865df00d616,titanium,zinc
+5fa1e42e4635c865df00d616,tungsten,zinc
+5fa1e42e4635c865df00d616,nitrate,zinc
+5fa1e42f4635c865df00d64c,arsenic,silver
+5fa1e42f4635c865df00d64c,cadmium,silver
+5fa1e42f4635c865df00d64c,copper,silver
+5fa1e42f4635c865df00d64c,lead,silver
+5fa1e42f4635c865df00d64c,manganese,silver
+5fa1e42f4635c865df00d64c,silver,silver
+5fa1e42f4635c865df00d64c,zinc,silver
+5fa1e42f4635c865df00d64c,iron,silver
+5fa1e42f4635c865df00d64c,selenium,silver
+5fa1e42f4635c865df00d64c,aluminium,silver
+5fa1e42f4635c865df00d64c,nitrogen,silver
+5fa1e42f4635c865df00d64c,phosphorus,silver
+5fa1e42f4635c865df00d64c,potassium,silver
+5fa1e42f4635c865df00d64c,chromium,silver
+5fa1e42f4635c865df00d64c,silicon,silver
+5fa1e42f4635c865df00d64c,magnesium,silver
+5fa1e42f4635c865df00d64c,nickel,silver
+5fa1e42f4635c865df00d64c,antimony,silver
+5fa1e42f4635c865df00d64c,suspended solids,silver
+5fa1e42f4635c865df00d64c,ammonia,silver
+5fa1e42f4635c865df00d64c,barium,silver
+5fa1e42f4635c865df00d64c,beryllium,silver
+5fa1e42f4635c865df00d64c,cobalt,silver
+5fa1e42f4635c865df00d64c,nitrite,silver
+5fa1e42f4635c865df00d64c,sulphate,silver
+5fa1e42f4635c865df00d64c,nitrate,silver
+5fa1e42f4635c865df00d64c,mercury,silver
+5fa1e42f4635c865df00d64c,bismuth,silver
+5fa1e42f4635c865df00d64c,hardness,silver
+5fa1e42f4635c865df00d64c,molybdenum,silver
+5fa1e42f4635c865df00d64c,strontium,silver
+5fa1e42f4635c865df00d64c,titanium,silver
+5fa1e42f4635c865df00d64c,uranium,silver
+5fa1e42f4635c865df00d64c,methylmercury,silver
+5fa1e42f4635c865df00d64c,sodium,silver
+5fa1e42f4635c865df00d64c,tungsten,silver
+5fa1e42f4635c865df00d64c,zirconium,silver
+5fa1e42f4635c865df00d64c,calcium,silver
+5fa1e42f4635c865df00d64c,thallium,silver
+5fa1e42f4635c865df00d64c,fluoride,silver
+5fa1e42f4635c865df00d64c,nitrite nitrogen compounds,silver
+5fa1e42f4635c865df00d64c,sulphur,silver
+5fa1e42f4635c865df00d64c,nitrate plus nitrite,silver
+5fa1e42f4635c865df00d64c,bioavailable phosphorus,silver
+5fa1e42f4635c865df00d64c,tsp,silver
+5fa1e42f4635c865df00d64c,pm10,silver
+5fa1e42f4635c865df00d64c,pm2.5,silver
+5fa1e42f4635c865df00d64c,alkalinity,silver
+5fa1e42f4635c865df00d64c,hydrocarbon analytes,silver
+5fa1e42f4635c865df00d64c,heph,silver
+5fa1e4304635c865df00d68e,zinc,gold
+5fa1e4304635c865df00d68e,suspended solids,gold
+5fa1e4304635c865df00d68e,phosphorus,gold
+5fa1e4304635c865df00d68e,copper,gold
+5fa1e4304635c865df00d68e,cadmium,gold
+5fa1e4304635c865df00d68e,molybdenum,gold
+5fa1e4304635c865df00d68e,lead,gold
+5fa1e4304635c865df00d68e,arsenic,gold
+5fa1e4304635c865df00d68e,iron,gold
+5fa1e4304635c865df00d68e,silver,gold
+5fa1e4304635c865df00d68e,selenium,gold
+5fa1e4304635c865df00d68e,antimony,gold
+5fa1e4304635c865df00d68e,aluminium,gold
+5fa1e4304635c865df00d68e,manganese,gold
+5fa1e4304635c865df00d68e,chromium,gold
+5fa1e4304635c865df00d68e,petroleum hydrocarbons,gold
+5fa1e4304635c865df00d68e,nitrate,gold
+5fa1e4304635c865df00d68e,acid potential,gold
+5fa1e4304635c865df00d68e,sulphate,gold
+5fa1e4334635c865df00d71a,lithium,zinc
+5fa1e4334635c865df00d71a,sulphate,zinc
+5fa1e4334635c865df00d71a,eph,zinc
+5fa1e4334635c865df00d71a,arsenic,zinc
+5fa1e4334635c865df00d71a,ammonia as nitrogen,zinc
+5fa1e4334635c865df00d71a,zinc,zinc
+5fa1e4334635c865df00d71a,cadmium,zinc
+5fa1e4334635c865df00d71a,copper,zinc
+5fa1e4334635c865df00d71a,boron,zinc
+5fa1e4334635c865df00d71a,aluminium,zinc
+5fa1e4334635c865df00d71a,lead,zinc
+5fa1e4334635c865df00d71a,beryllium,zinc
+5fa1e4334635c865df00d71a,sodium,zinc
+5fa1e4334635c865df00d71a,ammonia,zinc
+5fa1e4334635c865df00d71a,chromium,zinc
+5fa1e4334635c865df00d71a,fluoride,zinc
+5fa1e4334635c865df00d71a,iron,zinc
+5fa1e4334635c865df00d71a,cobalt,zinc
+5fa1e4334635c865df00d71a,polycyclic aromatic hydrocarbons,zinc
+5fa1e4334635c865df00d71a,lephw,zinc
+5fa1e4334635c865df00d71a,vanadium,zinc
+5fa1e4334635c865df00d71a,suspended solids,zinc
+5fa1e4334635c865df00d71a,uranium,zinc
+5fa1e4334635c865df00d71a,nickel,zinc
+5fa1e4334635c865df00d71a,silver,zinc
+5fa1e4334635c865df00d71a,extractable petroleum hydrocarbons,zinc
+5fa1e4334635c865df00d71a,coi,zinc
+5fa1e4334635c865df00d71a,selenium,zinc
+5fa1e4334635c865df00d71a,calcium,zinc
+5fa1e4334635c865df00d71a,magnesium,zinc
+5fa1e4334635c865df00d71a,metal,zinc
+5fa1e4334635c865df00d71a,nitrate,zinc
+5fa1e4334635c865df00d71a,phosphorus,zinc
+5fa1e4334635c865df00d71a,manganese,zinc
+5fa1e4334635c865df00d71a,tin,zinc
+5fa1e4334635c865df00d71a,hydrocarbon,zinc
+5fa1e4334635c865df00d71a,hydrocarbons,zinc
+5fa1e4334635c865df00d71a,phenanthrene,zinc
+5fa1e4334635c865df00d71a,quinolone,zinc
+5fa1e4334635c865df00d71a,mercury,zinc
+5fa1e4334635c865df00d71a,1-methylnaphthalene,zinc
+5fa1e4334635c865df00d71a,benzofluoranthene,zinc
+5fa1e4334635c865df00d71a,dibenzanthracene,zinc
+5fa1e4334635c865df00d71a,quinoline,zinc
+5fa1e4334635c865df00d71a,2-methylnaphthalene,zinc
+5fa1e4334635c865df00d71a,light extractable petroleum hydrocarbons,zinc
+5fa1e4334635c865df00d71a,barium,zinc
+5fa1e4334635c865df00d71a,reactive iron sulphide,zinc
+5fa1e4334635c865df00d71a,nitrate plus nitrite,zinc
+5fa1e4334635c865df00d71a,strontium,zinc
+5fa1e4334635c865df00d71a,ephw,zinc
+5fa1e4334635c865df00d71a,phosphate,zinc
+5fa1e4334635c865df00d71a,nitrite,zinc
+5fa1e43a4635c865df00d795,arsenic,gold
+5fa1e43a4635c865df00d795,sulphate,gold
+5fa1e43a4635c865df00d795,iron,gold
+5fa1e43a4635c865df00d795,alkalinity,gold
+5fa1e43a4635c865df00d795,selenium,gold
+5fa1e43a4635c865df00d795,antimony,gold
+5fa1e43a4635c865df00d795,aluminium,gold
+5fa1e43a4635c865df00d795,copper,gold
+5fa1e43a4635c865df00d795,chromium,gold
+5fa1e43a4635c865df00d795,suspended solids,gold
+5fa1e43a4635c865df00d795,bicarbonate alkalinity,gold
+5fa1e43a4635c865df00d795,escherichia coli,gold
+5fa1e43a4635c865df00d795,fecal coliforms,gold
+5fa1e43a4635c865df00d795,coliforms,gold
+5fa1e43a4635c865df00d795,phosphorus,gold
+5fa1e43a4635c865df00d795,sulphur,gold
+5fa1e43a4635c865df00d795,polychlorinated biphenyls,gold
+5fa1e43a4635c865df00d795,nickel,gold
+5fa1e43a4635c865df00d795,zinc,gold
+5fa1e43a4635c865df00d795,specific conductivity,gold
+5fa1e43b4635c865df00d7bb,arsenic,gold
+5fa1e43b4635c865df00d7bb,selenium,gold
+5fa1e43b4635c865df00d7bb,soluble arsenic,gold
+5fa1e43b4635c865df00d7bb,aluminium,gold
+5fa1e43b4635c865df00d7bb,escherichia coli,gold
+5fa1e43b4635c865df00d7bb,fecal coliforms,gold
+5fa1e43b4635c865df00d7bb,coliforms,gold
+5fa1e43b4635c865df00d7bb,specific conductivity,gold
+5fa1e43b4635c865df00d7bb,manganese,gold
+5fa1e43b4635c865df00d7bb,iron,gold
+5fa1e43c4635c865df00d802,arsenic,coal
+5fa1e43c4635c865df00d802,cadmium,coal
+5fa1e43c4635c865df00d802,copper,coal
+5fa1e43c4635c865df00d802,iron,coal
+5fa1e43c4635c865df00d802,nickel,coal
+5fa1e43c4635c865df00d802,zinc,coal
+5fa1e43c4635c865df00d802,silver,coal
+5fa1e43c4635c865df00d802,selenium,coal
+5fa1e43c4635c865df00d802,nitrite,coal
+5fa1e43c4635c865df00d802,turbidity,coal
+5fa1e43c4635c865df00d802,suspended solids,coal
+5fa1e43c4635c865df00d802,beryllium,coal
+5fa1e43c4635c865df00d802,chromium,coal
+5fa1e43c4635c865df00d802,sulphate,coal
+5fa1e43c4635c865df00d802,nitrate,coal
+5fa1e43c4635c865df00d802,aluminium,coal
+5fa1e43c4635c865df00d802,mercury,coal
+5fa1e43c4635c865df00d802,methylmercury,coal
+5fa1e43c4635c865df00d802,oxygen,coal
+5fa1e43c4635c865df00d802,lithium,coal
+5fa1e43c4635c865df00d802,cobalt,coal
+5fa1e43c4635c865df00d802,manganese,coal
+5fa1e43c4635c865df00d802,sodium,coal
+5fa1e43c4635c865df00d802,pollen,coal
+5fa1e43c4635c865df00d802,conifer needles,coal
+5fa1e43c4635c865df00d802,insects,coal
+5fa1e43c4635c865df00d802,uranium,coal
+5fa1e43c4635c865df00d802,thallium,coal
+5fa1e43c4635c865df00d802,ammonia,coal
+5fa1e43c4635c865df00d802,combustible dust,coal
+5fa1e43c4635c865df00d802,combustible dustfall,coal
+5fa1e43c4635c865df00d802,alkalinity,coal
+5fa1e43c4635c865df00d802,bismuth,coal
+5fa1e43c4635c865df00d802,dustfall,coal
+5fa1e43d4635c865df00d827,aluminium,zinc
+5fa1e43d4635c865df00d827,copper,zinc
+5fa1e43d4635c865df00d827,iron,zinc
+5fa1e43d4635c865df00d827,zinc,zinc
+5fa1e43d4635c865df00d827,cadmium,zinc
+5fa1e43d4635c865df00d827,lead,zinc
+5fa1e43d4635c865df00d827,cobalt,zinc
+5fa1e43d4635c865df00d827,sulphate,zinc
+5fa1e43d4635c865df00d827,arsenic,zinc
+5fa1e43d4635c865df00d827,antimony,zinc
+5fa1e43d4635c865df00d827,barium,zinc
+5fa1e43d4635c865df00d827,calcium,zinc
+5fa1e43d4635c865df00d827,magnesium,zinc
+5fa1e43d4635c865df00d827,manganese,zinc
+5fa1e43d4635c865df00d827,nickel,zinc
+5fa1e43d4635c865df00d827,silver,zinc
+5fa1e43d4635c865df00d827,strontium,zinc
+5fa1e43d4635c865df00d827,suspended solids,zinc
+5fa1e43d4635c865df00d827,mercury,zinc
+5fa1e43d4635c865df00d827,metal,zinc
+5fa1e43d4635c865df00d827,hardness,zinc
+5fa1e43d4635c865df00d827,chromium,zinc
+5fa1e43d4635c865df00d827,beryllium,zinc
+5fa1e43d4635c865df00d827,suspended sediment,zinc
+5fa1e43d4635c865df00d827,atp,zinc
+5fa1e43f4635c865df00d8a5,sulphate,coal
+5fa1e43f4635c865df00d8a5,manganese,coal
+5fa1e43f4635c865df00d8a5,aluminium,coal
+5fa1e43f4635c865df00d8a5,selenium,coal
+5fa1e43f4635c865df00d8a5,nitrate,coal
+5fa1e43f4635c865df00d8a5,fluoride,coal
+5fa1e43f4635c865df00d8a5,mercury,coal
+5fa1e43f4635c865df00d8a5,arsenic,coal
+5fa1e43f4635c865df00d8a5,cadmium,coal
+5fa1e43f4635c865df00d8a5,nickel,coal
+5fa1e43f4635c865df00d8a5,naphthalene,coal
+5fa1e43f4635c865df00d8a5,2-methylnaphthalene,coal
+5fa1e43f4635c865df00d8a5,phenanthrene,coal
+5fa1e43f4635c865df00d8a5,copper,coal
+5fa1e43f4635c865df00d8a5,iron,coal
+5fa1e43f4635c865df00d8a5,acenaphthene,coal
+5fa1e43f4635c865df00d8a5,dibenzanthracene,coal
+5fa1e43f4635c865df00d8a5,fluorene,coal
+5fa1e43f4635c865df00d8a5,calcium,coal
+5fa1e43f4635c865df00d8a5,magnesium,coal
+5fa1e43f4635c865df00d8a5,potassium,coal
+5fa1e43f4635c865df00d8a5,zinc,coal
+5fa1e43f4635c865df00d8a5,barium,coal
+5fa1e43f4635c865df00d8a5,boron,coal
+5fa1e43f4635c865df00d8a5,lead,coal
+5fa1e43f4635c865df00d8a5,molybdenum,coal
+5fa1e43f4635c865df00d8a5,strontium,coal
+5fa1e43f4635c865df00d8a5,acenaphthylene,coal
+5fa1e43f4635c865df00d8a5,cobalt,coal
+5fa1e43f4635c865df00d8a5,uranium,coal
+5fa1e43f4635c865df00d8a5,nitrite,coal
+5fa1e43f4635c865df00d8a5,ammonia,coal
+5fa1e43f4635c865df00d8a5,chromium,coal
+5fa1e43f4635c865df00d8a5,suspended solids,coal
+5fa1e43f4635c865df00d8a5,beryllium,coal
+5fa1e43f4635c865df00d8a5,silver,coal
+5fa1e43f4635c865df00d8a5,dustfall,coal
+5fa1e43f4635c865df00d8a5,nitrate as nitrogen,coal
+5fa1e43f4635c865df00d8a5,fluorine,coal
+5fa1e43f4635c865df00d8a5,nitrite as nitrogen,coal
+5fa1e43f4635c865df00d8a5,ammonia as nitrogen,coal
+5fa1e43f4635c865df00d8a5,polycyclic aromatic hydrocarbons,coal
+5fa1e43f4635c865df00d8a5,turbidity,coal
+5fa1e43f4635c865df00d8a5,aluminium nitrate,coal
+5fa1e43f4635c865df00d8a5,"dibenz[a,h]anthracene",coal
+5fa1e43f4635c865df00d8a5,antimony,coal
+5fa1e43f4635c865df00d8a5,vanadium,coal
+5fa1e43f4635c865df00d8a5,fine particulate matter,coal
+5fa1e43f4635c865df00d8a5,volatile component,coal
+5fa1e43f4635c865df00d8a5,sulphur,coal
+5fa1e43f4635c865df00d8a5,particulate matter,coal
+5fa1e43f4635c865df00d8a5,nitrogen species,coal
+5fa1e43f4635c865df00d8a5,popcs,coal
+5fa1e43f4635c865df00d8a5,lithium,coal
+5fa1e43f4635c865df00d8a5,oxygen,coal
+5fa1e43f4635c865df00d8a5,phosphorus,coal
+5fa1e43f4635c865df00d8a5,pm10,coal
+5fa1e43f4635c865df00d8a5,nitrogen,coal
+5fa1e43f4635c865df00d8a5,partisol,coal
+5fa1e43f4635c865df00d8a5,chloride,coal
+5fa1e43f4635c865df00d8a5,orthophosphate,coal
+5fa1e43f4635c865df00d8a5,hardness,coal
+5fa1e43f4635c865df00d8a5,2-methylnaphtlene,coal
+5fa1e43f4635c865df00d8a5,alkalinity,coal
+5fa1e43f4635c865df00d8a5,methylmercury,coal
+5fa1e43f4635c865df00d8a5,fixed dustfall,coal
+5fa1e43f4635c865df00d8a5,volatile dustfall,coal
+5fa1e4414635c865df00d91f,selenium,coal
+5fa1e4414635c865df00d91f,benzopyrene,coal
+5fa1e4414635c865df00d91f,pyrene,coal
+5fa1e4414635c865df00d91f,nitrate,coal
+5fa1e4414635c865df00d91f,nitrite,coal
+5fa1e4414635c865df00d91f,sulphate,coal
+5fa1e4414635c865df00d91f,arsenic,coal
+5fa1e4414635c865df00d91f,cadmium,coal
+5fa1e4414635c865df00d91f,nickel,coal
+5fa1e4414635c865df00d91f,zinc,coal
+5fa1e4414635c865df00d91f,phenanthrene,coal
+5fa1e4414635c865df00d91f,suspended solids,coal
+5fa1e4414635c865df00d91f,polycyclic aromatic hydrocarbons,coal
+5fa1e4414635c865df00d91f,barium,coal
+5fa1e4414635c865df00d91f,chromium,coal
+5fa1e4414635c865df00d91f,iron,coal
+5fa1e4414635c865df00d91f,2-methylnaphthalene,coal
+5fa1e4414635c865df00d91f,naphthalene,coal
+5fa1e4414635c865df00d91f,cobalt,coal
+5fa1e4414635c865df00d91f,pm2.5,coal
+5fa1e4414635c865df00d91f,pm10,coal
+5fa1e4414635c865df00d91f,mercury,coal
+5fa1e4414635c865df00d91f,hardness,coal
+5fa1e4414635c865df00d91f,specific conductivity,coal
+5fa1e4414635c865df00d91f,nitrogen,coal
+5fa1e4414635c865df00d91f,dustfall inorganic particulate,coal
+5fa1e4414635c865df00d91f,dustfall,coal
+5fa1e4414635c865df00d91f,turbidity,coal
+5fa1e4414635c865df00d91f,copper,coal
+5fa1e4414635c865df00d91f,inorganic dustfall,coal
+5fa1e4414635c865df00d91f,dustfall inorganic,coal
+5fa1e4414635c865df00d91f,particulate matter,coal
+5fa1e4414635c865df00d91f,nitrogen compounds,coal
+5fa1e4414635c865df00d91f,tin,coal
+5fa1e4414635c865df00d91f,ammonium nitrate,coal
+5fa1e4414635c865df00d91f,calcium,coal
+5fa1e4414635c865df00d91f,magnesium,coal
+5fa1e4414635c865df00d91f,manganese,coal
+5fa1e4414635c865df00d91f,phosphorus,coal
+5fa1e4424635c865df00d938,arsenic,gold
+5fa1e4424635c865df00d938,aluminium,gold
+5fa1e4424635c865df00d938,cadmium,gold
+5fa1e4424635c865df00d938,cobalt,gold
+5fa1e4424635c865df00d938,copper,gold
+5fa1e4424635c865df00d938,iron,gold
+5fa1e4424635c865df00d938,silver,gold
+5fa1e4424635c865df00d938,lead,gold
+5fa1e4424635c865df00d938,zinc,gold
+5fa1e4424635c865df00d938,nitrate,gold
+5fa1e4424635c865df00d938,suspended solids,gold
+5fa1e4424635c865df00d938,boron,gold
+5fa1e4424635c865df00d938,mercury,gold
+5fa1e4424635c865df00d938,selenium,gold
+5fa1e4424635c865df00d938,sulphate,gold
+5fa1e4424635c865df00d938,manganese,gold
+5fa1e4424635c865df00d938,antimony,gold
+5fa1e4424635c865df00d938,nitrite,gold
+5fa1e4434635c865df00d945,sulphate,gold
+5fa1e4434635c865df00d945,selenium,gold
+5fa1e4434635c865df00d945,sulphur,gold
+5fa1e4434635c865df00d945,cadmium,gold
+5fa1e4434635c865df00d945,chromium,gold
+5fa1e4434635c865df00d945,iron,gold
+5fa1e4434635c865df00d945,arsenic,gold
+5fa1e4434635c865df00d945,copper,gold
+5fa1e4434635c865df00d945,molybdenum,gold
+5fa1e4434635c865df00d945,suspended solids,gold
+5fa1e4434635c865df00d945,fluoride,gold
+5fa1e4434635c865df00d945,vanadium,gold
+5fa1e4434635c865df00d945,aluminium,gold
+5fa1e4434635c865df00d945,manganese,gold
+5fa1e4434635c865df00d945,nickel,gold

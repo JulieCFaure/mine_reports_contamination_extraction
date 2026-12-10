@@ -1,0 +1,60 @@
+% Requires \usepackage{booktabs,longtable,array}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{@{}p{0.32\textwidth}*{6}{>{\centering\arraybackslash}p{0.083\textwidth}}>{\centering\arraybackslash}p{0.06\textwidth}@{}}
+\caption{Class-level source context performance before and after RAG refinement on the HVC, all BC mines, and Cadia test sets, using grouped unknown and not-applicable labels.}
+\label{tab:pass2_source_context_classes_grouped}\\
+\toprule
+& \multicolumn{3}{c}{\textbf{Pre-RAG}} & \multicolumn{3}{c}{\textbf{Post-RAG}} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\textbf{Class} & \textbf{Precision} & \textbf{Recall} & \textbf{F1}
+& \textbf{Precision} & \textbf{Recall} & \textbf{F1} & \textbf{Support} \\
+\midrule
+\endfirsthead
+\multicolumn{8}{l}{\textit{Table \thetable\ continued}}\\
+\toprule
+& \multicolumn{3}{c}{\textbf{Pre-RAG}} & \multicolumn{3}{c}{\textbf{Post-RAG}} & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+\textbf{Class} & \textbf{Precision} & \textbf{Recall} & \textbf{F1}
+& \textbf{Precision} & \textbf{Recall} & \textbf{F1} & \textbf{Support} \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{\textit{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{8}{l}{\textbf{HVC ($n=68$)}}\\*
+Downstream of both tailings and waste rock & 0.000 & 0.000 & 0.000 & 0.500 & 1.000 & 0.667 & 1 \\
+Downstream of tailings & 1.000 & 0.100 & 0.182 & 0.846 & 0.550 & 0.667 & 20 \\
+Downstream of unspecified mine influence & 0.500 & 0.167 & 0.250 & 0.800 & 0.667 & 0.727 & 6 \\
+Downstream of waste rock & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1 \\
+Near mine influence & 0.250 & 0.083 & 0.125 & 0.250 & 0.083 & 0.125 & 12 \\
+Upstream of mine influence / reference site & 0.500 & 1.000 & 0.667 & 0.333 & 1.000 & 0.500 & 2 \\
+Unknown or not applicable & 0.389 & 0.808 & 0.525 & 0.541 & 0.769 & 0.635 & 26 \\
+\addlinespace[7pt]
+\multicolumn{8}{l}{\textbf{All BC mines ($n=146$)}}\\*
+Away from mine influence & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1 \\
+Downstream of tailings & 0.500 & 0.300 & 0.375 & 0.333 & 0.400 & 0.364 & 10 \\
+Downstream of unspecified mine influence & 0.579 & 0.379 & 0.458 & 0.621 & 0.621 & 0.621 & 29 \\
+Downstream of waste rock & 0.500 & 0.182 & 0.267 & 0.600 & 0.273 & 0.375 & 11 \\
+Near mine influence & 0.308 & 0.308 & 0.308 & 0.286 & 0.308 & 0.296 & 13 \\
+Upstream of mine influence / reference site & 0.667 & 0.250 & 0.364 & 0.556 & 0.625 & 0.588 & 8 \\
+Unknown or not applicable & 0.610 & 0.824 & 0.701 & 0.711 & 0.730 & 0.720 & 74 \\
+\addlinespace[7pt]
+\multicolumn{8}{l}{\textbf{Cadia ($n=100$)}}\\*
+Away from mine influence & 1.000 & 0.250 & 0.400 & 1.000 & 0.250 & 0.400 & 4 \\
+Downstream of both tailings and waste rock & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 0.000 & 1 \\
+Downstream of tailings & 0.667 & 0.571 & 0.615 & 0.750 & 0.857 & 0.800 & 7 \\
+Downstream of unspecified mine influence & 0.800 & 0.571 & 0.667 & 0.667 & 0.571 & 0.615 & 7 \\
+Downstream of waste rock & 1.000 & 0.333 & 0.500 & 1.000 & 0.333 & 0.500 & 6 \\
+Near mine influence & 0.727 & 0.400 & 0.516 & 0.667 & 0.400 & 0.500 & 20 \\
+Upstream of mine influence / reference site & 0.714 & 0.556 & 0.625 & 0.750 & 0.667 & 0.706 & 9 \\
+Unknown or not applicable & 0.603 & 0.891 & 0.719 & 0.651 & 0.891 & 0.752 & 46 \\
+\addlinespace[7pt]
+\end{longtable}
+\noindent
+\textit{Notes:} Unknown, unknown / needs RAG, and not applicable are merged in both gold and predicted labels. No other classes are merged. Support is the number of gold-labelled examples in each class and is identical before and after RAG. For each test set, all classes present in gold or either prediction stage are shown, including predicted classes with zero gold support. Classes absent from all three are omitted. Undefined precision, recall, and F1 scores are assigned zero. Estimates for classes with few gold examples should be interpreted cautiously.
+\par\endgroup

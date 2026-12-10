@@ -1,0 +1,41 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\caption{Characterization Pass performance after RAG refinement. Detailed, broad and binary rows are alternative aggregations of the same predictions, not separate classification runs.}
+\label{tab:pass2_main_postrag}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrr}
+\toprule
+& & \multicolumn{2}{c}{HVC ($n=68$)} & \multicolumn{2}{c}{All BC mines ($n=146$)} & \multicolumn{2}{c}{Cadia ($n=100$)} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Field & Classification level & Accuracy & Macro-F1 & Accuracy & Macro-F1 & Accuracy & Macro-F1 \\
+\midrule
+Measurement type & -- & 0.956 & 0.949 & 0.849 & 0.756 & 0.950 & 0.857 \\
+\addlinespace[3pt]
+Sample medium & -- & 0.971 & 0.641 & 0.870 & 0.747 & 0.780 & 0.672 \\
+\addlinespace[3pt]
+Location & Detailed & 0.662 & 0.531 & 0.740 & 0.552 & 0.680 & 0.401 \\
+ & Broad & 0.735 & 0.733 & 0.801 & 0.814 & 0.720 & 0.729 \\
+\addlinespace[3pt]
+Source context & Detailed & 0.588 & 0.617 & 0.610 & 0.566 & 0.680 & 0.534 \\
+ & Broad & 0.603 & 0.499 & 0.658 & 0.654 & 0.690 & 0.612 \\
+ & Downstream vs.\ all other & 0.809 & 0.793 & 0.781 & 0.752 & 0.890 & 0.818 \\
+\addlinespace[3pt]
+Seasonality & -- & 0.971 & 0.826 & 0.959 & 0.462 & 0.980 & 0.495 \\
+\addlinespace[3pt]
+Year of concern & -- & 0.809 & 0.847 & 0.767 & 0.649 & 0.720 & 0.585 \\
+\addlinespace[3pt]
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Notes:} Accuracy equals micro-F1 for these single-label classifications. Macro-F1 uses the union of gold, pre-RAG and post-RAG classes within each dataset and classification level, consistent with the pre/post evaluation. Undefined class F1 scores are assigned zero. Unknown and not-applicable labels are merged at every classification level. Missing gold seasonality and year labels follow the upstream evaluator's unknown-label convention.
+\par\smallskip
+Broad location comprises surface-water bodies/seepage, groundwater, mine facilities/site locations, and unknown/not applicable. Mine facilities/site locations combines broad mine or plant sites, pits, tailings facilities, waste rock/waste dumps and permitted discharge sites. Unrecognized location predictions are grouped with unknown/not applicable only for broad scoring; detailed scoring retains the original labels.
+\par\smallskip
+Broad source context merges downstream of tailings, waste rock, both, and unspecified mine influence into one downstream category, retaining other classes separately. Binary source context additionally combines all remaining labels, including unknown/not applicable, into ``all other labels''. This does not establish absence of downstream influence.
+\end{minipage}
+\end{table}

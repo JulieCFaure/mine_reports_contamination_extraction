@@ -1,0 +1,40 @@
+﻿Test set,Field,Class,Precision,Recall,F1,Gold support,TP,FP,FN
+HVC,Year of concern,2013,1.0,1.0,1.0,1,1,0,0
+HVC,Year of concern,2015,1.0,0.6666666666666666,0.8,3,2,0,1
+HVC,Year of concern,2017,1.0,0.8,0.8888888888888888,5,4,0,1
+HVC,Year of concern,2018,1.0,0.75,0.8571428571428571,4,3,0,1
+HVC,Year of concern,2019,1.0,0.5,0.6666666666666666,2,1,0,1
+HVC,Year of concern,2020,1.0,1.0,1.0,8,8,0,0
+HVC,Year of concern,2021,1.0,1.0,1.0,1,1,0,0
+HVC,Year of concern,2022,1.0,0.5714285714285714,0.7272727272727273,7,4,0,3
+HVC,Year of concern,several years,0.8235294117647058,0.7368421052631579,0.7777777777777778,19,14,3,5
+HVC,Year of concern,unknown / not applicable,0.6296296296296297,0.9444444444444444,0.7555555555555555,18,17,10,1
+All BC mines,Year of concern,1995,0.0,,0.0,0,0,1,0
+All BC mines,Year of concern,2001,1.0,1.0,1.0,2,2,0,0
+All BC mines,Year of concern,2004,0.0,,0.0,0,0,1,0
+All BC mines,Year of concern,2007,1.0,1.0,1.0,1,1,0,0
+All BC mines,Year of concern,2011,1.0,1.0,1.0,2,2,0,0
+All BC mines,Year of concern,2014,1.0,1.0,1.0,1,1,0,0
+All BC mines,Year of concern,2015,0.75,0.75,0.75,4,3,1,1
+All BC mines,Year of concern,2016,0.5,1.0,0.6666666666666666,1,1,1,0
+All BC mines,Year of concern,2017,1.0,0.8,0.8888888888888888,5,4,0,1
+All BC mines,Year of concern,2018,,0.0,0.0,2,0,0,2
+All BC mines,Year of concern,2019,0.5,0.5,0.5,4,2,2,2
+All BC mines,Year of concern,2020,0.6,0.42857142857142855,0.5,7,3,2,4
+All BC mines,Year of concern,2021,0.5,1.0,0.6666666666666666,1,1,1,0
+All BC mines,Year of concern,2022,0.8571428571428571,0.6,0.7058823529411765,10,6,1,4
+All BC mines,Year of concern,2023,0.7142857142857143,0.7142857142857143,0.7142857142857143,7,5,2,2
+All BC mines,Year of concern,2024,0.6666666666666666,1.0,0.8,2,2,1,0
+All BC mines,Year of concern,several years,0.7647058823529411,0.5652173913043478,0.65,23,13,4,10
+All BC mines,Year of concern,unknown / not applicable,0.7951807228915663,0.8918918918918919,0.8407643312101911,74,66,17,8
+Cadia,Year of concern,2011,0.0,0.0,0.0,1,0,1,1
+Cadia,Year of concern,2012,1.0,1.0,1.0,3,3,0,0
+Cadia,Year of concern,2013,1.0,0.6666666666666666,0.8,3,2,0,1
+Cadia,Year of concern,2016,,0.0,0.0,1,0,0,1
+Cadia,Year of concern,2020,1.0,1.0,1.0,1,1,0,0
+Cadia,Year of concern,2022,0.0,,0.0,0,0,1,0
+Cadia,Year of concern,2023,1.0,1.0,1.0,1,1,0,0
+Cadia,Year of concern,2024,0.6666666666666666,0.5714285714285714,0.6153846153846154,7,4,2,3
+Cadia,Year of concern,2025,0.8888888888888888,0.5,0.64,16,8,1,8
+Cadia,Year of concern,several years,0.9090909090909091,0.43478260869565216,0.5882352941176471,23,10,1,13
+Cadia,Year of concern,unknown / not applicable,0.6615384615384615,0.9772727272727273,0.7889908256880734,44,43,22,1

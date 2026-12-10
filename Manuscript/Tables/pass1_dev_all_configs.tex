@@ -1,0 +1,109 @@
+\begin{landscape}
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{longtable}{llrrrrrrrrr}
+\caption{Pass 1 performance across all saved successful configurations on the HVC development set.}
+\label{tab:pass1_dev_all_configs}\\
+\toprule
+& & Binary
+& \multicolumn{3}{c}{Contaminant extraction}
+& \multicolumn{3}{c}{Concern-type performance}
+& Conditional & Evidence \\
+\cmidrule(lr){4-6}
+\cmidrule(lr){7-9}
+Signature & Mode & F1 score
+& Precision & Recall & F1 score
+& Precision & Recall & F1 score
+& concern match & match (\%) \\
+\midrule
+\endfirsthead
+\multicolumn{11}{l}{\textit{Table \thetable\ continued}} \\
+\toprule
+& & Binary
+& \multicolumn{3}{c}{Contaminant extraction}
+& \multicolumn{3}{c}{Concern-type performance}
+& Conditional & Evidence \\
+\cmidrule(lr){4-6}
+\cmidrule(lr){7-9}
+Signature & Mode & F1 score
+& Precision & Recall & F1 score
+& Precision & Recall & F1 score
+& concern match & match (\%) \\
+\midrule
+\endhead
+\midrule
+\multicolumn{11}{r}{\textit{Continued on next page}} \\
+\endfoot
+\bottomrule
+\multicolumn{11}{p{0.94\linewidth}}{\textit{Notes:}
+Numbered signatures refer to the original GPT-OSS signature
+iterations; other signature identifiers are retained.
+Signature names identify prompt specifications, not the model
+used to execute them.
+Predict denotes direct prediction and CoT denotes
+chain-of-thought prompting.
+An asterisk marks the selected configuration, not necessarily
+the highest-scoring configuration.
+Precision, recall and F1 are reproduced from the saved summaries.
+Conditional concern match is the number of contaminants with a
+matching concern divided by the number of matched contaminants.
+Evidence percentages are calculated from the saved evidence-match
+counts.
+Dashes indicate undefined rates or unavailable token budgets.} \\
+\endlastfoot
+\multicolumn{11}{l}{\textbf{GPT-OSS 120B, 3,000-token budget}} \\
+\addlinespace[2pt]
+1 & Predict & 0.800 & 0.783 & 0.735 & 0.758 & 0.717 & 0.673 & 0.695 & 0.917 & 90.7 \\
+1 & CoT & 0.880 & 0.902 & 0.939 & 0.920 & 0.863 & 0.898 & 0.880 & 0.957 & 93.0 \\
+2 & Predict & 0.857 & 0.892 & 0.673 & 0.767 & 0.568 & 0.429 & 0.488 & 0.636 & 88.1 \\
+3 & Predict & 0.857 & 1.000 & 0.694 & 0.819 & 1.000 & 0.694 & 0.819 & 1.000 & 90.9 \\
+4 & Predict & 0.786 & 0.783 & 0.959 & 0.862 & 0.733 & 0.898 & 0.807 & 0.936 & 80.3 \\
+5 & Predict & 0.815 & 0.885 & 0.939 & 0.911 & 0.865 & 0.918 & 0.891 & 0.978 & 91.7 \\
+5 & CoT & 0.769 & 0.759 & 0.837 & 0.796 & 0.537 & 0.592 & 0.563 & 0.707 & 93.4 \\
+6 & Predict & 0.857 & 1.000 & 0.592 & 0.744 & 1.000 & 0.592 & 0.744 & 1.000 & 91.4 \\
+6 & CoT & 0.870 & 0.972 & 0.714 & 0.824 & 0.972 & 0.714 & 0.824 & 1.000 & 93.6 \\
+sgn\_ollama1 & Predict & 0.733 & 0.500 & 0.735 & 0.595 & 0.486 & 0.714 & 0.579 & 0.972 & 63.2 \\
+sgn\_ollama1 & CoT & 0.714 & 0.477 & 0.633 & 0.544 & 0.369 & 0.490 & 0.421 & 0.774 & 66.7 \\
+sgn\_ollama2 & Predict & 0.786 & 0.763 & 0.918 & 0.833 & 0.610 & 0.735 & 0.667 & 0.800 & 67.7 \\
+sgn\_ollama3 & Predict & 0.733 & 0.662 & 0.918 & 0.769 & 0.529 & 0.735 & 0.615 & 0.800 & 76.5 \\
+sgn\_qwen & Predict & 0.649 & 0.441 & 1.000 & 0.613 & 0.306 & 0.694 & 0.425 & 0.694 & 94.2 \\
+sgn\_qwen & CoT & 0.571 & 0.297 & 1.000 & 0.458 & 0.291 & 0.980 & 0.449 & 0.980 & 93.4 \\
+\midrule
+\multicolumn{11}{l}{\textbf{GPT-OSS 120B, 4,000-token budget}} \\
+\addlinespace[2pt]
+1 & Predict & 0.846 & 0.887 & 0.959 & 0.922 & 0.849 & 0.918 & 0.882 & 0.957 & 94.9 \\
+1 & CoT & 0.800 & 0.783 & 0.735 & 0.758 & 0.761 & 0.714 & 0.737 & 0.972 & 91.2 \\
+2 & Predict & 0.857 & 1.000 & 0.714 & 0.833 & 1.000 & 0.714 & 0.833 & 1.000 & 93.5 \\
+3 & Predict & 0.909 & 0.905 & 0.776 & 0.835 & 0.643 & 0.551 & 0.593 & 0.711 & 83.3 \\
+4 & Predict & 0.769 & 0.755 & 0.816 & 0.784 & 0.698 & 0.755 & 0.725 & 0.925 & 95.2 \\
+5 & Predict & 0.880 & 0.922 & 0.959 & 0.940 & 0.843 & 0.878 & 0.860 & 0.915 & 91.7 \\
+5 & CoT & 0.769 & 0.646 & 0.857 & 0.737 & 0.615 & 0.816 & 0.702 & 0.952 & 93.2 \\
+6$^{*}$ & Predict & 0.909 & 1.000 & 0.735 & 0.847 & 1.000 & 0.735 & 0.847 & 1.000 & 88.9 \\
+6 & CoT & 0.909 & 1.000 & 0.735 & 0.847 & 1.000 & 0.735 & 0.847 & 1.000 & 88.6 \\
+sgn\_ollama1 & Predict & 0.786 & 0.567 & 0.694 & 0.624 & 0.400 & 0.490 & 0.440 & 0.706 & 58.2 \\
+sgn\_ollama1 & CoT & 0.759 & 0.515 & 0.714 & 0.598 & 0.397 & 0.551 & 0.462 & 0.771 & 64.1 \\
+sgn\_ollama2 & Predict & 0.640 & 0.571 & 0.490 & 0.527 & 0.571 & 0.490 & 0.527 & 1.000 & 88.0 \\
+sgn\_ollama3 & Predict & 0.733 & 0.608 & 0.918 & 0.732 & 0.500 & 0.755 & 0.602 & 0.822 & 89.5 \\
+sgn\_qwen & Predict & 0.558 & 0.310 & 1.000 & 0.473 & 0.278 & 0.898 & 0.425 & 0.898 & 92.1 \\
+sgn\_qwen & CoT & 0.585 & 0.314 & 1.000 & 0.478 & 0.301 & 0.959 & 0.459 & 0.959 & 87.6 \\
+\midrule
+\multicolumn{11}{l}{\textbf{Qwen2.5 7B, 2,500-token budget}} \\
+\addlinespace[2pt]
+1 & Predict & 0.737 & 1.000 & 0.612 & 0.759 & 0.800 & 0.490 & 0.608 & 0.800 & 100.0 \\
+2 & Predict & 0.800 & 0.958 & 0.469 & 0.630 & 0.958 & 0.469 & 0.630 & 1.000 & 91.4 \\
+3 & Predict & 0.857 & 0.968 & 0.612 & 0.750 & 0.806 & 0.510 & 0.625 & 0.833 & 91.4 \\
+4 & Predict & 0.737 & 0.909 & 0.612 & 0.732 & 0.879 & 0.592 & 0.707 & 0.967 & 100.0 \\
+5 & Predict & 0.800 & 1.000 & 0.694 & 0.819 & 0.794 & 0.551 & 0.651 & 0.794 & 100.0 \\
+5 & CoT & 0.727 & 0.771 & 0.551 & 0.643 & 0.657 & 0.469 & 0.548 & 0.852 & 88.4 \\
+6 & Predict & 0.857 & 0.968 & 0.612 & 0.750 & 0.710 & 0.449 & 0.550 & 0.733 & 91.2 \\
+6 & CoT & 0.818 & 0.821 & 0.653 & 0.727 & 0.769 & 0.612 & 0.682 & 0.938 & 93.3 \\
+sgn\_ollama1 & Predict & 0.640 & 0.297 & 0.388 & 0.336 & 0.219 & 0.286 & 0.248 & 0.737 & 81.4 \\
+sgn\_ollama2 & Predict & 0.632 & 0.480 & 0.245 & 0.324 & 0.440 & 0.224 & 0.297 & 0.917 & 100.0 \\
+sgn\_ollama3 & Predict & 0.615 & 0.323 & 0.429 & 0.368 & 0.292 & 0.388 & 0.333 & 0.905 & 90.1 \\
+sgn\_qwen & Predict & 0.762 & 0.938 & 0.612 & 0.741 & 0.906 & 0.592 & 0.716 & 0.967 & 100.0 \\
+sgn\_qwen & CoT & 0.733 & 0.536 & 0.755 & 0.627 & 0.377 & 0.531 & 0.441 & 0.703 & 88.6 \\
+\end{longtable}
+\endgroup
+\end{landscape}
