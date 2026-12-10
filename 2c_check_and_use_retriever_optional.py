@@ -2,7 +2,7 @@ from langchain_community.embeddings import HuggingFaceBgeEmbeddings
 from langchain_community.vectorstores import FAISS
 import json
 import os
-from Small_helper_functions import dedupe_docs
+from Helper_functions import dedupe_docs
 from pathlib import Path
 import pandas as pd
 

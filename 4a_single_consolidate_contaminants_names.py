@@ -3,7 +3,7 @@ import re
 import csv
 import pandas as pd
 
-ROOT = Path("/home/EAWAG/faurejul/GWF_NLP_Code")
+ROOT = Path(__file__).resolve().parent
 
 PASS1_ROOT = ROOT / "outputs" / "sensitivity_analysis_hvc"
 RUN_NAME = "pass1_hvc_gptoss6_novita_recovered"
@@ -18,41 +18,7 @@ OUTPUT_NAME = "pass1_consolidated_results.csv"
 # OUTPUT_NAME = "pass1_consolidated_results.csv"
 
 
-def clean_contaminant(x):
-    if pd.isna(x):
-        return x
-
-    x = str(x).lower()
-
-    # Remove text in parentheses
-    x = re.sub(r"\s*\([^)]*\)", "", x)
-
-    # Remove analytical fraction words from contaminant name
-    x = re.sub(r"\bdissolved\b", "", x)
-    x = re.sub(r"\btotal\b", "", x)
-
-    # Spelling / naming harmonization
-    x = x.replace("sulfate", "sulphate")
-    x = x.replace("sulfur", "sulphur")
-    x = x.replace("sulfide", "sulphide")
-    x = x.replace("aluminum", "aluminium")
-
-    x = x.replace("cyano bacteria", "cyanobacteria")
-    x = x.replace("e. coli", "escherichia coli")
-    x = x.replace("e coli", "escherichia coli")
-
-    # Singular forms
-    x = re.sub(r"\bsulphates\b", "sulphate", x)
-    x = re.sub(r"\bnitrates\b", "nitrate", x)
-    x = re.sub(r"\bnitrites\b", "nitrite", x)
-    x = re.sub(r"\bphosphates\b", "phosphate", x)
-
-    # Clean punctuation/spaces
-    # Normalize whitespace, then remove trailing commas/semicolons/colons.
-    x = re.sub(r"\s+", " ", x).strip()
-    x = re.sub(r"[,;:]+$", "", x).strip()
-
-    return x
+from Helper_functions.consolidate_contaminants_names import clean_contaminant
 
 
 def main():

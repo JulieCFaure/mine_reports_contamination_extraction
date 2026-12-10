@@ -15,7 +15,7 @@ import pandas as pd
 # Paths
 # ==================================================
 
-REPO = Path("/home/EAWAG/faurejul/GWF_NLP_Code")
+REPO = Path(__file__).resolve().parent
 FAISS_ROOT = REPO / "faiss_indexes"
 
 SP_DIRS = [REPO / "Data" / "S_and_P_data", REPO / "S_and_P_data",

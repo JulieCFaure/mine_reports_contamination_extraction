@@ -2,8 +2,9 @@
 
 set -u
 
-REPO="/home/EAWAG/faurejul/GWF_NLP_Code"
-PYTHON="/home/EAWAG/faurejul/.conda/envs/GWF_NLP/bin/python"
+REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$REPO_DIR"
+PYTHON="${PYTHON:-/home/EAWAG/faurejul/.conda/envs/GWF_NLP/bin/python}"
 
 PASS1_ROOT="$REPO/outputs/pass1_batch"
 PASS2_ROOT="$REPO/outputs/pass2_batch"
@@ -50,7 +51,7 @@ do
 
     if ! PASS2_INPUT_FILE="$PASS1_CSV" \
          PASS2_OUTPUT_DIR="$OUTPUT_DIR" \
-         "$PYTHON" -u "$REPO/5_pass2_working.py"
+         "$PYTHON" -u "$REPO/5a_single_run_pass2.py"
     then
         echo "ERROR: Base Pass 2 process failed for $MINE_NAME."
         continue
@@ -63,7 +64,7 @@ do
          RAG_OUTPUT_CSV="$RAG_CSV" \
          RAG_INDEX_DIR="$INDEX_DIR" \
          RAG_K="$K" \
-         "$PYTHON" -u "$REPO/5c_pass2_update_outputs_w_RAG.py"
+         "$PYTHON" -u "$REPO/5b_single_pass2_update_outputs_w_RAG.py"
     then
         echo "ERROR: RAG process failed for $MINE_NAME."
         continue

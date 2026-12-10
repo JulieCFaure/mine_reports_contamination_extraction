@@ -16,10 +16,10 @@ import dspy
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceBgeEmbeddings
 
-import Small_helper_functions as shf
+from Helper_functions import Small_helper_functions as shf
 importlib.reload(shf)
 
-from Small_helper_functions import dedupe_docs, loads_array_robust
+from Helper_functions.Small_helper_functions import dedupe_docs, loads_array_robust
 
 
 def run_pass1_from_saved_faiss(

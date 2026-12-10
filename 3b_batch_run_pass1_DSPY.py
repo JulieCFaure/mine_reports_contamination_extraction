@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from DSPySignaturesOptimal_Adapted import ContaminantMentions_gpt_oss_6
+from Helper_functions.DSPySignaturesOptimal_Adapted import ContaminantMentions_gpt_oss_6
 from Helper_functions.run_dspy_pass1 import run_pass1_from_saved_faiss
 
 

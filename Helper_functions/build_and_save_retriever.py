@@ -1,7 +1,7 @@
 import os
 import json
 
-from build_retriever import build_retriever
+from .build_retriever import build_retriever
 from langchain_community.vectorstores import FAISS
 from langchain_community.embeddings import HuggingFaceBgeEmbeddings
 

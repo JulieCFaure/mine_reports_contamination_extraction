@@ -9,8 +9,8 @@ import dspy
 import pandas as pd
 from dotenv import load_dotenv
 
-from DSPySignaturesOptimal_Adapted import pass2_signature20
-from Small_helper_functions import loads_array_robust
+from Helper_functions.DSPySignaturesOptimal_Adapted import pass2_signature20
+from Helper_functions.Small_helper_functions import loads_array_robust
 
 
 # =========================================================
@@ -23,7 +23,7 @@ REPO_DIR = Path(__file__).resolve().parent
 #     REPO_DIR
 #     / "Model_dev_eval"
 #     / "Pass_2"
-#     / "split_sets"
+#     / "HVC_split_sets"
 #     / "2026_07_13_updated"
 #     / "train.json"
 # )
@@ -34,7 +34,7 @@ REPO_DIR = Path(__file__).resolve().parent
 #     REPO_DIR
 #     / "Model_dev_eval"
 #     / "Pass_2"
-#     / "split_sets"
+#     / "HVC_split_sets"
 #     / "2026_07_13_grouped_clean"
 #     / "dev.json"
 # )

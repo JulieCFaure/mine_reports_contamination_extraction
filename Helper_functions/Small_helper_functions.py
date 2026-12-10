@@ -1,6 +1,6 @@
 import os, hashlib, json, ast
 import pandas as pd
-from evidence_check import evidence_matches
+from .evidence_check import evidence_matches
 import numpy as np
 import time, random
 from litellm.exceptions import InternalServerError
