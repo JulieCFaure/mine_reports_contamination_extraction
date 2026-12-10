@@ -3,7 +3,7 @@ sys.path.append(os.getcwd())
 
 from dotenv import load_dotenv
 from eval_helpers import load_tasks, make_final_df, expand_pred_mentions, compute_metrics
-from Helper_functions import _add_evidence_match
+from Helper_functions.Small_helper_functions import _add_evidence_match
 
 load_dotenv()
 
