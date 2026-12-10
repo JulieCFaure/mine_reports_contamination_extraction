@@ -1,0 +1,4 @@
+﻿Test set,Input file,Matched chunk-contaminant combinations,Concern categories evaluated,Conditional concern precision,Conditional concern recall,Contaminant TP,Contaminant FP,Contaminant FN,Conditional concern TP,Conditional concern FP,Conditional concern FN,HVC correction chunk found
+HVC,/home/EAWAG/faurejul/GWF_NLP_Code/Model_dev_eval/Pass_1/HVC_Performance_results/batch_runs/test/gptoss120b_together_4000t__sgn_gpt_oss_6__predict_df.csv,64,6,0.9242424242424242,0.8714285714285714,64,3,4,61,5,9,1
+All BC mines,/home/EAWAG/faurejul/GWF_NLP_Code/Model_dev_eval/Pass_1/all_mines_test/evaluation/results_test_eval_rows.csv,377,6,0.8762135922330098,0.8698795180722891,377,25,36,361,51,54,0
+Cadia,/home/EAWAG/faurejul/GWF_NLP_Code/Model_dev_eval/Pass_1/Cadia_mine_test/evaluation/results_test_eval_rows.csv,174,5,0.9459459459459459,0.875,174,26,53,175,10,25,0

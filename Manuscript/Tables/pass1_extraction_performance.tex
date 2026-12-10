@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Identification Pass contaminant extraction and conditional concern-type performance.}
+\label{tab:pass1_extraction_performance}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+& & \multicolumn{3}{c}{Contaminant extraction} & \multicolumn{4}{c}{Conditional concern classification} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-9}
+Test set & Chunks & Precision & Recall & Micro-F1 & Precision & Recall & Micro-F1 & Macro-F1 \\
+\midrule
+HVC & 80 & 0.955 & 0.941 & 0.948 & 0.924 & 0.871 & 0.897 & 0.881 \\
+All BC mines & 146 & 0.938 & 0.913 & 0.925 & 0.876 & 0.870 & 0.873 & 0.836 \\
+Cadia & 100 & 0.870 & 0.767 & 0.815 & 0.946 & 0.875 & 0.909 & 0.911 \\
+\bottomrule
+\end{tabular}%
+}
+\par\smallskip
+\begin{minipage}{0.98\linewidth}
+\footnotesize
+\textit{Notes:} HVC was sampled before filtering; all-BC and Cadia chunks were sampled from Identification Pass outputs. Recall for the latter two sets therefore excludes concerns in discarded chunks. Contaminant extraction uses all sampled chunks. Concern classification is restricted to contaminants identified in both gold and predictions within the same chunk and with no missing gold concern labels. Conditional scores do not penalize missed contaminants. Precision, recall and micro-F1 pool counts across chunks. Macro-F1 gives equal weight to concern categories observed in either gold or predictions in the conditional subset; categories absent from both are excluded. Repeated identical labels within a chunk are counted once. Undefined per-class scores are assigned zero; an empty conditional evaluation is shown as --.
+HVC includes the reviewed copper-exceedance gold correction for Figure~I-22.
+\end{minipage}
+\end{table}

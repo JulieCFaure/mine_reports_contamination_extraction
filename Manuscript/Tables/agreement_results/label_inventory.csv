@@ -1,0 +1,270 @@
+﻿Coder,Field,Label,Response status,N in human sample,N in full file
+Julie,measurement_type,dissolved,Selected label,2,23
+Julie,measurement_type,not applicable,Selected label,6,74
+Julie,measurement_type,total,Selected label,10,106
+Julie,measurement_type,total and dissolved,Selected label,2,23
+Julie,measurement_type,unknown,Selected label,0,24
+Julie,sample_medium,animal tissue,Selected label,2,13
+Julie,sample_medium,sediment,Selected label,0,9
+Julie,sample_medium,soil / dust,Selected label,0,3
+Julie,sample_medium,vegetation / plant tissue,Selected label,2,10
+Julie,sample_medium,water,Selected label,16,215
+Julie,environment_or_facility_location,broad mine site / plant site,Selected label,3,13
+Julie,environment_or_facility_location,creek or river or lake,Selected label,7,96
+Julie,environment_or_facility_location,groundwater / monitoring well,Selected label,1,16
+Julie,environment_or_facility_location,not applicable,Selected label,1,3
+Julie,environment_or_facility_location,permitted discharge site,Selected label,0,7
+Julie,environment_or_facility_location,pit,Selected label,1,13
+Julie,environment_or_facility_location,seepage,Selected label,3,28
+Julie,environment_or_facility_location,tailings facility,Selected label,1,16
+Julie,environment_or_facility_location,unknown / needs RAG,Selected label,3,58
+Julie,source_context,away from mine influence,Selected label,0,1
+Julie,source_context,downstream of both tailings and waste rock,Selected label,1,3
+Julie,source_context,downstream of tailings,Selected label,4,65
+Julie,source_context,downstream of unspecified mine influence,Selected label,3,30
+Julie,source_context,downstream of waste rock,Selected label,1,13
+Julie,source_context,near mine influence,Selected label,4,27
+Julie,source_context,not applicable,Selected label,4,44
+Julie,source_context,unknown / needs RAG,Selected label,2,56
+Julie,source_context,upstream of mine influence / reference site,Selected label,1,11
+Julie,seasonality,,Missing label,15,205
+Julie,seasonality,linked to freshet,Selected label,1,6
+Julie,seasonality,other seasonality,Selected label,0,10
+Julie,seasonality,unknown,Selected label,4,29
+Julie,year_of_concern,,Missing label,3,14
+Julie,year_of_concern,2005,Selected label,0,1
+Julie,year_of_concern,2011,Selected label,0,1
+Julie,year_of_concern,2013,Selected label,0,1
+Julie,year_of_concern,2015,Selected label,0,6
+Julie,year_of_concern,2017,Selected label,0,28
+Julie,year_of_concern,2018,Selected label,0,9
+Julie,year_of_concern,2019,Selected label,0,6
+Julie,year_of_concern,2020,Selected label,1,10
+Julie,year_of_concern,2021,Selected label,0,12
+Julie,year_of_concern,2022,Selected label,3,25
+Julie,year_of_concern,2024,Selected label,0,1
+Julie,year_of_concern,several years,Selected label,3,55
+Julie,year_of_concern,unknown,Selected label,10,81
+Saeed,measurement_type,,Missing label,1,1
+Saeed,measurement_type,dissolved,Selected label,3,3
+Saeed,measurement_type,total,Selected label,10,10
+Saeed,measurement_type,total and dissolved,Selected label,1,1
+Saeed,measurement_type,unknown,Selected label,5,5
+Saeed,sample_medium,,Missing label,2,2
+Saeed,sample_medium,soil / dust,Selected label,1,1
+Saeed,sample_medium,vegetation / plant tissue,Selected label,1,1
+Saeed,sample_medium,water,Selected label,16,16
+Saeed,environment_or_facility_location,,Missing label,2,2
+Saeed,environment_or_facility_location,broad mine site / plant site,Selected label,4,4
+Saeed,environment_or_facility_location,creek or river or lake,Selected label,5,5
+Saeed,environment_or_facility_location,tailings facility,Selected label,7,7
+Saeed,environment_or_facility_location,unknown,Selected label,2,2
+Saeed,source_context,,Missing label,1,1
+Saeed,source_context,away from mine influence,Selected label,2,2
+Saeed,source_context,downstream of both tailings and waste rock,Selected label,1,1
+Saeed,source_context,downstream of tailings,Selected label,2,2
+Saeed,source_context,downstream of unspecified mine influence,Selected label,1,1
+Saeed,source_context,near mine influence,Selected label,2,2
+Saeed,source_context,unknown,Selected label,11,11
+Saeed,seasonality,,Missing label,2,2
+Saeed,seasonality,linked to freshet,Selected label,1,1
+Saeed,seasonality,not applicable,Selected label,1,1
+Saeed,seasonality,unknown,Selected label,16,16
+Saeed,year_of_concern,,Missing label,1,1
+Saeed,year_of_concern,2015,Selected label,2,2
+Saeed,year_of_concern,2017,Selected label,1,1
+Saeed,year_of_concern,2020,Selected label,3,3
+Saeed,year_of_concern,2021,Selected label,5,5
+Saeed,year_of_concern,2022,Selected label,6,6
+Saeed,year_of_concern,2023,Selected label,1,1
+Saeed,year_of_concern,2024,Selected label,1,1
+Lukas,measurement_type,dissolved,Selected label,2,2
+Lukas,measurement_type,not applicable,Selected label,6,6
+Lukas,measurement_type,total,Selected label,10,10
+Lukas,measurement_type,total and dissolved,Selected label,2,2
+Lukas,sample_medium,animal tissue,Selected label,2,2
+Lukas,sample_medium,soil / dust,Selected label,1,1
+Lukas,sample_medium,vegetation / plant tissue,Selected label,1,1
+Lukas,sample_medium,water,Selected label,16,16
+Lukas,environment_or_facility_location,broad mine site / plant site,Selected label,2,2
+Lukas,environment_or_facility_location,creek or river or lake,Selected label,7,7
+Lukas,environment_or_facility_location,groundwater / monitoring well,Selected label,1,1
+Lukas,environment_or_facility_location,not applicable,Selected label,1,1
+Lukas,environment_or_facility_location,pit,Selected label,1,1
+Lukas,environment_or_facility_location,seepage,Selected label,3,3
+Lukas,environment_or_facility_location,tailings facility,Selected label,1,1
+Lukas,environment_or_facility_location,unknown,Selected label,4,4
+Lukas,source_context,downstream of tailings,Selected label,3,3
+Lukas,source_context,downstream of unspecified mine influence,Selected label,4,4
+Lukas,source_context,downstream of waste rock,Selected label,1,1
+Lukas,source_context,near mine influence,Selected label,2,2
+Lukas,source_context,not applicable,Selected label,4,4
+Lukas,source_context,unknown,Selected label,4,4
+Lukas,source_context,upstream of mine influence / reference site,Selected label,2,2
+Lukas,seasonality,linked to freshet,Selected label,1,1
+Lukas,seasonality,unknown,Selected label,19,19
+Lukas,year_of_concern,2020,Selected label,1,1
+Lukas,year_of_concern,2022,Selected label,2,2
+Lukas,year_of_concern,several years,Selected label,3,3
+Lukas,year_of_concern,unknown,Selected label,14,14
+Marc,measurement_type,dissolved,Selected label,3,3
+Marc,measurement_type,not applicable,Selected label,1,1
+Marc,measurement_type,total,Selected label,10,10
+Marc,measurement_type,total and dissolved,Selected label,2,2
+Marc,measurement_type,unknown,Selected label,4,4
+Marc,sample_medium,,Missing label,1,1
+Marc,sample_medium,sediment,Selected label,2,2
+Marc,sample_medium,unknown,Selected label,2,2
+Marc,sample_medium,vegetation / plant tissue,Selected label,2,2
+Marc,sample_medium,water,Selected label,13,13
+Marc,environment_or_facility_location,broad mine site / plant site,Selected label,1,1
+Marc,environment_or_facility_location,creek or river or lake,Selected label,8,8
+Marc,environment_or_facility_location,groundwater / monitoring well,Selected label,1,1
+Marc,environment_or_facility_location,permitted discharge site,Selected label,2,2
+Marc,environment_or_facility_location,seepage,Selected label,3,3
+Marc,environment_or_facility_location,unknown,Selected label,4,4
+Marc,environment_or_facility_location,waste rock / waste dumps,Selected label,1,1
+Marc,source_context,downstream of tailings,Selected label,7,7
+Marc,source_context,downstream of unspecified mine influence,Selected label,3,3
+Marc,source_context,downstream of waste rock,Selected label,1,1
+Marc,source_context,near mine influence,Selected label,3,3
+Marc,source_context,unknown,Selected label,6,6
+Marc,seasonality,linked to freshet,Selected label,1,1
+Marc,seasonality,not applicable,Selected label,2,2
+Marc,seasonality,other seasonality,Selected label,2,2
+Marc,seasonality,unknown,Selected label,15,15
+Marc,year_of_concern,2015,Selected label,2,2
+Marc,year_of_concern,2017,Selected label,1,1
+Marc,year_of_concern,2020,Selected label,3,3
+Marc,year_of_concern,2021,Selected label,5,5
+Marc,year_of_concern,2022,Selected label,6,6
+Marc,year_of_concern,2023,Selected label,1,1
+Marc,year_of_concern,2024,Selected label,2,2
+LLM pre-RAG,measurement_type,dissolved,Selected label,2,28
+LLM pre-RAG,measurement_type,not applicable,Selected label,4,36
+LLM pre-RAG,measurement_type,total,Selected label,10,103
+LLM pre-RAG,measurement_type,total and dissolved,Selected label,2,21
+LLM pre-RAG,measurement_type,unknown,Selected label,2,62
+LLM pre-RAG,sample_medium,animal tissue,Selected label,1,13
+LLM pre-RAG,sample_medium,sediment,Selected label,0,9
+LLM pre-RAG,sample_medium,soil / dust,Selected label,0,3
+LLM pre-RAG,sample_medium,unknown,Selected label,0,6
+LLM pre-RAG,sample_medium,vegetation / plant tissue,Selected label,2,10
+LLM pre-RAG,sample_medium,water,Selected label,17,209
+LLM pre-RAG,environment_or_facility_location,broad mine site / plant site,Selected label,1,15
+LLM pre-RAG,environment_or_facility_location,creek or river or lake,Selected label,4,98
+LLM pre-RAG,environment_or_facility_location,groundwater / monitoring well,Selected label,0,8
+LLM pre-RAG,environment_or_facility_location,permitted discharge site,Selected label,3,11
+LLM pre-RAG,environment_or_facility_location,pit,Selected label,0,8
+LLM pre-RAG,environment_or_facility_location,seepage,Selected label,3,22
+LLM pre-RAG,environment_or_facility_location,tailings facility,Selected label,1,17
+LLM pre-RAG,environment_or_facility_location,unknown / needs RAG,Selected label,8,71
+LLM pre-RAG,source_context,downstream of both tailings and waste rock,Selected label,0,2
+LLM pre-RAG,source_context,downstream of tailings,Selected label,1,13
+LLM pre-RAG,source_context,downstream of unspecified mine influence,Selected label,0,13
+LLM pre-RAG,source_context,downstream of waste rock,Selected label,1,13
+LLM pre-RAG,source_context,near mine influence,Selected label,2,17
+LLM pre-RAG,source_context,not applicable,Selected label,5,41
+LLM pre-RAG,source_context,unknown / needs RAG,Selected label,10,136
+LLM pre-RAG,source_context,upstream of mine influence / reference site,Selected label,1,15
+LLM pre-RAG,seasonality,linked to freshet,Selected label,1,7
+LLM pre-RAG,seasonality,not applicable,Selected label,0,7
+LLM pre-RAG,seasonality,other seasonality,Selected label,0,4
+LLM pre-RAG,seasonality,unknown,Selected label,19,232
+LLM pre-RAG,year_of_concern,2005,Selected label,0,1
+LLM pre-RAG,year_of_concern,2013,Selected label,0,2
+LLM pre-RAG,year_of_concern,2015,Selected label,0,5
+LLM pre-RAG,year_of_concern,2017,Selected label,0,19
+LLM pre-RAG,year_of_concern,2018,Selected label,0,8
+LLM pre-RAG,year_of_concern,2019,Selected label,0,3
+LLM pre-RAG,year_of_concern,2020,Selected label,1,10
+LLM pre-RAG,year_of_concern,2021,Selected label,0,5
+LLM pre-RAG,year_of_concern,2022,Selected label,0,11
+LLM pre-RAG,year_of_concern,several years,Selected label,1,43
+LLM pre-RAG,year_of_concern,unknown,Selected label,18,143
+LLM post-RAG,measurement_type,dissolved,Selected label,2,28
+LLM post-RAG,measurement_type,not applicable,Selected label,4,36
+LLM post-RAG,measurement_type,total,Selected label,10,103
+LLM post-RAG,measurement_type,total and dissolved,Selected label,2,21
+LLM post-RAG,measurement_type,unknown,Selected label,2,62
+LLM post-RAG,sample_medium,animal tissue,Selected label,1,13
+LLM post-RAG,sample_medium,sediment,Selected label,0,9
+LLM post-RAG,sample_medium,soil / dust,Selected label,0,3
+LLM post-RAG,sample_medium,unknown,Selected label,0,6
+LLM post-RAG,sample_medium,vegetation / plant tissue,Selected label,2,10
+LLM post-RAG,sample_medium,water,Selected label,17,209
+LLM post-RAG,environment_or_facility_location,broad mine site / plant site,Selected label,1,19
+LLM post-RAG,environment_or_facility_location,creek or river or lake,Selected label,9,122
+LLM post-RAG,environment_or_facility_location,groundwater / monitoring well,Selected label,0,13
+LLM post-RAG,environment_or_facility_location,not applicable,Selected label,1,2
+LLM post-RAG,environment_or_facility_location,permitted discharge site,Selected label,3,11
+LLM post-RAG,environment_or_facility_location,pit,Selected label,0,9
+LLM post-RAG,environment_or_facility_location,seepage,Selected label,3,25
+LLM post-RAG,environment_or_facility_location,tailings facility,Selected label,1,18
+LLM post-RAG,environment_or_facility_location,unknown / needs RAG,Selected label,2,31
+LLM post-RAG,source_context,downstream of both tailings and waste rock,Selected label,0,4
+LLM post-RAG,source_context,downstream of tailings,Selected label,3,54
+LLM post-RAG,source_context,downstream of unspecified mine influence,Selected label,3,40
+LLM post-RAG,source_context,downstream of waste rock,Selected label,2,14
+LLM post-RAG,source_context,near mine influence,Selected label,2,21
+LLM post-RAG,source_context,not applicable,Selected label,6,54
+LLM post-RAG,source_context,unknown / needs RAG,Selected label,2,43
+LLM post-RAG,source_context,upstream of mine influence / reference site,Selected label,2,20
+LLM post-RAG,seasonality,linked to freshet,Selected label,1,7
+LLM post-RAG,seasonality,not applicable,Selected label,0,7
+LLM post-RAG,seasonality,other seasonality,Selected label,0,4
+LLM post-RAG,seasonality,unknown,Selected label,19,232
+LLM post-RAG,year_of_concern,2005,Selected label,0,1
+LLM post-RAG,year_of_concern,2013,Selected label,0,2
+LLM post-RAG,year_of_concern,2015,Selected label,0,5
+LLM post-RAG,year_of_concern,2017,Selected label,0,19
+LLM post-RAG,year_of_concern,2018,Selected label,0,8
+LLM post-RAG,year_of_concern,2019,Selected label,0,3
+LLM post-RAG,year_of_concern,2020,Selected label,1,10
+LLM post-RAG,year_of_concern,2021,Selected label,0,5
+LLM post-RAG,year_of_concern,2022,Selected label,0,11
+LLM post-RAG,year_of_concern,several years,Selected label,1,43
+LLM post-RAG,year_of_concern,unknown,Selected label,18,143
+LLM human context,measurement_type,dissolved,Selected label,2,28
+LLM human context,measurement_type,not applicable,Selected label,4,36
+LLM human context,measurement_type,total,Selected label,10,103
+LLM human context,measurement_type,total and dissolved,Selected label,2,21
+LLM human context,measurement_type,unknown,Selected label,2,62
+LLM human context,sample_medium,animal tissue,Selected label,1,13
+LLM human context,sample_medium,sediment,Selected label,0,9
+LLM human context,sample_medium,soil / dust,Selected label,0,3
+LLM human context,sample_medium,unknown,Selected label,0,6
+LLM human context,sample_medium,vegetation / plant tissue,Selected label,2,10
+LLM human context,sample_medium,water,Selected label,17,209
+LLM human context,environment_or_facility_location,broad mine site / plant site,Selected label,1,18
+LLM human context,environment_or_facility_location,creek or river or lake,Selected label,8,126
+LLM human context,environment_or_facility_location,groundwater / monitoring well,Selected label,1,15
+LLM human context,environment_or_facility_location,not applicable,Selected label,1,1
+LLM human context,environment_or_facility_location,permitted discharge site,Selected label,3,11
+LLM human context,environment_or_facility_location,pit,Selected label,0,9
+LLM human context,environment_or_facility_location,seepage,Selected label,3,25
+LLM human context,environment_or_facility_location,tailings facility,Selected label,1,20
+LLM human context,environment_or_facility_location,unknown / needs RAG,Selected label,2,25
+LLM human context,source_context,downstream of both tailings and waste rock,Selected label,0,2
+LLM human context,source_context,downstream of tailings,Selected label,4,46
+LLM human context,source_context,downstream of unspecified mine influence,Selected label,2,36
+LLM human context,source_context,downstream of waste rock,Selected label,1,13
+LLM human context,source_context,near mine influence,Selected label,2,21
+LLM human context,source_context,not applicable,Selected label,6,58
+LLM human context,source_context,unknown / needs RAG,Selected label,3,54
+LLM human context,source_context,upstream of mine influence / reference site,Selected label,2,20
+LLM human context,seasonality,linked to freshet,Selected label,1,7
+LLM human context,seasonality,not applicable,Selected label,0,7
+LLM human context,seasonality,other seasonality,Selected label,0,4
+LLM human context,seasonality,unknown,Selected label,19,232
+LLM human context,year_of_concern,2005,Selected label,0,1
+LLM human context,year_of_concern,2013,Selected label,0,2
+LLM human context,year_of_concern,2015,Selected label,0,5
+LLM human context,year_of_concern,2017,Selected label,0,19
+LLM human context,year_of_concern,2018,Selected label,0,8
+LLM human context,year_of_concern,2019,Selected label,0,3
+LLM human context,year_of_concern,2020,Selected label,1,10
+LLM human context,year_of_concern,2021,Selected label,0,5
+LLM human context,year_of_concern,2022,Selected label,0,11
+LLM human context,year_of_concern,several years,Selected label,1,43
+LLM human context,year_of_concern,unknown,Selected label,18,143

@@ -1,0 +1,64 @@
+﻿Model,Field,Status,Julie label,LLM label,Review note,Included in agreement table,N
+LLM pre-RAG,seasonality,Julie missing,,unknown,,False,15
+LLM post-RAG,seasonality,Julie missing,,unknown,,False,15
+LLM human context,seasonality,Julie missing,,unknown,,False,15
+LLM pre-RAG,environment_or_facility_location,Different labels,creek or river or lake,unknown / needs RAG,,True,4
+LLM pre-RAG,year_of_concern,Julie missing,,unknown,,False,3
+LLM pre-RAG,source_context,Different labels,downstream of unspecified mine influence,unknown / needs RAG,,True,3
+LLM pre-RAG,year_of_concern,Different labels,2022,unknown,,True,3
+LLM post-RAG,year_of_concern,Julie missing,,unknown,,False,3
+LLM post-RAG,year_of_concern,Different labels,2022,unknown,,True,3
+LLM human context,year_of_concern,Julie missing,,unknown,,False,3
+LLM human context,year_of_concern,Different labels,2022,unknown,,True,3
+LLM pre-RAG,measurement_type,Different labels,not applicable,unknown,,True,2
+LLM pre-RAG,environment_or_facility_location,Different labels,broad mine site / plant site,unknown / needs RAG,,True,2
+LLM pre-RAG,source_context,Different labels,near mine influence,unknown / needs RAG,,True,2
+LLM post-RAG,measurement_type,Different labels,not applicable,unknown,,True,2
+LLM post-RAG,environment_or_facility_location,Different labels,broad mine site / plant site,unknown / needs RAG,,True,2
+LLM post-RAG,environment_or_facility_location,Different labels,unknown / needs RAG,creek or river or lake,,True,2
+LLM human context,measurement_type,Different labels,not applicable,unknown,,True,2
+LLM human context,environment_or_facility_location,Different labels,broad mine site / plant site,unknown / needs RAG,,True,2
+LLM human context,source_context,Different labels,near mine influence,unknown / needs RAG,,True,2
+LLM pre-RAG,source_context,Different labels,downstream of tailings,not applicable,,True,1
+LLM pre-RAG,environment_or_facility_location,Different labels,pit,creek or river or lake,,True,1
+LLM pre-RAG,source_context,Different labels,not applicable,unknown / needs RAG,,True,1
+LLM pre-RAG,sample_medium,Different labels,animal tissue,water,,True,1
+LLM pre-RAG,environment_or_facility_location,Different labels,unknown / needs RAG,permitted discharge site,,True,1
+LLM pre-RAG,source_context,Different labels,unknown / needs RAG,not applicable,,True,1
+LLM pre-RAG,year_of_concern,Different labels,several years,unknown,,True,1
+LLM pre-RAG,environment_or_facility_location,Different labels,creek or river or lake,permitted discharge site,,False,1
+LLM pre-RAG,source_context,Different labels,downstream of tailings,unknown / needs RAG,,False,1
+LLM pre-RAG,year_of_concern,Different labels,several years,unknown,,False,1
+LLM pre-RAG,environment_or_facility_location,Different labels,groundwater / monitoring well,permitted discharge site,,True,1
+LLM pre-RAG,source_context,Different labels,downstream of tailings,unknown / needs RAG,,True,1
+LLM pre-RAG,environment_or_facility_location,Different labels,unknown / needs RAG,creek or river or lake,,True,1
+LLM pre-RAG,source_context,Different labels,downstream of both tailings and waste rock,unknown / needs RAG,,True,1
+LLM pre-RAG,environment_or_facility_location,Different labels,not applicable,unknown / needs RAG,,True,1
+LLM post-RAG,source_context,Different labels,downstream of tailings,not applicable,,True,1
+LLM post-RAG,environment_or_facility_location,Different labels,pit,creek or river or lake,,True,1
+LLM post-RAG,sample_medium,Different labels,animal tissue,water,,True,1
+LLM post-RAG,source_context,Different labels,downstream of unspecified mine influence,downstream of tailings,,True,1
+LLM post-RAG,environment_or_facility_location,Different labels,unknown / needs RAG,permitted discharge site,,True,1
+LLM post-RAG,source_context,Different labels,unknown / needs RAG,not applicable,,True,1
+LLM post-RAG,year_of_concern,Different labels,several years,unknown,,True,1
+LLM post-RAG,environment_or_facility_location,Different labels,creek or river or lake,permitted discharge site,,False,1
+LLM post-RAG,source_context,Different labels,downstream of tailings,upstream of mine influence / reference site,,False,1
+LLM post-RAG,year_of_concern,Different labels,several years,unknown,,False,1
+LLM post-RAG,environment_or_facility_location,Different labels,groundwater / monitoring well,permitted discharge site,,True,1
+LLM post-RAG,source_context,Different labels,near mine influence,unknown / needs RAG,,True,1
+LLM post-RAG,source_context,Different labels,near mine influence,downstream of waste rock,,True,1
+LLM post-RAG,source_context,Different labels,downstream of both tailings and waste rock,downstream of unspecified mine influence,,True,1
+LLM human context,source_context,Different labels,downstream of tailings,not applicable,,True,1
+LLM human context,environment_or_facility_location,Different labels,pit,creek or river or lake,,True,1
+LLM human context,sample_medium,Different labels,animal tissue,water,,True,1
+LLM human context,source_context,Different labels,downstream of unspecified mine influence,downstream of tailings,,True,1
+LLM human context,environment_or_facility_location,Different labels,unknown / needs RAG,permitted discharge site,,True,1
+LLM human context,source_context,Different labels,unknown / needs RAG,not applicable,,True,1
+LLM human context,year_of_concern,Different labels,several years,unknown,,True,1
+LLM human context,environment_or_facility_location,Different labels,creek or river or lake,permitted discharge site,,False,1
+LLM human context,source_context,Different labels,downstream of tailings,upstream of mine influence / reference site,,False,1
+LLM human context,year_of_concern,Different labels,several years,unknown,,False,1
+LLM human context,environment_or_facility_location,Different labels,groundwater / monitoring well,permitted discharge site,,True,1
+LLM human context,environment_or_facility_location,Different labels,unknown / needs RAG,creek or river or lake,,True,1
+LLM human context,environment_or_facility_location,Different labels,unknown / needs RAG,groundwater / monitoring well,,True,1
+LLM human context,source_context,Different labels,downstream of both tailings and waste rock,downstream of tailings,,True,1

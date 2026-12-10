@@ -1,0 +1,71 @@
+\begingroup
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}p{0.27\textwidth}rrrrrr@{}}
+\caption{Pass~2 performance before and after RAG refinement using grouped unknown and not-applicable classes, for HVC, all BC mines, and Cadia.}
+\label{tab:pass2_test_performance_all_grouped}\\
+
+\toprule
+& \multicolumn{2}{c}{\textbf{Pre-RAG}}
+& \multicolumn{2}{c}{\textbf{Post-RAG}}
+& \multicolumn{2}{c}{\textbf{Change}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\textbf{Field}
+& \textbf{Accuracy} & \textbf{Macro F1}
+& \textbf{Accuracy} & \textbf{Macro F1}
+& \textbf{Accuracy} & \textbf{Macro F1} \\
+\midrule
+
+\endfirsthead
+
+\toprule
+& \multicolumn{2}{c}{\textbf{Pre-RAG}}
+& \multicolumn{2}{c}{\textbf{Post-RAG}}
+& \multicolumn{2}{c}{\textbf{Change}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\textbf{Field}
+& \textbf{Accuracy} & \textbf{Macro F1}
+& \textbf{Accuracy} & \textbf{Macro F1}
+& \textbf{Accuracy} & \textbf{Macro F1} \\
+\midrule
+
+\endhead
+\midrule
+\multicolumn{7}{r}{\textit{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{7}{l}{\textbf{HVC ($n=68$)}}\\*
+Measurement type & 0.956 & 0.949 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Sample medium & 0.971 & 0.641 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Location & 0.618 & 0.439 & 0.662 & 0.531 & +0.044 & +0.092 \\
+Source context & 0.412 & 0.393 & 0.588 & 0.617 & +0.176 & +0.225 \\
+Seasonality & 0.971 & 0.826 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Year of concern & 0.809 & 0.847 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+\addlinespace
+All-fields exact\newline match & 0.147\,(10/68) & -- & 0.250\,(17/68) & -- & +0.103 & -- \\
+\addlinespace[8pt]
+\multicolumn{7}{l}{\textbf{All BC mines ($n=146$)}}\\*
+Measurement type & 0.849 & 0.756 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Sample medium & 0.870 & 0.747 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Location & 0.747 & 0.551 & 0.740 & 0.552 & -0.007 & 0.000 \\
+Source context & 0.575 & 0.496 & 0.610 & 0.566 & +0.034 & +0.070 \\
+Seasonality & 0.959 & 0.462 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Year of concern & 0.767 & 0.649 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+\addlinespace
+All-fields exact\newline match & 0.212\,(31/146) & -- & 0.233\,(34/146) & -- & +0.021 & -- \\
+\addlinespace[8pt]
+\multicolumn{7}{l}{\textbf{Cadia ($n=100$)}}\\*
+Measurement type & 0.950 & 0.857 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Sample medium & 0.780 & 0.672 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Location & 0.540 & 0.302 & 0.680 & 0.401 & +0.140 & +0.099 \\
+Source context & 0.650 & 0.505 & 0.680 & 0.534 & +0.030 & +0.029 \\
+Seasonality & 0.980 & 0.495 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+Year of concern & 0.720 & 0.585 & \multicolumn{2}{c}{Unchanged} & \multicolumn{2}{c}{--} \\
+\addlinespace
+All-fields exact\newline match & 0.160\,(16/100) & -- & 0.210\,(21/100) & -- & +0.050 & -- \\
+\addlinespace[8pt]
+\end{longtable}
+\noindent\footnotesize
+\textit{Notes:} Unknown, unknown / needs RAG, and not applicable are merged in both gold and predicted labels across all six fields. Missing gold seasonality and year-of-concern annotations are treated as unknown before grouping. HVC gold tasks are selected using prediction task IDs; pre- and post-RAG IDs must match. Macro-F1 uses the same class set before and after RAG, defined by the union of grouped gold and predicted classes for each field and dataset. Undefined class F1 scores are assigned zero. All-fields exact match is calculated after grouping. Unchanged indicates identical grouped predictions. Changes are calculated before rounding.
+\endgroup

@@ -1,0 +1,22 @@
+﻿Field,Comparison,Reference,Compared coder,Human sample N,N,Matches,Agreement (%),Cohen kappa,Precision (downstream),Recall (downstream),F1 (downstream),TP,TN,FP,FN
+source_context_binary,Julie vs Saeed,Julie,Saeed,20,20,13,65.0,0.255,0.75,0.333,0.462,3,10,1,6
+source_context_binary,Julie vs Lukas,Julie,Lukas,20,20,19,95.0,0.898,1.0,0.889,0.941,8,11,0,1
+source_context_binary,Julie vs Marc,Julie,Marc,20,20,18,90.0,0.802,0.818,1.0,0.9,9,9,2,0
+source_context_binary,Julie vs LLM pre-RAG,Julie,LLM pre-RAG,20,20,13,65.0,0.239,1.0,0.222,0.364,2,11,0,7
+source_context_binary,Julie vs LLM post-RAG,Julie,LLM post-RAG,20,20,17,85.0,0.694,0.875,0.778,0.824,7,10,1,2
+source_context_binary,Julie vs LLM human context,Julie,LLM human context,20,20,18,90.0,0.794,1.0,0.778,0.875,7,11,0,2
+source_context_binary,Saeed vs Lukas,Saeed,Lukas,20,20,14,70.0,0.318,0.375,0.75,0.5,3,11,5,1
+source_context_binary,Saeed vs Marc,Saeed,Marc,20,20,11,55.0,0.151,0.273,0.75,0.4,3,8,8,1
+source_context_binary,Saeed vs LLM pre-RAG,Saeed,LLM pre-RAG,20,20,14,70.0,-0.154,0.0,0.0,0.0,0,14,2,4
+source_context_binary,Saeed vs LLM post-RAG,Saeed,LLM post-RAG,20,20,14,70.0,0.318,0.375,0.75,0.5,3,11,5,1
+source_context_binary,Saeed vs LLM human context,Saeed,LLM human context,20,20,15,75.0,0.39,0.429,0.75,0.545,3,12,4,1
+source_context_binary,Lukas vs Marc,Lukas,Marc,20,20,17,85.0,0.706,0.727,1.0,0.842,8,9,3,0
+source_context_binary,Lukas vs LLM pre-RAG,Lukas,LLM pre-RAG,20,20,14,70.0,0.286,1.0,0.25,0.4,2,12,0,6
+source_context_binary,Lukas vs LLM post-RAG,Lukas,LLM post-RAG,20,20,18,90.0,0.792,0.875,0.875,0.875,7,11,1,1
+source_context_binary,Lukas vs LLM human context,Lukas,LLM human context,20,20,19,95.0,0.894,1.0,0.875,0.933,7,12,0,1
+source_context_binary,Marc vs LLM pre-RAG,Marc,LLM pre-RAG,20,20,11,55.0,0.167,1.0,0.182,0.308,2,9,0,9
+source_context_binary,Marc vs LLM post-RAG,Marc,LLM post-RAG,20,20,15,75.0,0.51,0.875,0.636,0.737,7,8,1,4
+source_context_binary,Marc vs LLM human context,Marc,LLM human context,20,20,16,80.0,0.612,1.0,0.636,0.778,7,9,0,4
+source_context_binary,LLM pre-RAG vs LLM post-RAG,LLM pre-RAG,LLM post-RAG,20,20,14,70.0,0.286,0.25,1.0,0.4,2,12,6,0
+source_context_binary,LLM pre-RAG vs LLM human context,LLM pre-RAG,LLM human context,20,20,15,75.0,0.342,0.286,1.0,0.444,2,13,5,0
+source_context_binary,LLM post-RAG vs LLM human context,LLM post-RAG,LLM human context,20,20,19,95.0,0.894,1.0,0.875,0.933,7,12,0,1

@@ -1,0 +1,127 @@
+﻿Field,Comparison,Human sample N,N,Matches,Agreement (%),Cohen kappa,Merged category,A merged-category N,B merged-category N
+measurement_type,Julie vs Saeed,20,20,16,80.0,0.688,unknown / not applicable / uncoded,6,6
+measurement_type,Julie vs Lukas,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,Julie vs Marc,20,20,14,70.0,0.538,unknown / not applicable / uncoded,6,5
+measurement_type,Julie vs LLM pre-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,Julie vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,Julie vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,Saeed vs Lukas,20,20,16,80.0,0.688,unknown / not applicable / uncoded,6,6
+measurement_type,Saeed vs Marc,20,20,14,70.0,0.537,unknown / not applicable / uncoded,6,5
+measurement_type,Saeed vs LLM pre-RAG,20,20,16,80.0,0.688,unknown / not applicable / uncoded,6,6
+measurement_type,Saeed vs LLM post-RAG,20,20,16,80.0,0.688,unknown / not applicable / uncoded,6,6
+measurement_type,Saeed vs LLM human context,20,20,16,80.0,0.688,unknown / not applicable / uncoded,6,6
+measurement_type,Lukas vs Marc,20,20,14,70.0,0.538,unknown / not applicable / uncoded,6,5
+measurement_type,Lukas vs LLM pre-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,Lukas vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,Lukas vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,Marc vs LLM pre-RAG,20,20,14,70.0,0.538,unknown / not applicable / uncoded,5,6
+measurement_type,Marc vs LLM post-RAG,20,20,14,70.0,0.538,unknown / not applicable / uncoded,5,6
+measurement_type,Marc vs LLM human context,20,20,14,70.0,0.538,unknown / not applicable / uncoded,5,6
+measurement_type,LLM pre-RAG vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,LLM pre-RAG vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+measurement_type,LLM post-RAG vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,6,6
+sample_medium,Julie vs Saeed,20,20,15,75.0,0.296,unknown / not applicable / uncoded,0,2
+sample_medium,Julie vs Lukas,20,20,19,95.0,0.855,unknown / not applicable / uncoded,0,0
+sample_medium,Julie vs Marc,20,20,13,65.0,0.255,unknown / not applicable / uncoded,0,3
+sample_medium,Julie vs LLM pre-RAG,20,20,19,95.0,0.836,unknown / not applicable / uncoded,0,0
+sample_medium,Julie vs LLM post-RAG,20,20,19,95.0,0.836,unknown / not applicable / uncoded,0,0
+sample_medium,Julie vs LLM human context,20,20,19,95.0,0.836,unknown / not applicable / uncoded,0,0
+sample_medium,Saeed vs Lukas,20,20,16,80.0,0.437,unknown / not applicable / uncoded,2,0
+sample_medium,Saeed vs Marc,20,20,14,70.0,0.348,unknown / not applicable / uncoded,2,3
+sample_medium,Saeed vs LLM pre-RAG,20,20,16,80.0,0.365,unknown / not applicable / uncoded,2,0
+sample_medium,Saeed vs LLM post-RAG,20,20,16,80.0,0.365,unknown / not applicable / uncoded,2,0
+sample_medium,Saeed vs LLM human context,20,20,16,80.0,0.365,unknown / not applicable / uncoded,2,0
+sample_medium,Lukas vs Marc,20,20,12,60.0,0.158,unknown / not applicable / uncoded,0,3
+sample_medium,Lukas vs LLM pre-RAG,20,20,18,90.0,0.677,unknown / not applicable / uncoded,0,0
+sample_medium,Lukas vs LLM post-RAG,20,20,18,90.0,0.677,unknown / not applicable / uncoded,0,0
+sample_medium,Lukas vs LLM human context,20,20,18,90.0,0.677,unknown / not applicable / uncoded,0,0
+sample_medium,Marc vs LLM pre-RAG,20,20,14,70.0,0.314,unknown / not applicable / uncoded,3,0
+sample_medium,Marc vs LLM post-RAG,20,20,14,70.0,0.314,unknown / not applicable / uncoded,3,0
+sample_medium,Marc vs LLM human context,20,20,14,70.0,0.314,unknown / not applicable / uncoded,3,0
+sample_medium,LLM pre-RAG vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,0,0
+sample_medium,LLM pre-RAG vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,0,0
+sample_medium,LLM post-RAG vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,0,0
+environment_or_facility_location,Julie vs Saeed,20,20,11,55.0,0.455,unknown / not applicable / uncoded,4,4
+environment_or_facility_location,Julie vs Lukas,20,20,19,95.0,0.936,unknown / not applicable / uncoded,4,5
+environment_or_facility_location,Julie vs Marc,20,20,14,70.0,0.619,unknown / not applicable / uncoded,4,4
+environment_or_facility_location,Julie vs LLM pre-RAG,20,20,9,45.0,0.327,unknown / not applicable / uncoded,4,8
+environment_or_facility_location,Julie vs LLM post-RAG,20,20,12,60.0,0.487,unknown / not applicable / uncoded,4,3
+environment_or_facility_location,Julie vs LLM human context,20,20,12,60.0,0.497,unknown / not applicable / uncoded,4,3
+environment_or_facility_location,Saeed vs Lukas,20,20,10,50.0,0.394,unknown / not applicable / uncoded,4,5
+environment_or_facility_location,Saeed vs Marc,20,20,8,40.0,0.294,unknown / not applicable / uncoded,4,4
+environment_or_facility_location,Saeed vs LLM pre-RAG,20,20,6,30.0,0.169,unknown / not applicable / uncoded,4,8
+environment_or_facility_location,Saeed vs LLM post-RAG,20,20,8,40.0,0.277,unknown / not applicable / uncoded,4,3
+environment_or_facility_location,Saeed vs LLM human context,20,20,8,40.0,0.288,unknown / not applicable / uncoded,4,3
+environment_or_facility_location,Lukas vs Marc,20,20,14,70.0,0.615,unknown / not applicable / uncoded,5,4
+environment_or_facility_location,Lukas vs LLM pre-RAG,20,20,10,50.0,0.375,unknown / not applicable / uncoded,5,8
+environment_or_facility_location,Lukas vs LLM post-RAG,20,20,13,65.0,0.548,unknown / not applicable / uncoded,5,3
+environment_or_facility_location,Lukas vs LLM human context,20,20,13,65.0,0.557,unknown / not applicable / uncoded,5,3
+environment_or_facility_location,Marc vs LLM pre-RAG,20,20,9,45.0,0.312,unknown / not applicable / uncoded,4,8
+environment_or_facility_location,Marc vs LLM post-RAG,20,20,12,60.0,0.467,unknown / not applicable / uncoded,4,3
+environment_or_facility_location,Marc vs LLM human context,20,20,12,60.0,0.479,unknown / not applicable / uncoded,4,3
+environment_or_facility_location,LLM pre-RAG vs LLM post-RAG,20,20,15,75.0,0.688,unknown / not applicable / uncoded,8,3
+environment_or_facility_location,LLM pre-RAG vs LLM human context,20,20,15,75.0,0.691,unknown / not applicable / uncoded,8,3
+environment_or_facility_location,LLM post-RAG vs LLM human context,20,20,19,95.0,0.933,unknown / not applicable / uncoded,3,3
+source_context,Julie vs Saeed,20,20,8,40.0,0.221,unknown / not applicable / uncoded,6,12
+source_context,Julie vs Lukas,20,20,16,80.0,0.748,unknown / not applicable / uncoded,6,8
+source_context,Julie vs Marc,20,20,9,45.0,0.299,unknown / not applicable / uncoded,6,6
+source_context,Julie vs LLM pre-RAG,20,20,11,55.0,0.392,unknown / not applicable / uncoded,6,15
+source_context,Julie vs LLM post-RAG,20,20,14,70.0,0.624,unknown / not applicable / uncoded,6,8
+source_context,Julie vs LLM human context,20,20,14,70.0,0.617,unknown / not applicable / uncoded,6,9
+source_context,Saeed vs Lukas,20,20,10,50.0,0.31,unknown / not applicable / uncoded,12,8
+source_context,Saeed vs Marc,20,20,7,35.0,0.148,unknown / not applicable / uncoded,12,6
+source_context,Saeed vs LLM pre-RAG,20,20,12,60.0,0.252,unknown / not applicable / uncoded,12,15
+source_context,Saeed vs LLM post-RAG,20,20,10,50.0,0.313,unknown / not applicable / uncoded,12,8
+source_context,Saeed vs LLM human context,20,20,11,55.0,0.353,unknown / not applicable / uncoded,12,9
+source_context,Lukas vs Marc,20,20,11,55.0,0.423,unknown / not applicable / uncoded,8,6
+source_context,Lukas vs LLM pre-RAG,20,20,13,65.0,0.481,unknown / not applicable / uncoded,8,15
+source_context,Lukas vs LLM post-RAG,20,20,17,85.0,0.803,unknown / not applicable / uncoded,8,8
+source_context,Lukas vs LLM human context,20,20,17,85.0,0.799,unknown / not applicable / uncoded,8,9
+source_context,Marc vs LLM pre-RAG,20,20,7,35.0,0.122,unknown / not applicable / uncoded,6,15
+source_context,Marc vs LLM post-RAG,20,20,10,50.0,0.363,unknown / not applicable / uncoded,6,8
+source_context,Marc vs LLM human context,20,20,12,60.0,0.475,unknown / not applicable / uncoded,6,9
+source_context,LLM pre-RAG vs LLM post-RAG,20,20,13,65.0,0.48,unknown / not applicable / uncoded,15,8
+source_context,LLM pre-RAG vs LLM human context,20,20,14,70.0,0.528,unknown / not applicable / uncoded,15,9
+source_context,LLM post-RAG vs LLM human context,20,20,18,90.0,0.867,unknown / not applicable / uncoded,8,9
+seasonality,Julie vs Saeed,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Julie vs Lukas,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Julie vs Marc,20,20,18,90.0,0.474,unknown / not applicable / uncoded,19,17
+seasonality,Julie vs LLM pre-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Julie vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Julie vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Saeed vs Lukas,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Saeed vs Marc,20,20,18,90.0,0.474,unknown / not applicable / uncoded,19,17
+seasonality,Saeed vs LLM pre-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Saeed vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Saeed vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Lukas vs Marc,20,20,18,90.0,0.474,unknown / not applicable / uncoded,19,17
+seasonality,Lukas vs LLM pre-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Lukas vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Lukas vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,Marc vs LLM pre-RAG,20,20,18,90.0,0.474,unknown / not applicable / uncoded,17,19
+seasonality,Marc vs LLM post-RAG,20,20,18,90.0,0.474,unknown / not applicable / uncoded,17,19
+seasonality,Marc vs LLM human context,20,20,18,90.0,0.474,unknown / not applicable / uncoded,17,19
+seasonality,LLM pre-RAG vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,LLM pre-RAG vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+seasonality,LLM post-RAG vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,19,19
+year_of_concern,Julie vs Saeed,20,20,4,20.0,0.126,unknown / not applicable / uncoded,13,1
+year_of_concern,Julie vs Lukas,20,20,17,85.0,0.703,unknown / not applicable / uncoded,13,14
+year_of_concern,Julie vs Marc,20,20,4,20.0,0.156,unknown / not applicable / uncoded,13,0
+year_of_concern,Julie vs LLM pre-RAG,20,20,15,75.0,0.383,unknown / not applicable / uncoded,13,18
+year_of_concern,Julie vs LLM post-RAG,20,20,15,75.0,0.383,unknown / not applicable / uncoded,13,18
+year_of_concern,Julie vs LLM human context,20,20,15,75.0,0.383,unknown / not applicable / uncoded,13,18
+year_of_concern,Saeed vs Lukas,20,20,3,15.0,0.084,unknown / not applicable / uncoded,1,14
+year_of_concern,Saeed vs Marc,20,20,19,95.0,0.938,unknown / not applicable / uncoded,1,0
+year_of_concern,Saeed vs LLM pre-RAG,20,20,2,10.0,0.05,unknown / not applicable / uncoded,1,18
+year_of_concern,Saeed vs LLM post-RAG,20,20,2,10.0,0.05,unknown / not applicable / uncoded,1,18
+year_of_concern,Saeed vs LLM human context,20,20,2,10.0,0.05,unknown / not applicable / uncoded,1,18
+year_of_concern,Lukas vs Marc,20,20,3,15.0,0.117,unknown / not applicable / uncoded,14,0
+year_of_concern,Lukas vs LLM pre-RAG,20,20,16,80.0,0.444,unknown / not applicable / uncoded,14,18
+year_of_concern,Lukas vs LLM post-RAG,20,20,16,80.0,0.444,unknown / not applicable / uncoded,14,18
+year_of_concern,Lukas vs LLM human context,20,20,16,80.0,0.444,unknown / not applicable / uncoded,14,18
+year_of_concern,Marc vs LLM pre-RAG,20,20,1,5.0,0.043,unknown / not applicable / uncoded,0,18
+year_of_concern,Marc vs LLM post-RAG,20,20,1,5.0,0.043,unknown / not applicable / uncoded,0,18
+year_of_concern,Marc vs LLM human context,20,20,1,5.0,0.043,unknown / not applicable / uncoded,0,18
+year_of_concern,LLM pre-RAG vs LLM post-RAG,20,20,20,100.0,1.0,unknown / not applicable / uncoded,18,18
+year_of_concern,LLM pre-RAG vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,18,18
+year_of_concern,LLM post-RAG vs LLM human context,20,20,20,100.0,1.0,unknown / not applicable / uncoded,18,18

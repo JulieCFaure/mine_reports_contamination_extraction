@@ -1,0 +1,44 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Coverage, composition and field availability of the compiled contamination-mention dataset.}
+\label{tab:data_records_summary}
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X r@{}}
+\toprule
+Characteristic & Value \\
+\midrule
+\multicolumn{2}{l}{\textbf{Dataset coverage}}\\*
+Mines in the inventory & 78 \\
+Mines with extracted mentions & 73 (93.6\%) \\
+Extracted mentions & 50,846 \\
+Source reports represented in extracted mentions & 965 \\
+Distinct contaminant labels & 345 \\
+\addlinespace[4pt]
+\multicolumn{2}{l}{\textbf{Distribution across mines}}\\*
+Mentions per mine, median (range) & 0 / 421 / 3,425 \\
+Distinct contaminant labels per mine, median (range) & 0 / 39.5 / 84 \\
+\addlinespace[4pt]
+\multicolumn{2}{l}{\textbf{Concern types}}\\*
+Exceedance of guideline or regulatory limit & 22,540 (44.3\%) \\
+Elevated levels & 12,145 (23.9\%) \\
+Increasing trend & 6,985 (13.7\%) \\
+Decreasing trend & 3,925 (7.7\%) \\
+Data-quality limitation & 3,663 (7.2\%) \\
+Parameter of interest & 1,588 (3.1\%) \\
+\addlinespace[4pt]
+\multicolumn{2}{l}{\textbf{Field availability}}\\*
+Measurement type: specified values & 18,714 (36.8\%) \\
+Sample medium: specified values & 48,965 (96.3\%) \\
+Location: specified values & 44,311 (87.1\%) \\
+Source context: specified values & 27,586 (54.3\%) \\
+Seasonality: specified values & 2,296 (4.5\%) \\
+Year of concern: specified values & 24,539 (48.3\%) \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Notes:} A mention is one compiled occurrence row, not necessarily a unique environmental event. Per-mine statistics include all inventory mines, assigning zero compiled mentions to mines with no records; this does not establish absence of contamination. Reports are distinct mine-ID/PDF-name combinations in the occurrence table, not the entire indexed corpus. Contaminant counts use the compiled contaminant\_clean field. Specified values exclude blank, unknown, not-applicable and uncoded labels; availability does not imply correctness. Percentages use all compiled mentions, except mine-level percentages, which use all inventory mines.
+\end{minipage}
+\end{table}

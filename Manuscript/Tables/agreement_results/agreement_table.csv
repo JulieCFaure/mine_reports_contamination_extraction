@@ -1,0 +1,127 @@
+﻿Field,Comparison,Human sample N,N,Matches,Agreement (%),Cohen kappa
+measurement_type,Julie vs Saeed,20,19,12,63.2,0.476
+measurement_type,Julie vs Lukas,20,19,19,100.0,1.0
+measurement_type,Julie vs Marc,20,19,10,52.6,0.31
+measurement_type,Julie vs LLM pre-RAG,20,19,17,89.5,0.836
+measurement_type,Julie vs LLM post-RAG,20,19,17,89.5,0.836
+measurement_type,Julie vs LLM human context,20,19,17,89.5,0.836
+measurement_type,Saeed vs Lukas,20,19,12,63.2,0.476
+measurement_type,Saeed vs Marc,20,19,14,73.7,0.589
+measurement_type,Saeed vs LLM pre-RAG,20,19,12,63.2,0.455
+measurement_type,Saeed vs LLM post-RAG,20,19,12,63.2,0.455
+measurement_type,Saeed vs LLM human context,20,19,12,63.2,0.455
+measurement_type,Lukas vs Marc,20,19,10,52.6,0.31
+measurement_type,Lukas vs LLM pre-RAG,20,19,17,89.5,0.836
+measurement_type,Lukas vs LLM post-RAG,20,19,17,89.5,0.836
+measurement_type,Lukas vs LLM human context,20,19,17,89.5,0.836
+measurement_type,Marc vs LLM pre-RAG,20,19,11,57.9,0.372
+measurement_type,Marc vs LLM post-RAG,20,19,11,57.9,0.372
+measurement_type,Marc vs LLM human context,20,19,11,57.9,0.372
+measurement_type,LLM pre-RAG vs LLM post-RAG,20,19,19,100.0,1.0
+measurement_type,LLM pre-RAG vs LLM human context,20,19,19,100.0,1.0
+measurement_type,LLM post-RAG vs LLM human context,20,19,19,100.0,1.0
+sample_medium,Julie vs Saeed,20,18,15,83.3,0.449
+sample_medium,Julie vs Lukas,20,18,17,94.4,0.852
+sample_medium,Julie vs Marc,20,18,12,66.7,0.289
+sample_medium,Julie vs LLM pre-RAG,20,18,17,94.4,0.833
+sample_medium,Julie vs LLM post-RAG,20,18,17,94.4,0.833
+sample_medium,Julie vs LLM human context,20,18,17,94.4,0.833
+sample_medium,Saeed vs Lukas,20,18,16,88.9,0.633
+sample_medium,Saeed vs Marc,20,18,13,72.2,0.308
+sample_medium,Saeed vs LLM pre-RAG,20,18,16,88.9,0.561
+sample_medium,Saeed vs LLM post-RAG,20,18,16,88.9,0.561
+sample_medium,Saeed vs LLM human context,20,18,16,88.9,0.561
+sample_medium,Lukas vs Marc,20,18,11,61.1,0.182
+sample_medium,Lukas vs LLM pre-RAG,20,18,16,88.9,0.673
+sample_medium,Lukas vs LLM post-RAG,20,18,16,88.9,0.673
+sample_medium,Lukas vs LLM human context,20,18,16,88.9,0.673
+sample_medium,Marc vs LLM pre-RAG,20,18,13,72.2,0.357
+sample_medium,Marc vs LLM post-RAG,20,18,13,72.2,0.357
+sample_medium,Marc vs LLM human context,20,18,13,72.2,0.357
+sample_medium,LLM pre-RAG vs LLM post-RAG,20,18,18,100.0,1.0
+sample_medium,LLM pre-RAG vs LLM human context,20,18,18,100.0,1.0
+sample_medium,LLM post-RAG vs LLM human context,20,18,18,100.0,1.0
+environment_or_facility_location,Julie vs Saeed,20,18,9,50.0,0.411
+environment_or_facility_location,Julie vs Lukas,20,18,14,77.8,0.737
+environment_or_facility_location,Julie vs Marc,20,18,10,55.6,0.471
+environment_or_facility_location,Julie vs LLM pre-RAG,20,18,7,38.9,0.261
+environment_or_facility_location,Julie vs LLM post-RAG,20,18,11,61.1,0.506
+environment_or_facility_location,Julie vs LLM human context,20,18,11,61.1,0.515
+environment_or_facility_location,Saeed vs Lukas,20,18,9,50.0,0.402
+environment_or_facility_location,Saeed vs Marc,20,18,8,44.4,0.35
+environment_or_facility_location,Saeed vs LLM pre-RAG,20,18,4,22.2,0.14
+environment_or_facility_location,Saeed vs LLM post-RAG,20,18,7,38.9,0.261
+environment_or_facility_location,Saeed vs LLM human context,20,18,7,38.9,0.275
+environment_or_facility_location,Lukas vs Marc,20,18,12,66.7,0.58
+environment_or_facility_location,Lukas vs LLM pre-RAG,20,18,6,33.3,0.263
+environment_or_facility_location,Lukas vs LLM post-RAG,20,18,11,61.1,0.519
+environment_or_facility_location,Lukas vs LLM human context,20,18,11,61.1,0.528
+environment_or_facility_location,Marc vs LLM pre-RAG,20,18,6,33.3,0.242
+environment_or_facility_location,Marc vs LLM post-RAG,20,18,10,55.6,0.424
+environment_or_facility_location,Marc vs LLM human context,20,18,10,55.6,0.438
+environment_or_facility_location,LLM pre-RAG vs LLM post-RAG,20,18,12,66.7,0.588
+environment_or_facility_location,LLM pre-RAG vs LLM human context,20,18,12,66.7,0.594
+environment_or_facility_location,LLM post-RAG vs LLM human context,20,18,17,94.4,0.924
+source_context,Julie vs Saeed,20,19,3,15.8,0.114
+source_context,Julie vs Lukas,20,19,14,73.7,0.697
+source_context,Julie vs Marc,20,19,7,36.8,0.29
+source_context,Julie vs LLM pre-RAG,20,19,9,47.4,0.387
+source_context,Julie vs LLM post-RAG,20,19,13,68.4,0.625
+source_context,Julie vs LLM human context,20,19,13,68.4,0.624
+source_context,Saeed vs Lukas,20,19,7,36.8,0.248
+source_context,Saeed vs Marc,20,19,7,36.8,0.165
+source_context,Saeed vs LLM pre-RAG,20,19,1,5.3,0.037
+source_context,Saeed vs LLM post-RAG,20,19,3,15.8,0.126
+source_context,Saeed vs LLM human context,20,19,3,15.8,0.124
+source_context,Lukas vs Marc,20,19,10,52.6,0.432
+source_context,Lukas vs LLM pre-RAG,20,19,8,42.1,0.37
+source_context,Lukas vs LLM post-RAG,20,19,13,68.4,0.631
+source_context,Lukas vs LLM human context,20,19,12,63.2,0.572
+source_context,Marc vs LLM pre-RAG,20,19,3,15.8,0.124
+source_context,Marc vs LLM post-RAG,20,19,7,36.8,0.301
+source_context,Marc vs LLM human context,20,19,8,42.1,0.351
+source_context,LLM pre-RAG vs LLM post-RAG,20,19,12,63.2,0.561
+source_context,LLM pre-RAG vs LLM human context,20,19,13,68.4,0.612
+source_context,LLM post-RAG vs LLM human context,20,19,17,89.5,0.871
+seasonality,Julie vs Saeed,20,5,4,80.0,0.583
+seasonality,Julie vs Lukas,20,5,5,100.0,1.0
+seasonality,Julie vs Marc,20,5,4,80.0,0.583
+seasonality,Julie vs LLM pre-RAG,20,5,5,100.0,1.0
+seasonality,Julie vs LLM post-RAG,20,5,5,100.0,1.0
+seasonality,Julie vs LLM human context,20,5,5,100.0,1.0
+seasonality,Saeed vs Lukas,20,5,4,80.0,0.583
+seasonality,Saeed vs Marc,20,5,5,100.0,1.0
+seasonality,Saeed vs LLM pre-RAG,20,5,4,80.0,0.583
+seasonality,Saeed vs LLM post-RAG,20,5,4,80.0,0.583
+seasonality,Saeed vs LLM human context,20,5,4,80.0,0.583
+seasonality,Lukas vs Marc,20,5,4,80.0,0.583
+seasonality,Lukas vs LLM pre-RAG,20,5,5,100.0,1.0
+seasonality,Lukas vs LLM post-RAG,20,5,5,100.0,1.0
+seasonality,Lukas vs LLM human context,20,5,5,100.0,1.0
+seasonality,Marc vs LLM pre-RAG,20,5,4,80.0,0.583
+seasonality,Marc vs LLM post-RAG,20,5,4,80.0,0.583
+seasonality,Marc vs LLM human context,20,5,4,80.0,0.583
+seasonality,LLM pre-RAG vs LLM post-RAG,20,5,5,100.0,1.0
+seasonality,LLM pre-RAG vs LLM human context,20,5,5,100.0,1.0
+seasonality,LLM post-RAG vs LLM human context,20,5,5,100.0,1.0
+year_of_concern,Julie vs Saeed,20,16,4,25.0,0.183
+year_of_concern,Julie vs Lukas,20,16,13,81.2,0.644
+year_of_concern,Julie vs Marc,20,16,4,25.0,0.183
+year_of_concern,Julie vs LLM pre-RAG,20,16,12,75.0,0.434
+year_of_concern,Julie vs LLM post-RAG,20,16,12,75.0,0.434
+year_of_concern,Julie vs LLM human context,20,16,12,75.0,0.434
+year_of_concern,Saeed vs Lukas,20,16,3,18.8,0.137
+year_of_concern,Saeed vs Marc,20,16,16,100.0,1.0
+year_of_concern,Saeed vs LLM pre-RAG,20,16,1,6.2,0.051
+year_of_concern,Saeed vs LLM post-RAG,20,16,1,6.2,0.051
+year_of_concern,Saeed vs LLM human context,20,16,1,6.2,0.051
+year_of_concern,Lukas vs Marc,20,16,3,18.8,0.137
+year_of_concern,Lukas vs LLM pre-RAG,20,16,13,81.2,0.515
+year_of_concern,Lukas vs LLM post-RAG,20,16,13,81.2,0.515
+year_of_concern,Lukas vs LLM human context,20,16,13,81.2,0.515
+year_of_concern,Marc vs LLM pre-RAG,20,16,1,6.2,0.051
+year_of_concern,Marc vs LLM post-RAG,20,16,1,6.2,0.051
+year_of_concern,Marc vs LLM human context,20,16,1,6.2,0.051
+year_of_concern,LLM pre-RAG vs LLM post-RAG,20,16,16,100.0,1.0
+year_of_concern,LLM pre-RAG vs LLM human context,20,16,16,100.0,1.0
+year_of_concern,LLM post-RAG vs LLM human context,20,16,16,100.0,1.0

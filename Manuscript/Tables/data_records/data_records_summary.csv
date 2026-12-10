@@ -1,0 +1,20 @@
+Section,Characteristic,Value
+Dataset coverage,Mines in the inventory,78
+Dataset coverage,Mines with extracted mentions,73 (93.6%)
+Dataset coverage,Extracted mentions,"50,846"
+Dataset coverage,Source reports represented in extracted mentions,965
+Dataset coverage,Distinct contaminant labels,345
+Distribution across mines,"Mentions per mine, median (range)","0 / 421 / 3,425"
+Distribution across mines,"Distinct contaminant labels per mine, median (range)",0 / 39.5 / 84
+Concern types,Exceedance of guideline or regulatory limit,"22,540 (44.3%)"
+Concern types,Elevated levels,"12,145 (23.9%)"
+Concern types,Increasing trend,"6,985 (13.7%)"
+Concern types,Decreasing trend,"3,925 (7.7%)"
+Concern types,Data-quality limitation,"3,663 (7.2%)"
+Concern types,Parameter of interest,"1,588 (3.1%)"
+Field availability,Measurement type: specified values,"18,714 (36.8%)"
+Field availability,Sample medium: specified values,"48,965 (96.3%)"
+Field availability,Location: specified values,"44,311 (87.1%)"
+Field availability,Source context: specified values,"27,586 (54.3%)"
+Field availability,Seasonality: specified values,"2,296 (4.5%)"
+Field availability,Year of concern: specified values,"24,539 (48.3%)"
